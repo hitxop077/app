@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/dimen_12dp"/>
+            <stroke
+                android:width="@dimen/dimen_1dp"
+                android:color="?attr/borderNeutralWeak"/>
+        </shape>
+    </item>
+    <item
+        android:gravity="bottom|right"
+        android:drawable="@drawable/ic_coft_banner_tag"/>
+</layer-list>

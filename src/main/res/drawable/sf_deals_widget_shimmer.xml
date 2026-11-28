@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="89dp"
+    android:width="409dp"
+    android:viewportWidth="409"
+    android:viewportHeight="89">
+    <path
+        android:fillColor="#f5f9fe"
+        android:pathData="M12,0.19L61,0.19A12,12 0,0 1,73 12.19L73,76.19A12,12 0,0 1,61 88.19L12,88.19A12,12 0,0 1,0 76.19L0,12.19A12,12 0,0 1,12 0.19z"/>
+    <path
+        android:fillColor="#e7f1f8"
+        android:pathData="M14,10.19L60,10.19A6,6 0,0 1,66 16.19L66,16.19A6,6 0,0 1,60 22.19L14,22.19A6,6 0,0 1,8 16.19L8,16.19A6,6 0,0 1,14 10.19z"/>
+    <path
+        android:fillColor="#e7f1f8"
+        android:pathData="M14,31.19L41,31.19A6,6 0,0 1,47 37.19L47,37.19A6,6 0,0 1,41 43.19L14,43.19A6,6 0,0 1,8 37.19L8,37.19A6,6 0,0 1,14 31.19z"/>
+    <group>
+        <clip-path android:pathData="M93,0.19L173,0.19A12,12 0,0 1,185 12.19L185,76.19A12,12 0,0 1,173 88.19L93,88.19A12,12 0,0 1,81 76.19L81,12.19A12,12 0,0 1,93 0.19z"/>
+        <path
+            android:fillColor="#ffffff"
+            android:pathData="M93,0.19L173,0.19A12,12 0,0 1,185 12.19L185,76.19A12,12 0,0 1,173 88.19L93,88.19A12,12 0,0 1,81 76.19L81,12.19A12,12 0,0 1,93 0.19z"/>
+        <path
+            android:fillColor="#f5f9fe"
+            android:pathData="M93,0.19L173,0.19A12,12 0,0 1,185 12.19L185,76.19A12,12 0,0 1,173 88.19L93,88.19A12,12 0,0 1,81 76.19L81,12.19A12,12 0,0 1,93 0.19z"/>
+        <path
+            android:fillColor="#e7f1f8"
+            android:pathData="M99,48.19L161,48.19A6,6 0,0 1,167 54.19L167,54.19A6,6 0,0 1,161 60.19L99,60.19A6,6 0,0 1,93 54.19L93,54.19A6,6 0,0 1,99 48.19z"/>
+        <path
+            android:fillColor="#e7f1f8"
+            android:pathData="M99,68.19L138,68.19A6,6 0,0 1,144 74.19L144,74.19A6,6 0,0 1,138 80.19L99,80.19A6,6 0,0 1,93 74.19L93,74.19A6,6 0,0 1,99 68.19z"/>
+    </group>
+    <group>
+        <clip-path android:pathData="M205,0.19L285,0.19A12,12 0,0 1,297 12.19L297,76.19A12,12 0,0 1,285 88.19L205,88.19A12,12 0,0 1,193 76.19L193,12.19A12,12 0,0 1,205 0.19z"/>
+        <path
+            android:fillColor="#ffffff"
+            android:pathData="M205,0.19L285,0.19A12,12 0,0 1,297 12.19L297,76.19A12,12 0,0 1,285 88.19L205,88.19A12,12 0,0 1,193 76.19L193,12.19A12,12 0,0 1,205 0.19z"/>
+        <path
+            android:fillColor="#f5f9fe"
+            android:pathData="M205,0.19L285,0.19A12,12 0,0 1,297 12.19L297,76.19A12,12 0,0 1,285 88.19L205,88.19A12,12 0,0 1,193 76.19L193,12.19A12,12 0,0 1,205 0.19z"/>
+        <path
+            android:fillColor="#e7f1f8"
+            android:pathData="M211,48.19L273,48.19A6,6 0,0 1,279 54.19L279,54.19A6,6 0,0 1,273 60.19L211,60.19A6,6 0,0 1,205 54.19L205,54.19A6,6 0,0 1,211 48.19z"/>
+        <path
+            android:fillColor="#e7f1f8"
+            android:pathData="M211,68.19L250,68.19A6,6 0,0 1,256 74.19L256,74.19A6,6 0,0 1,250 80.19L211,80.19A6,6 0,0 1,205 74.19L205,74.19A6,6 0,0 1,211 68.19z"/>
+    </group>
+    <group>
+        <clip-path android:pathData="M317,0.19L397,0.19A12,12 0,0 1,409 12.19L409,76.19A12,12 0,0 1,397 88.19L317,88.19A12,12 0,0 1,305 76.19L305,12.19A12,12 0,0 1,317 0.19z"/>
+        <path
+            android:fillColor="#ffffff"
+            android:pathData="M317,0.19L397,0.19A12,12 0,0 1,409 12.19L409,76.19A12,12 0,0 1,397 88.19L317,88.19A12,12 0,0 1,305 76.19L305,12.19A12,12 0,0 1,317 0.19z"/>
+        <path
+            android:fillColor="#f5f9fe"
+            android:pathData="M317,0.19L397,0.19A12,12 0,0 1,409 12.19L409,76.19A12,12 0,0 1,397 88.19L317,88.19A12,12 0,0 1,305 76.19L305,12.19A12,12 0,0 1,317 0.19z"/>
+        <path
+            android:fillColor="#e7f1f8"
+            android:pathData="M323,48.19L385,48.19A6,6 0,0 1,391 54.19L391,54.19A6,6 0,0 1,385 60.19L323,60.19A6,6 0,0 1,317 54.19L317,54.19A6,6 0,0 1,323 48.19z"/>
+        <path
+            android:fillColor="#e7f1f8"
+            android:pathData="M323,68.19L362,68.19A6,6 0,0 1,368 74.19L368,74.19A6,6 0,0 1,362 80.19L323,80.19A6,6 0,0 1,317 74.19L317,74.19A6,6 0,0 1,323 68.19z"/>
+    </group>
+</vector>

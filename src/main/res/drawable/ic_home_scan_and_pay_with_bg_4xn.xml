@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:gravity="center"
+        android:id="@+id/bg_shortcut"
+        android:drawable="@drawable/home_bg_squircle_widget"/>
+    <item
+        android:id="@+id/icon"
+        android:drawable="@drawable/ic_home_scan_and_pay_shortcut_payments_4xn"/>
+</layer-list>

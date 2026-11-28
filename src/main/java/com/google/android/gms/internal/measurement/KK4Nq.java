@@ -1,0 +1,25 @@
+package com.google.android.gms.internal.measurement;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes8.dex */
+public final class KK4Nq implements com.google.common.base.RkdvoZ {
+    public static KK4Nq vo5p9AUA = new KK4Nq();
+    public final com.google.common.base.RkdvoZ njNibPNp = com.google.common.base.IMpOqqn.aXYSYCVY(new YnWyJ());
+
+    public static boolean aXYSYCVY() {
+        return ((RplbUWA) vo5p9AUA.get()).zzb();
+    }
+
+    public static boolean eLbhX59K() {
+        return ((RplbUWA) vo5p9AUA.get()).eszJ2B0a();
+    }
+
+    public static boolean eszJ2B0a() {
+        return ((RplbUWA) vo5p9AUA.get()).zza();
+    }
+
+    @Override // com.google.common.base.RkdvoZ
+    public final /* synthetic */ Object get() {
+        return (RplbUWA) this.njNibPNp.get();
+    }
+}

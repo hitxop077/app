@@ -1,0 +1,68 @@
+{
+    "page_id": 60158,
+    "page_name": "EAS Three Dot Menu",
+    "context": {
+        "user": {
+            "user_stage": "ALL_UPSELL",
+            "i_user": false
+        },
+        "request_id": "d60976ce-75ea-4c65-aebc-6244e0534012-16071251",
+        "serv_by": "j21"
+    },
+    "paytm_logo_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/paytm_logo.png",
+    "page": [
+        {
+            "id": 347884,
+            "views": [
+                {
+                    "id": 347884,
+                    "type": "shortcut-menu",
+                    "title": "Shortcut Menu",
+                    "items": [],
+                    "views": [
+                        {
+                            "id": 348352,
+                            "type": "action_widget",
+                            "title": "Action Widget",
+                            "items": [
+                                {
+                                    "id": 3124809,
+                                    "name": "View payment history",
+                                    "url": "paytmmp://cash_wallet?featuretype=cash_ledger",
+                                    "url_type": "embed",
+                                    "source": "storefront",
+                                    "seourl": "paytmmp://cash_wallet?featuretype=cash_ledger",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3096028/16514382809776019.png",
+                                    "item_id": 0,
+                                    "priority": 3,
+                                    "ga_category": "/"
+                                },
+                                {
+                                    "id": 3124803,
+                                    "name": "UPI Settings",
+                                    "url": "paytmmp://mini-app?aId=bf0fde1e742c426bbaacadab0e33b09e&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2UsInNob3dCYWNrQnV0dG9uIjpmYWxzZX0sInBhdGgiOiIvIy9tdC9zZXR0aW5ncy9sYW5kaW5nIn0=&utm_source=eas_menu_settings",
+                                    "url_type": "embed",
+                                    "source": "storefront",
+                                    "seourl": "paytmmp://mini-app?aId=bf0fde1e742c426bbaacadab0e33b09e&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2UsInNob3dCYWNrQnV0dG9uIjpmYWxzZX0sInBhdGgiOiIvIy9tdC9zZXR0aW5ncy9sYW5kaW5nIn0=&utm_source=eas_menu_settings",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3096022/23603278345111696.png",
+                                    "item_id": 0,
+                                    "priority": 6,
+                                    "ga_category": "/"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "footer_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/footer1.png",
+    "placeholder_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/placeholder.png",
+    "ga_key": "/h/eas-three-dot-menu-clpid-60158",
+    "entity_type": "category",
+    "entity_associated_with": 66704,
+    "ga_category": "/",
+    "vertical_name": "/",
+    "layout": {},
+    "metadata": {}
+}

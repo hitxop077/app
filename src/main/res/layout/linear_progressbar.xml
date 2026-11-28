@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dimen_6"
+        android:progress="1"
+        android:progressDrawable="@drawable/progress_bar_rounded_corner"
+        android:requiresFadingEdge="horizontal"
+        style="?android:attr/progressBarStyleHorizontal"/>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/text_16"
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/tv_step"
+        style="@style/BaseTextView"/>
+</androidx.appcompat.widget.LinearLayoutCompat>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/shape_white"/>
+    <item
+        android:gravity="center"
+        android:drawable="@drawable/ic_paytm_icon_animated"/>
+    <item
+        android:gravity="bottom|center_horizontal"
+        android:height="@dimen/dimen_80dp"
+        android:width="@dimen/dimen_200dp"
+        android:drawable="@drawable/ic_paytm_branding"/>
+</layer-list>

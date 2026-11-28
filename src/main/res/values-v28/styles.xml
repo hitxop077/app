@@ -1,0 +1,601 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppThemeNoActionBar" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">1</item>
+        <item name="colorAccent">@color/phoenixColorAccent</item>
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="Base.Theme.AppCompat" parent="@style/Base.V28.Theme.AppCompat">
+    </style>
+    <style name="Base.Theme.AppCompat.Light" parent="@style/Base.V28.Theme.AppCompat.Light">
+    </style>
+    <style name="Base.V14.ThemeOverlay.MaterialComponents.MaterialAlertDialog" parent="@style/ThemeOverlay.AppCompat.Dialog.Alert">
+        <item name="android:backgroundDimAmount">@dimen/m3_comp_scrim_container_opacity</item>
+        <item name="android:checkedTextViewStyle">@style/Widget.MaterialComponents.CheckedTextView</item>
+        <item name="android:dialogCornerRadius">@null</item>
+        <item name="alertDialogStyle">@style/MaterialAlertDialog.MaterialComponents</item>
+        <item name="buttonBarButtonStyle">@style/Widget.MaterialComponents.Button.TextButton.Dialog</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.MaterialComponents.Button.TextButton.Dialog</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.MaterialComponents.Button.TextButton.Dialog.Flush</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.MaterialComponents.Button.TextButton.Dialog</item>
+        <item name="materialAlertDialogBodyTextStyle">@style/MaterialAlertDialog.MaterialComponents.Body.Text</item>
+        <item name="materialAlertDialogButtonSpacerVisibility">@integer/mtrl_view_invisible</item>
+    </style>
+    <style name="Base.V28.Theme.AppCompat" parent="@style/Base.V26.Theme.AppCompat">
+        <item name="dialogCornerRadius">?android:attr/dialogCornerRadius</item>
+    </style>
+    <style name="Base.V28.Theme.AppCompat.Light" parent="@style/Base.V26.Theme.AppCompat.Light">
+        <item name="dialogCornerRadius">?android:attr/dialogCornerRadius</item>
+    </style>
+    <style name="Body" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/body_text_size</item>
+        <item name="android:lineSpacingExtra">6sp</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="android:lineHeight">@dimen/dimen_20</item>
+        <item name="lineHeight">@dimen/dimen_20</item>
+    </style>
+    <style name="Body.Bold.V3" parent="@style/Body">
+        <item name="android:textStyle">0x1</item>
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/body_line_height</item>
+        <item name="fontFamily">@font/inter_bold</item>
+        <item name="lineHeight">@dimen/body_line_height</item>
+    </style>
+    <style name="Body.Medium.V3" parent="@style/Body">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/body_line_height</item>
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="lineHeight">@dimen/body_line_height</item>
+    </style>
+    <style name="Body.SemiBold.V3" parent="@style/Body">
+        <item name="android:fontFamily">@font/inter_semi_bold</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/body_line_height</item>
+        <item name="fontFamily">@font/inter_semi_bold</item>
+        <item name="lineHeight">@dimen/body_line_height</item>
+    </style>
+    <style name="Body.V3" parent="@style/Body">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/body_line_height</item>
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="lineHeight">@dimen/body_line_height</item>
+    </style>
+    <style name="Caption" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/caption_text_size</item>
+        <item name="android:lineSpacingExtra">6sp</item>
+        <item name="android:letterSpacing">0.04</item>
+        <item name="android:lineHeight">@dimen/dimen_16</item>
+        <item name="lineHeight">@dimen/dimen_16</item>
+    </style>
+    <style name="Caption.SemiBold.V3" parent="@style/Caption">
+        <item name="android:fontFamily">@font/inter_semi_bold</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/caption_line_height</item>
+        <item name="fontFamily">@font/inter_semi_bold</item>
+        <item name="lineHeight">@dimen/caption_line_height</item>
+    </style>
+    <style name="Caption.V3" parent="@style/Caption">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/caption_line_height</item>
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="lineHeight">@dimen/caption_line_height</item>
+    </style>
+    <style name="Display1" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/display_1_text_size</item>
+        <item name="android:lineSpacingExtra">10sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/dimen_52</item>
+        <item name="lineHeight">@dimen/dimen_52</item>
+    </style>
+    <style name="Display1.Bold.V3" parent="@style/Display1.Bold">
+        <item name="android:textSize">@dimen/display_1_text_size</item>
+        <item name="android:textStyle">0x1</item>
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/display_1_line_height_v3</item>
+        <item name="fontFamily">@font/inter_bold</item>
+        <item name="lineHeight">@dimen/display_1_line_height_v3</item>
+    </style>
+    <style name="Display1.Medium.V3" parent="@style/Display1.Medium">
+        <item name="android:textSize">@dimen/display_1_text_size</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/display_1_line_height_v3</item>
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="lineHeight">@dimen/display_1_line_height_v3</item>
+    </style>
+    <style name="Display1.V3" parent="@style/Display1">
+        <item name="android:textSize">@dimen/display_1_text_size</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/display_1_line_height_v3</item>
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="lineHeight">@dimen/display_1_line_height_v3</item>
+    </style>
+    <style name="Display2" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/display_2_text_size</item>
+        <item name="android:lineSpacingExtra">8sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/dimen_44</item>
+        <item name="lineHeight">@dimen/dimen_44</item>
+    </style>
+    <style name="Display2.Bold.V3" parent="@style/Display2">
+        <item name="android:textStyle">0x1</item>
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:lineHeight">@dimen/display_2_line_height_v3</item>
+        <item name="fontFamily">@font/inter_bold</item>
+        <item name="lineHeight">@dimen/display_2_line_height_v3</item>
+    </style>
+    <style name="Display2.V3" parent="@style/Display2">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:lineHeight">@dimen/display_2_line_height_v3</item>
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="lineHeight">@dimen/display_2_line_height_v3</item>
+    </style>
+    <style name="Display3" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/display_3_text_size</item>
+        <item name="android:lineSpacingExtra">8sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/dimen_40</item>
+        <item name="lineHeight">@dimen/dimen_40</item>
+    </style>
+    <style name="Display3.Bold.V3" parent="@style/Display3">
+        <item name="android:textStyle">0x1</item>
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:lineHeight">@dimen/display_3_line_height_v3</item>
+        <item name="fontFamily">@font/inter_bold</item>
+        <item name="lineHeight">@dimen/display_3_line_height_v3</item>
+    </style>
+    <style name="Display3.Medium.V3" parent="@style/Display3">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:lineHeight">@dimen/display_3_line_height_v3</item>
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="lineHeight">@dimen/display_3_line_height_v3</item>
+    </style>
+    <style name="Display3.V3" parent="@style/Display3">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:lineHeight">@dimen/display_3_line_height_v3</item>
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="lineHeight">@dimen/display_3_line_height_v3</item>
+    </style>
+    <style name="EdgeToEdgeFloatingDialogTheme" parent="@android:style/Theme.DeviceDefault.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowElevation">0dp</item>
+        <item name="android:windowClipToOutline">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">@integer/m3c_window_layout_in_display_cutout_mode</item>
+    </style>
+    <style name="JarvisAppBaseTheme" parent="@style/Theme.AppCompat.Light">
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:background">@null</item>
+        <item name="android:splitMotionEvents">false</item>
+        <item name="android:windowEnableSplitTouch">false</item>
+        <item name="android:windowContentTransitions">true</item>
+        <item name="android:colorPrimaryDark">@color/app_theme_color</item>
+    </style>
+    <style name="JarvisAppThemeNoActionBar.BackArrowHomeAsUpIndicator" parent="@style/JarvisAppThemeNoActionBar">
+        <item name="android:homeAsUpIndicator">?unknown_ref: 7f080261</item>
+    </style>
+    <style name="Subtext" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/subtext_text_size</item>
+        <item name="android:lineSpacingExtra">4sp</item>
+        <item name="android:letterSpacing">0.03</item>
+        <item name="android:lineHeight">@dimen/dimen_16</item>
+        <item name="lineHeight">@dimen/dimen_16</item>
+    </style>
+    <style name="Subtext.Bold.V3" parent="@style/Subtext">
+        <item name="android:textStyle">0x1</item>
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/subtext_line_height</item>
+        <item name="fontFamily">@font/inter_bold</item>
+        <item name="lineHeight">@dimen/subtext_line_height</item>
+    </style>
+    <style name="Subtext.SemiBold.V3" parent="@style/Subtext">
+        <item name="android:fontFamily">@font/inter_semi_bold</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/subtext_line_height</item>
+        <item name="fontFamily">@font/inter_semi_bold</item>
+        <item name="lineHeight">@dimen/subtext_line_height</item>
+    </style>
+    <style name="Subtext.V3" parent="@style/Subtext">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/subtext_line_height</item>
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="lineHeight">@dimen/subtext_line_height</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.BodyLarge" parent="@style/TextAppearance.AppCompat.Body2">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="android:letterSpacing">0.0312</item>
+        <item name="android:lineHeight">24sp</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="lineHeight">24sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.BodyMedium" parent="@style/TextAppearance.AppCompat.Body1">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="android:letterSpacing">0.0179</item>
+        <item name="android:lineHeight">20sp</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="lineHeight">20sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.BodySmall" parent="@style/TextAppearance.AppCompat.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="android:letterSpacing">0.0333</item>
+        <item name="android:lineHeight">16sp</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="lineHeight">16sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.DisplayLarge" parent="@style/TextAppearance.AppCompat.Display3">
+        <item name="android:textSize">57sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="android:letterSpacing">-0.0044</item>
+        <item name="android:lineHeight">64sp</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="lineHeight">64sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.DisplayMedium" parent="@style/TextAppearance.AppCompat.Display2">
+        <item name="android:textSize">45sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">52sp</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="lineHeight">52sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.DisplaySmall" parent="@style/TextAppearance.AppCompat.Display1">
+        <item name="android:textSize">36sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">44sp</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="lineHeight">44sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.HeadlineLarge" parent="@style/TextAppearance.AppCompat.Display1">
+        <item name="android:textSize">32sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">40sp</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="lineHeight">40sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.HeadlineMedium" parent="@style/TextAppearance.AppCompat.Headline">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">36sp</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="lineHeight">36sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.HeadlineSmall" parent="@style/TextAppearance.AppCompat.Title">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">32sp</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="lineHeight">32sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.LabelLarge" parent="@style/TextAppearance.AppCompat.Body1">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="android:letterSpacing">0.0071</item>
+        <item name="android:lineHeight">20sp</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="lineHeight">20sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.LabelMedium" parent="@style/TextAppearance.AppCompat.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="android:letterSpacing">0.0417</item>
+        <item name="android:lineHeight">16sp</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="lineHeight">16sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.LabelSmall" parent="@style/TextAppearance.AppCompat.Caption">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="android:letterSpacing">0.0455</item>
+        <item name="android:lineHeight">16sp</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="lineHeight">16sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.TitleLarge" parent="@style/TextAppearance.AppCompat.Title">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">28sp</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="lineHeight">28sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.TitleMedium" parent="@style/TextAppearance.AppCompat.Subhead">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="android:letterSpacing">0.0094</item>
+        <item name="android:lineHeight">24sp</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="lineHeight">24sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.TitleSmall" parent="@style/TextAppearance.AppCompat.Subhead">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="android:letterSpacing">0.0071</item>
+        <item name="android:lineHeight">20sp</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="lineHeight">20sp</item>
+    </style>
+    <style name="Title1" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/title_1_text_size</item>
+        <item name="android:lineSpacingExtra">8sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/dimen_32</item>
+        <item name="lineHeight">@dimen/dimen_32</item>
+    </style>
+    <style name="Title1.Bold.V3" parent="@style/Title1">
+        <item name="android:textSize">@dimen/title_1_text_size_v3</item>
+        <item name="android:textStyle">0x1</item>
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:lineHeight">@dimen/title_1_line_height_v3</item>
+        <item name="fontFamily">@font/inter_bold</item>
+        <item name="lineHeight">@dimen/title_1_line_height_v3</item>
+    </style>
+    <style name="Title1.V3" parent="@style/Title1">
+        <item name="android:textSize">@dimen/title_1_text_size_v3</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:lineHeight">@dimen/title_1_line_height_v3</item>
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="lineHeight">@dimen/title_1_line_height_v3</item>
+    </style>
+    <style name="Title2" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/title_2_text_size</item>
+        <item name="android:lineSpacingExtra">4sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/dimen_24</item>
+        <item name="lineHeight">@dimen/dimen_24</item>
+    </style>
+    <style name="Title2.Bold.V3" parent="@style/Title2">
+        <item name="android:textStyle">0x1</item>
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:lineHeight">@dimen/title_2_line_height</item>
+        <item name="fontFamily">@font/inter_bold</item>
+        <item name="lineHeight">@dimen/title_2_line_height</item>
+    </style>
+    <style name="Title2.V3" parent="@style/Title2">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:lineHeight">@dimen/title_2_line_height</item>
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="lineHeight">@dimen/title_2_line_height</item>
+    </style>
+    <style name="Title3" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/title_3_text_size</item>
+        <item name="android:lineSpacingExtra">6sp</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="android:lineHeight">@dimen/dimen_24</item>
+        <item name="lineHeight">@dimen/dimen_24</item>
+    </style>
+    <style name="Title3.Bold.V3" parent="@style/Title3">
+        <item name="android:textStyle">0x1</item>
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/title_3_line_height</item>
+        <item name="fontFamily">@font/inter_bold</item>
+        <item name="lineHeight">@dimen/title_3_line_height</item>
+    </style>
+    <style name="Title3.Medium.V3" parent="@style/Title3">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/title_3_line_height</item>
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="lineHeight">@dimen/title_3_line_height</item>
+    </style>
+    <style name="Title3.V3" parent="@style/Title3">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/title_3_line_height</item>
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="lineHeight">@dimen/title_3_line_height</item>
+    </style>
+    <style name="Title4" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/title_4_text_size</item>
+        <item name="android:lineSpacingExtra">8sp</item>
+        <item name="android:letterSpacing">0.03</item>
+        <item name="android:lineHeight">@dimen/dimen_24</item>
+        <item name="lineHeight">@dimen/dimen_24</item>
+    </style>
+    <style name="Title4.Bold.V3" parent="@style/Title4">
+        <item name="android:textStyle">0x1</item>
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/title_4_line_height</item>
+        <item name="fontFamily">@font/inter_bold</item>
+        <item name="lineHeight">@dimen/title_4_line_height</item>
+    </style>
+    <style name="Title4.Medium.V3" parent="@style/Title4">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/title_4_line_height</item>
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="lineHeight">@dimen/title_4_line_height</item>
+    </style>
+    <style name="Title4.SemiBold.V3" parent="@style/Title4">
+        <item name="android:fontFamily">@font/inter_semi_bold</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/title_4_line_height</item>
+        <item name="fontFamily">@font/inter_semi_bold</item>
+        <item name="lineHeight">@dimen/title_4_line_height</item>
+    </style>
+    <style name="Title4.V3" parent="@style/Title4">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/title_4_line_height</item>
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="lineHeight">@dimen/title_4_line_height</item>
+    </style>
+    <style name="TransparentActivity" parent="@style/Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation</item>
+        <item name="android:background">#33000000</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="UltraBody" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/body_text_size</item>
+        <item name="android:lineSpacingExtra">3sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/dimen_16</item>
+        <item name="lineHeight">@dimen/dimen_16</item>
+    </style>
+    <style name="UltraCaption" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/caption_text_size</item>
+        <item name="android:lineSpacingExtra">4sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/dimen_12</item>
+        <item name="lineHeight">@dimen/dimen_12</item>
+    </style>
+    <style name="UltraDisplay1" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/display_1_text_size</item>
+        <item name="android:lineSpacingExtra">1sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/dimen_48</item>
+        <item name="lineHeight">@dimen/dimen_48</item>
+    </style>
+    <style name="UltraDisplay2" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/display_2_text_size</item>
+        <item name="android:lineSpacingExtra">0sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/dimen_40</item>
+        <item name="lineHeight">@dimen/dimen_40</item>
+    </style>
+    <style name="UltraDisplay3" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/display_3_text_size</item>
+        <item name="android:lineSpacingExtra">1sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/dimen_36</item>
+        <item name="lineHeight">@dimen/dimen_36</item>
+    </style>
+    <style name="UltraSubtext" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/subtext_text_size</item>
+        <item name="android:lineSpacingExtra">1sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/dimen_16</item>
+        <item name="lineHeight">@dimen/dimen_16</item>
+    </style>
+    <style name="UltraTitle1" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/title_1_text_size</item>
+        <item name="android:lineSpacingExtra">3sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/dimen_28</item>
+        <item name="lineHeight">@dimen/dimen_28</item>
+    </style>
+    <style name="UltraTitle2" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/title_2_text_size</item>
+        <item name="android:lineSpacingExtra">0sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/dimen_24</item>
+        <item name="lineHeight">@dimen/dimen_24</item>
+    </style>
+    <style name="UltraTitle3" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/title_3_text_size</item>
+        <item name="android:lineSpacingExtra">2sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/dimen_20</item>
+        <item name="lineHeight">@dimen/dimen_20</item>
+    </style>
+    <style name="UltraTitle4" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/title_4_text_size</item>
+        <item name="android:lineSpacingExtra">5sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:lineHeight">@dimen/dimen_20</item>
+        <item name="lineHeight">@dimen/dimen_20</item>
+    </style>
+    <style name="WhiteBackgroundDialogTheme" parent="@android:style/Theme.Material.Dialog.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:fadingEdge">0x0</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowOverscan">true</item>
+        <item name="android:windowContentTransitions">false</item>
+    </style>
+    <style name="WhiteBackgroundTheme" parent="@android:style/Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:fadingEdge">0x0</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowOverscan">true</item>
+        <item name="android:windowContentTransitions">false</item>
+    </style>
+    <style name="Widget.Material3.AppBarLayout" parent="@style/Widget.MaterialComponents.AppBarLayout.Surface">
+        <item name="android:background">?attr/colorSurface</item>
+        <item name="android:stateListAnimator">@animator/m3_appbar_state_list_animator</item>
+        <item name="android:outlineSpotShadowColor">@android:color/transparent</item>
+        <item name="android:outlineAmbientShadowColor">@android:color/transparent</item>
+        <item name="liftOnScroll">true</item>
+        <item name="liftOnScrollColor">?attr/colorSurfaceContainer</item>
+    </style>
+    <style name="Widget.Material3.BottomNavigationView" parent="@style/Base.Widget.Material3.BottomNavigationView">
+        <item name="android:outlineSpotShadowColor">@android:color/transparent</item>
+        <item name="android:outlineAmbientShadowColor">@android:color/transparent</item>
+    </style>
+    <style name="Widget.Material3.SearchBar" parent="@android:style/Widget">
+        <item name="android:textAppearance">@style/TextAppearance.Material3.SearchBar</item>
+        <item name="android:minHeight">@dimen/m3_searchbar_height</item>
+        <item name="android:paddingStart">@dimen/m3_searchbar_padding_start</item>
+        <item name="android:outlineSpotShadowColor">@android:color/transparent</item>
+        <item name="android:outlineAmbientShadowColor">@android:color/transparent</item>
+        <item name="backgroundTint">?attr/colorSurfaceContainerHigh</item>
+        <item name="defaultMarginsEnabled">true</item>
+        <item name="defaultScrollFlagsEnabled">true</item>
+        <item name="elevation">@dimen/m3_searchbar_elevation</item>
+        <item name="enforceMaterialTheme">true</item>
+        <item name="hideNavigationIcon">false</item>
+        <item name="materialThemeOverlay">@style/ThemeOverlay.Material3.Search</item>
+        <item name="maxButtonHeight">@dimen/m3_searchbar_height</item>
+        <item name="shapeAppearance">?attr/shapeAppearanceMediumComponent</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.Material3.SearchBar</item>
+    </style>
+    <style name="Widget.Material3.Toolbar" parent="@style/Widget.AppCompat.Toolbar">
+        <item name="android:outlineSpotShadowColor">@android:color/transparent</item>
+        <item name="android:outlineAmbientShadowColor">@android:color/transparent</item>
+        <item name="contentInsetStartWithNavigation">0dp</item>
+        <item name="subtitleTextAppearance">?attr/textAppearanceTitleMedium</item>
+        <item name="titleTextAppearance">?attr/textAppearanceTitleLarge</item>
+    </style>
+    <style name="vip_cashback_options_medium" parent="">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">#222222</item>
+        <item name="android:lineSpacingExtra">8sp</item>
+        <item name="android:fontFamily">@string/font_family_roboto_medium</item>
+    </style>
+</resources>

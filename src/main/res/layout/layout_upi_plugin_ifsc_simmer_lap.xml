@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.one97.paytm.pluginupi.common.widget.UpiPluginShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ifsc_shimmer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:auto_start="true"
+    app:base_alpha="0.4"
+    app:shimmer_duration="1000">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <View
+            android:id="@+id/circle"
+            android:background="@drawable/lap_ifsc_shimmer"
+            android:layout_width="@dimen/dimen_36dp"
+            android:layout_height="@dimen/dimen_36dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+        <RelativeLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginStart="@dimen/dimen_16dp">
+            <View
+                android:id="@+id/view_1"
+                android:background="@color/color_CACACA"
+                android:layout_width="@dimen/dimen_160dp"
+                android:layout_height="@dimen/dimen_18dp"/>
+            <View
+                android:id="@+id/view_2"
+                android:background="@color/color_CACACA"
+                android:layout_width="@dimen/dimen_250dp"
+                android:layout_height="@dimen/dimen_12dp"
+                android:layout_marginTop="@dimen/dimen_4dp"
+                android:layout_below="@+id/view_1"/>
+        </RelativeLayout>
+    </LinearLayout>
+</net.one97.paytm.pluginupi.common.widget.UpiPluginShimmerFrameLayout>

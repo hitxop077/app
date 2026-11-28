@@ -1,0 +1,777 @@
+{
+    "page_id": 7961,
+    "page_name": "FLYOUT",
+    "context": {
+        "user": {
+            "user_stage": "ALL_UPSELL",
+            "i_user": false
+        },
+        "request_id": "9065cec2-81b5-4975-aba7-8573a7c5207a-06101227",
+        "serv_by": "j21"
+    },
+    "paytm_logo_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/paytm_logo.png",
+    "page": [
+        {
+            "id": 350580,
+            "views": [
+                {
+                    "id": 350580,
+                    "type": "sticky-text-header",
+                    "title": "Flyout Paytm Logo",
+                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view/348786/1753268224136.png",
+                    "seourl": "https://storefront.paytm.com",
+                    "items": [
+                        {
+                            "id": 3184846,
+                            "name": "Paytm logo",
+                            "url": "javascript://",
+                            "url_type": "nolink",
+                            "item_type": "icon",
+                            "source": "storefrontFallback",
+                            "seourl": "javascript://",
+                            "image_url": "https://assetscdn1.paytm.com/images/wap/production/20260922/1790093431110.png",
+                            "alt_image_url": "https://assetscdn1.paytm.com/images/wap/production/20260922/1790093431211.png",
+                            "item_id": 0,
+                            "priority": 0,
+                            "reason": "SF|ws-fallback|MS|lifecycle-disabled"
+                        }
+                    ],
+                    "datasources": [
+                        {
+                            "manage_by_ct": 1
+                        }
+                    ],
+                    "properties": {
+                        "show_reminder": "true",
+                        "storefront_ui_type": "v1",
+                        "theme": "light"
+                    },
+                    "meta_layout": {
+                        "bg_gradient": [
+                            "#AADCFC",
+                            "#C2E6FF",
+                            "#EBF2F7",
+                            "#EDF2F6",
+                            "#F0F3F5"
+                        ],
+                        "is_peakin": false
+                    }
+                }
+            ]
+        },
+        {
+            "id": 352881,
+            "views": [
+                {
+                    "id": 352881,
+                    "type": "custom",
+                    "title": "user_profile_details",
+                    "items": [
+                        {
+                            "id": 3202912,
+                            "name": "Receive money on Paytm from all UPI apps",
+                            "url": "javascript://",
+                            "url_type": "nolink",
+                            "source": "storefrontFallback",
+                            "seourl": "javascript://",
+                            "layout": {
+                                "text_color": "#000000",
+                                "bg_color": "#fff2cc"
+                            },
+                            "item_id": 0,
+                            "priority": 0,
+                            "cta": {
+                                "bg_color": "#000000",
+                                "label": "Allow",
+                                "text_color": "#000000",
+                                "label_text_color": "#ffffff",
+                                "url": "paytmmp://mini-app?aId=bf0fde1e742c426bbaacadab0e33b09e&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2UsInBob2VuaXhQb3B1cCI6dHJ1ZSwibG9hZGVyX29wYXF1ZW5lc3MiOjAsInJlbmRlcldpdGhpblNhZmVBcmVhIjpmYWxzZX0sInBhcmFtcyI6Ij9pc3RiZz10cnVlIiwicGF0aCI6Ii8jL210L3VwaS1tYXBwZXItbW9kYWwifQ==&utm_source=flyout"
+                            },
+                            "reason": "SF|ws-fallback|MS|lifecycle-disabled",
+                            "ga_category": "UPI",
+                            "custom_properties": {
+                                "custom_type": "mapper"
+                            }
+                        },
+                        {
+                            "id": 3202913,
+                            "name": "Receive money on Paytm from all UPI apps",
+                            "url": "javascript://",
+                            "url_type": "nolink",
+                            "source": "storefrontFallback",
+                            "seourl": "javascript://",
+                            "layout": {
+                                "text_color": "#000000",
+                                "bg_color": "#ffffff"
+                            },
+                            "item_id": 0,
+                            "priority": 0,
+                            "cta": {
+                                "bg_color": "#1576db",
+                                "label": "Allow",
+                                "text_color": "#ffffff",
+                                "label_text_color": "#ffffff",
+                                "url": "paytmmp://mini-app?aId=bf0fde1e742c426bbaacadab0e33b09e&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2UsInBob2VuaXhQb3B1cCI6dHJ1ZSwibG9hZGVyX29wYXF1ZW5lc3MiOjAsInJlbmRlcldpdGhpblNhZmVBcmVhIjpmYWxzZX0sInBhcmFtcyI6Ij9pc3RiZz10cnVlIiwicGF0aCI6Ii8jL210L3VwaS1tYXBwZXItbW9kYWwifQ==&utm_source=flyout"
+                            },
+                            "reason": "SF|ws-fallback|MS|lifecycle-disabled",
+                            "ga_category": "UPI",
+                            "custom_properties": {
+                                "custom_type": "mapper"
+                            }
+                        },
+                        {
+                            "id": 3193354,
+                            "name": "Edit Profile Image CTA",
+                            "url": "javascript://",
+                            "url_type": "nolink",
+                            "source": "storefrontFallback",
+                            "seourl": "javascript://",
+                            "item_id": 0,
+                            "priority": 0,
+                            "cta": {
+                                "url": "paytmmp://mini-app?aId=940542f833d04ec0a712172bb1ca6ea2&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXRoIjoiL2g1c2V0dGluZ3MvdjEvaW5kZXguaHRtbCMvcHJvZmlsZSJ9",
+                                "label": "Edit Icon"
+                            },
+                            "reason": "SF|ws-fallback|MS|lifecycle-disabled",
+                            "ga_category": "UPI",
+                            "custom_properties": {
+                                "custom_type": "edit_profile"
+                            }
+                        }
+                    ],
+                    "datasources": [
+                        {
+                            "manage_by_ct": 1
+                        }
+                    ],
+                    "views": [
+                        {
+                            "id": 352882,
+                            "type": "list-small-ti",
+                            "title": "Yellow strip",
+                            "seourl": "https://storefront.paytm.com",
+                            "items": [
+                                {
+                                    "id": 3229090,
+                                    "name": "Receive money on Paytm from all UPI apps",
+                                    "url": "javascript://",
+                                    "url_type": "nolink",
+                                    "source": "widgetServe",
+                                    "tag": "mapper_consent",
+                                    "seourl": "javascript://",
+                                    "layout": {
+                                        "text_color": "#101010",
+                                        "bg_color": "#fff2cc"
+                                    },
+                                    "bannerId": "3229090",
+                                    "subContext": "list-small-ti",
+                                    "ct_campaign_id": "1784615090_20261006",
+                                    "j": "239324179",
+                                    "slotId": "5",
+                                    "ct_variant_id": "Variant A",
+                                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3229090/687710079846897.png",
+                                    "item_id": 0,
+                                    "priority": 500,
+                                    "cta": {
+                                        "bg_color": "#101010",
+                                        "label": "Allow",
+                                        "text_color": "#000000",
+                                        "label_text_color": "#ffffff",
+                                        "url_type": "embed",
+                                        "url": "paytmmp://mini-app?aId=bf0fde1e742c426bbaacadab0e33b09e&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2UsInBob2VuaXhQb3B1cCI6dHJ1ZSwibG9hZGVyX29wYXF1ZW5lc3MiOjAsInJlbmRlcldpdGhpblNhZmVBcmVhIjpmYWxzZX0sInBhcmFtcyI6Ij9pc3RiZz10cnVlIiwicGF0aCI6Ii8jL210L3VwaS1tYXBwZXItbW9kYWwifQ==&utm_source=flyout"
+                                    },
+                                    "reason": "OVERRIDE",
+                                    "ga_category": "UPI",
+                                    "cmp_src": "cust-ocl"
+                                }
+                            ],
+                            "datasources": [
+                                {
+                                    "manage_by_ct": 1
+                                }
+                            ],
+                            "view_tag": "upgrade_upi_y_strip",
+                            "meta_layout": {
+                                "is_peakin": false,
+                                "show_scroll_indicator": false,
+                                "show_separator": false
+                            }
+                        }
+                    ],
+                    "properties": {
+                        "custom_type": "user_profile_details",
+                        "is_global": "true"
+                    },
+                    "view_tag": "sf_cache_view",
+                    "meta_layout": {
+                        "is_peakin": false,
+                        "show_scroll_indicator": false,
+                        "show_separator": false
+                    }
+                }
+            ]
+        },
+        {
+            "id": 351097,
+            "views": [
+                {
+                    "id": 351097,
+                    "type": "custom",
+                    "title": "user_qr_details",
+                    "items": [
+                        {
+                            "id": 3193367,
+                            "name": "QR Details",
+                            "url": "javascript://",
+                            "url_type": "nolink",
+                            "source": "storefrontFallback",
+                            "seourl": "javascript://",
+                            "layout": {
+                                "bg_gradient": [
+                                    "#101010"
+                                ]
+                            },
+                            "item_id": 0,
+                            "priority": 0,
+                            "reason": "SF|ws-fallback|MS|lifecycle-disabled",
+                            "ga_category": "UPI",
+                            "custom_properties": {
+                                "tick_animation": "https://paytmfirstchat-animation.paytm.com/chat/prod/animations/2024/12/TickAnimation.json",
+                                "custom_type": "qr_widget",
+                                "success_animation": "https://paytmfirstchat-animation.paytm.com/chat/prod/animations/2024/12/CoinShower.json",
+                                "auto_flip_duration": "6"
+                            }
+                        },
+                        {
+                            "id": 3193727,
+                            "name": "QR Add Widget",
+                            "url": "javascript://",
+                            "url_type": "nolink",
+                            "source": "storefrontFallback",
+                            "seourl": "javascript://",
+                            "item_id": 0,
+                            "priority": 0,
+                            "cta": {
+                                "url": "paytmmp://addoswidget?type=profile_qr&skipLevel=1&source=receive_money",
+                                "url_type": "embed",
+                                "label": "Add QR to Home"
+                            },
+                            "reason": "SF|ws-fallback|MS|lifecycle-disabled",
+                            "ga_category": "UPI",
+                            "custom_properties": {
+                                "custom_type": "add_qr_cta"
+                            }
+                        },
+                        {
+                            "id": 3193368,
+                            "name": "QR Bank Widget",
+                            "url": "javascript://",
+                            "url_type": "nolink",
+                            "source": "storefrontFallback",
+                            "seourl": "javascript://",
+                            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3193343/39073896873361483.png",
+                            "item_id": 0,
+                            "priority": 0,
+                            "reason": "SF|ws-fallback|MS|lifecycle-disabled",
+                            "custom_properties": {
+                                "custom_type": "qr_bank_widget"
+                            }
+                        },
+                        {
+                            "id": 3193372,
+                            "name": "QR Share Widget",
+                            "url": "javascript://",
+                            "url_type": "nolink",
+                            "source": "storefrontFallback",
+                            "tag": "normal",
+                            "seourl": "javascript://",
+                            "layout": {},
+                            "subtitle": "Send money here 👆\r\n\r\nNew offer, don't miss! Use Paytm to scan this QR code and get assured Gold Coins 🪙🪙.\r\n\r\nNote: If you use 'Gallery' option on scanner, you will be able to pay upto ₹2,000. For sending higher amounts, enter my UPI id:\r\n{{vpa_handle}}",
+                            "item_id": 0,
+                            "priority": 0,
+                            "cta": {
+                                "label": "Share"
+                            },
+                            "reason": "SF|ws-fallback|MS|lifecycle-disabled",
+                            "ga_category": "UPI",
+                            "custom_properties": {
+                                "custom_type": "share_cta"
+                            }
+                        }
+                    ],
+                    "datasources": [
+                        {
+                            "manage_by_ct": 1
+                        }
+                    ],
+                    "properties": {
+                        "custom_type": "user_qr_details",
+                        "is_global": "true"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 351858,
+            "views": [
+                {
+                    "id": 351858,
+                    "type": "thin-small",
+                    "title": "thin small",
+                    "items": [],
+                    "datasources": [
+                        {
+                            "manage_by_ct": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 351485,
+            "views": [
+                {
+                    "id": 351485,
+                    "type": "thin-small",
+                    "title": "Testing_Bioauth",
+                    "items": [],
+                    "datasources": [
+                        {
+                            "manage_by_ct": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 353048,
+            "views": [
+                {
+                    "id": 353048,
+                    "type": "list-small-ti",
+                    "title": "Settings",
+                    "image_url": "https://assetscdn1.paytm.com/images/catalog/view/1717477991448.png",
+                    "seourl": "https://user",
+                    "items": [
+                        {
+                            "id": 3228615,
+                            "name": "Pocket Money",
+                            "url": "paytmmp://mini-app?aId=bf0fde1e742c426bbaacadab0e33b09e&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXRoIjoiLyMvbXQvdXBpLWNpcmNsZSJ9&utm_source=flyout",
+                            "url_type": "embed",
+                            "source": "widgetServe",
+                            "tag": "Pocket Money",
+                            "seourl": "paytmmp://mini-app?aId=bf0fde1e742c426bbaacadab0e33b09e&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXRoIjoiLyMvbXQvdXBpLWNpcmNsZSJ9&utm_source=flyout",
+                            "layout": {
+                                "label": "New",
+                                "label_bgcolor": "#feec03",
+                                "label_text_color": "#000000"
+                            },
+                            "bannerId": "3228615",
+                            "subContext": "list-small-ti",
+                            "ct_campaign_id": "1778835640_20261006",
+                            "j": "239324179",
+                            "slotId": "2",
+                            "ct_variant_id": "Variant A",
+                            "image_url": "https://assetscdn1.paytm.com/images/wap/production/20260427/1777285678300.png",
+                            "subtitle": "Give your dependents UPI access with UPI Circle — fully under your control",
+                            "item_id": 0,
+                            "priority": 100,
+                            "reason": "OVERRIDE",
+                            "cmp_src": "cust-ocl"
+                        },
+                        {
+                            "id": 3184513,
+                            "name": "UPI & Payment Settings",
+                            "url": "paytmmp://upi_landing",
+                            "url_type": "upi_landing",
+                            "source": "storefrontFallback",
+                            "seourl": "paytmmp://upi_landing",
+                            "image_url": "https://assetscdn1.paytm.com/images/wap/production/20251031/1761892291547.png",
+                            "subtitle": "UPI PIN, Bank Accounts & more",
+                            "item_id": 0,
+                            "priority": 0,
+                            "reason": "SF|ws-fallback|MS|lifecycle-disabled"
+                        },
+                        {
+                            "id": 3184518,
+                            "name": "Automatic Payments",
+                            "url": "paytmmp://upi_mandate_landing",
+                            "url_type": "embed",
+                            "source": "storefrontFallback",
+                            "seourl": "paytmmp://upi_mandate_landing",
+                            "image_url": "https://assetscdn1.paytm.com/images/wap/production/20251031/1761893325102.png",
+                            "subtitle": "Manage all your UPI Automatic Payments",
+                            "item_id": 0,
+                            "priority": 0,
+                            "reason": "SF|ws-fallback|MS|lifecycle-disabled"
+                        },
+                        {
+                            "id": 3228122,
+                            "name": "Orders & Bookings",
+                            "url": "paytmmp://mini-app?aId=2f2d2a90347d48fcb66846ffd2461a07",
+                            "url_type": "embed",
+                            "source": "storefrontFallback",
+                            "seourl": "paytmmp://mini-app?aId=2f2d2a90347d48fcb66846ffd2461a07",
+                            "image_url": "https://assetscdn1.paytm.com/images/wap/production/20251031/1761893338912.png",
+                            "subtitle": "Payments, Recharge, Travel & Others",
+                            "item_id": 0,
+                            "priority": 0,
+                            "reason": "SF|ws-fallback|MS|lifecycle-disabled"
+                        },
+                        {
+                            "id": 3184520,
+                            "name": "Profile",
+                            "url": "paytmmp://mini-app?aId=940542f833d04ec0a712172bb1ca6ea2&data=eyJzcGFyYW1zIjp7ImlzRGFya01vZGUiOnRydWV9LCJwYXJhbXMiOiI/bGFuZGluZz10cnVlIiwicGF0aCI6Ii9oNXNldHRpbmdzL3YxL2luZGV4Lmh0bWwjL3NldHRpbmdzL3Byb2ZpbGUtc2V0dGluZ3MifQ==",
+                            "url_type": "embed",
+                            "source": "storefrontFallback",
+                            "seourl": "paytmmp://mini-app?aId=940542f833d04ec0a712172bb1ca6ea2&data=eyJzcGFyYW1zIjp7ImlzRGFya01vZGUiOnRydWV9LCJwYXJhbXMiOiI/bGFuZGluZz10cnVlIiwicGF0aCI6Ii9oNXNldHRpbmdzL3YxL2luZGV4Lmh0bWwjL3NldHRpbmdzL3Byb2ZpbGUtc2V0dGluZ3MifQ==",
+                            "image_url": "https://assetscdn1.paytm.com/images/wap/production/20251031/1761893352309.png",
+                            "subtitle": "Privacy, Notification & Language",
+                            "item_id": 0,
+                            "priority": 0,
+                            "reason": "SF|ws-fallback|MS|lifecycle-disabled"
+                        },
+                        {
+                            "id": 3255544,
+                            "name": "Refer & Win",
+                            "url": "paytmmp://mini-app?aId=ea138d54553442149d159a00a05ff92b&data=eyJzcGFyYW1zIjp7InBheXRtU2hvd1RpdGxlQmFyIjpmYWxzZSwiaXNEYXJrTW9kZSI6dHJ1ZX0sInBhcmFtcyI6Ij9yY2c9R0xPQkFMJnRhZz1yZWZlcnJhbF9hbGwmdXRtX3NvdXJjZT1mbHlvdXQiLCJwYXRoIjoiL2g1Z3Jvd3RoL3YxL2luZGV4Lmh0bWwjL3JlZmVycmFsIn0=",
+                            "url_type": "embed",
+                            "source": "storefrontFallback",
+                            "seourl": "paytmmp://mini-app?aId=ea138d54553442149d159a00a05ff92b&data=eyJzcGFyYW1zIjp7InBheXRtU2hvd1RpdGxlQmFyIjpmYWxzZSwiaXNEYXJrTW9kZSI6dHJ1ZX0sInBhcmFtcyI6Ij9yY2c9R0xPQkFMJnRhZz1yZWZlcnJhbF9hbGwmdXRtX3NvdXJjZT1mbHlvdXQiLCJwYXRoIjoiL2g1Z3Jvd3RoL3YxL2luZGV4Lmh0bWwjL3JlZmVycmFsIn0=",
+                            "image_url": "https://assetscdn1.paytm.com/images/wap/production/20260902/1788353580561.png",
+                            "subtitle": "Assured Cashback",
+                            "item_id": 0,
+                            "priority": 0,
+                            "reason": "SF|ws-fallback|MS|lifecycle-disabled"
+                        },
+                        {
+                            "id": 3184521,
+                            "name": "Help & Support",
+                            "url": "paytmmp://contactus",
+                            "url_type": "embed",
+                            "source": "storefrontFallback",
+                            "seourl": "paytmmp://contactus",
+                            "image_url": "https://assetscdn1.paytm.com/images/wap/production/20251031/1761893366916.png",
+                            "subtitle": "Customer Support, Your Queries & FAQs",
+                            "item_id": 0,
+                            "priority": 0,
+                            "reason": "SF|ws-fallback|MS|lifecycle-disabled"
+                        },
+                        {
+                            "id": 3262329,
+                            "name": "MyUPI",
+                            "url": "paytmmp://mini-app?aId=bf0fde1e742c426bbaacadab0e33b09e&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXRoIjoiLyMvdXBpL3VwaS1oZWxwIn0=",
+                            "url_type": "embed",
+                            "source": "widgetServe",
+                            "tag": "UPI_Help",
+                            "seourl": "paytmmp://mini-app?aId=bf0fde1e742c426bbaacadab0e33b09e&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXRoIjoiLyMvdXBpL3VwaS1oZWxwIn0=",
+                            "bannerId": "3262329",
+                            "subContext": "list-small-ti",
+                            "ct_campaign_id": "1789753574_20261006",
+                            "j": "239324179",
+                            "slotId": "18",
+                            "ct_variant_id": "Variant A",
+                            "image_url": "https://assetscdn1.paytm.com/images/wap/production/20260905/1788629159250.png",
+                            "subtitle": "Help for Payments, Mandates & Services",
+                            "item_id": 0,
+                            "priority": 100,
+                            "reason": "OVERRIDE",
+                            "cmp_src": "cust-ocl"
+                        },
+                        {
+                            "id": 3193314,
+                            "name": "Appearance",
+                            "url": "paytmmp://mini-app?aId=940542f833d04ec0a712172bb1ca6ea2&data=eyJzcGFyYW1zIjp7ImlzRGFya01vZGUiOnRydWUsInNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXJhbXMiOiI/bGFuZGluZz10cnVlIiwicGF0aCI6Ii9oNXNldHRpbmdzL3YxL2luZGV4Lmh0bWwjL3NldHRpbmdzL2FwcGVhcmFuY2UifQ==",
+                            "url_type": "embed",
+                            "source": "storefrontFallback",
+                            "tag": "logout",
+                            "seourl": "paytmmp://mini-app?aId=940542f833d04ec0a712172bb1ca6ea2&data=eyJzcGFyYW1zIjp7ImlzRGFya01vZGUiOnRydWUsInNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXJhbXMiOiI/bGFuZGluZz10cnVlIiwicGF0aCI6Ii9oNXNldHRpbmdzL3YxL2luZGV4Lmh0bWwjL3NldHRpbmdzL2FwcGVhcmFuY2UifQ==",
+                            "image_url": "https://assetscdn1.paytm.com/images/wap/production/20251201/1764588555223.png",
+                            "subtitle": "Experience Dark Mode (Beta) on select pages, stay tuned for more!",
+                            "item_id": 0,
+                            "priority": 0,
+                            "reason": "SF|ws-fallback|MS|lifecycle-disabled"
+                        }
+                    ],
+                    "datasources": [
+                        {
+                            "manage_by_ct": 1
+                        }
+                    ],
+                    "meta_layout": {
+                        "is_peakin": false,
+                        "show_scroll_indicator": false,
+                        "show_separator": false
+                    },
+                    "view_tab": {
+                        "url": "paytmmp://search?landing_url=https://storefront.paytm.com/v2/h/flyout-search-landing-page&no_result_url=https://storefront.paytm.com/v2/h/flyout-search-no-result-page&vertical=settings&vertical_id=100",
+                        "image_url": "https://assetscdn1.paytm.com/images/catalog/view/1778740856304.png",
+                        "image_alignment": "right",
+                        "type": "image"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 350519,
+            "views": [
+                {
+                    "id": 350519,
+                    "type": "smart-status-ti",
+                    "title": "Smart TI Status",
+                    "items": [],
+                    "datasources": [
+                        {
+                            "manage_by_ct": 1
+                        }
+                    ],
+                    "views": [
+                        {
+                            "id": 350527,
+                            "type": "card-ti",
+                            "title": "Card TI",
+                            "seourl": "https://user",
+                            "items": [
+                                {
+                                    "id": 3192005,
+                                    "title": "Paytm Security Shield",
+                                    "url": "paytmmp://login?screen=activateAppLock&requestCode=5555",
+                                    "url_type": "embed",
+                                    "source": "widgetServe",
+                                    "tag": "activate",
+                                    "seourl": "paytmmp://login?screen=activateAppLock&requestCode=5555",
+                                    "bannerId": "3192005",
+                                    "subContext": "card-ti",
+                                    "ct_campaign_id": "1764070808_20261006",
+                                    "j": "239324179",
+                                    "slotId": "1",
+                                    "ct_variant_id": "Variant A",
+                                    "image_url": "https://assetscdn1.paytm.com/images/wap/production/20251031/1761904576535.png",
+                                    "subtitle": "Protect your account",
+                                    "item_id": 0,
+                                    "priority": 1000,
+                                    "reason": "OVERRIDE",
+                                    "custom_properties": {
+                                        "vkeys": [
+                                            [
+                                                "isDark"
+                                            ]
+                                        ]
+                                    },
+                                    "cta": {
+                                        "label": "Activate",
+                                        "alt_label": "Active",
+                                        "icon_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3189978/30942305032574854.png",
+                                        "url": "paytmmp://login?screen=activateAppLock&requestCode=5555",
+                                        "url_type": "embed"
+                                    },
+                                    "metadataSourceId": "1",
+                                    "cmp_src": "cust-ocl"
+                                },
+                                {
+                                    "id": 3192006,
+                                    "title": "Paytm Security Shield",
+                                    "url": "paytmmp://login?screen=activateAppLock&requestCode=5555",
+                                    "url_type": "embed",
+                                    "source": "widgetServe",
+                                    "tag": "setAppLock",
+                                    "seourl": "paytmmp://login?screen=activateAppLock&requestCode=5555",
+                                    "bannerId": "3192006",
+                                    "subContext": "card-ti",
+                                    "ct_campaign_id": "1764070808_20261006",
+                                    "j": "239324179",
+                                    "slotId": "2",
+                                    "ct_variant_id": "Variant B",
+                                    "image_url": "https://assetscdn1.paytm.com/images/wap/production/20251031/1761904591186.png",
+                                    "subtitle": "Protect your account",
+                                    "item_id": 0,
+                                    "priority": 1000,
+                                    "reason": "OVERRIDE",
+                                    "custom_properties": {
+                                        "vkeys": [
+                                            [
+                                                "isDark"
+                                            ]
+                                        ]
+                                    },
+                                    "cta": {
+                                        "label": "Activate",
+                                        "alt_label": "Active",
+                                        "icon_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3189978/30942305032574854.png",
+                                        "url": "paytmmp://login?screen=activateAppLock&requestCode=5555",
+                                        "url_type": "embed"
+                                    },
+                                    "metadataSourceId": "1",
+                                    "cmp_src": "cust-ocl"
+                                },
+                                {
+                                    "id": 3184751,
+                                    "title": "Paytm Security Shield",
+                                    "url": "paytmmp://login?screen=activateAppLock&requestCode=5555",
+                                    "url_type": "embed",
+                                    "source": "widgetServe",
+                                    "tag": "activate",
+                                    "seourl": "paytmmp://login?screen=activateAppLock&requestCode=5555",
+                                    "bannerId": "3184751",
+                                    "subContext": "card-ti",
+                                    "ct_campaign_id": "1764070808_20261006",
+                                    "j": "239324179",
+                                    "slotId": "3",
+                                    "ct_variant_id": "Variant C",
+                                    "image_url": "https://assetscdn1.paytm.com/images/wap/production/20251031/1761904576535.png",
+                                    "subtitle": "Protect your account",
+                                    "item_id": 0,
+                                    "priority": 1000,
+                                    "reason": "OVERRIDE",
+                                    "ga_category": "UPI",
+                                    "custom_properties": {
+                                        "vkeys": [
+                                            [
+                                                "!isDark"
+                                            ]
+                                        ]
+                                    },
+                                    "cta": {
+                                        "label": "Activate",
+                                        "alt_label": "Active",
+                                        "icon_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3189978/30942305032574854.png",
+                                        "url": "paytmmp://login?screen=activateAppLock&requestCode=5555",
+                                        "url_type": "embed"
+                                    },
+                                    "metadataSourceId": "1",
+                                    "cmp_src": "cust-ocl"
+                                },
+                                {
+                                    "id": 3184752,
+                                    "title": "Paytm Security Shield",
+                                    "url": "paytmmp://login?screen=activateAppLock&requestCode=5555",
+                                    "url_type": "embed",
+                                    "source": "widgetServe",
+                                    "tag": "setAppLock",
+                                    "seourl": "paytmmp://login?screen=activateAppLock&requestCode=5555",
+                                    "bannerId": "3184752",
+                                    "subContext": "card-ti",
+                                    "ct_campaign_id": "1764070808_20261006",
+                                    "j": "239324179",
+                                    "slotId": "4",
+                                    "ct_variant_id": "Variant D",
+                                    "image_url": "https://assetscdn1.paytm.com/images/wap/production/20251031/1761904591186.png",
+                                    "subtitle": "Protect your account",
+                                    "item_id": 0,
+                                    "priority": 1000,
+                                    "reason": "OVERRIDE",
+                                    "custom_properties": {
+                                        "vkeys": [
+                                            [
+                                                "!isDark"
+                                            ]
+                                        ]
+                                    },
+                                    "cta": {
+                                        "label": "Activate",
+                                        "alt_label": "Active",
+                                        "icon_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3189978/30942305032574854.png",
+                                        "url": "paytmmp://login?screen=activateAppLock&requestCode=5555",
+                                        "url_type": "embed"
+                                    },
+                                    "metadataSourceId": "1",
+                                    "cmp_src": "cust-ocl"
+                                }
+                            ],
+                            "datasources": [
+                                {
+                                    "manage_by_ct": 1
+                                }
+                            ],
+                            "properties": {
+                                "vkeys": [
+                                    [
+                                        "!security_shield"
+                                    ]
+                                ]
+                            },
+                            "view_tag": "security_shield"
+                        },
+                        {
+                            "id": 350760,
+                            "type": "card-ti",
+                            "title": "Card TI",
+                            "items": [],
+                            "datasources": [
+                                {
+                                    "manage_by_ct": 1
+                                }
+                            ],
+                            "properties": {
+                                "vkeys": [
+                                    [
+                                        "!personalised_upi_id"
+                                    ]
+                                ]
+                            },
+                            "view_tag": "personalised_upi_id"
+                        }
+                    ],
+                    "view_tag": "sf_cache_view",
+                    "config": {
+                        "source_field": "view.views",
+                        "method": "sf-local-cache",
+                        "datasource_type": "vertical_data_formatting",
+                        "destination_field": "views",
+                        "type": "array"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 354579,
+            "views": [
+                {
+                    "id": 354579,
+                    "type": "custom",
+                    "title": "Flyout footer",
+                    "items": [
+                        {
+                            "id": 3255603,
+                            "name": "Policies",
+                            "url": "paytmmp://external?url=https://paytm.com/company/terms-and-conditions?company=one97&tab=privacy",
+                            "url_type": "embed",
+                            "source": "storefront",
+                            "seourl": "paytmmp://external?url=https://paytm.com/company/terms-and-conditions?company=one97&tab=privacy",
+                            "layout": {},
+                            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1790093714186.png",
+                            "item_id": 0,
+                            "priority": 1,
+                            "ga_category": "/",
+                            "custom_properties": {
+                                "top_image_ratio": "5.82"
+                            }
+                        }
+                    ],
+                    "properties": {
+                        "custom_type": "flyout_footer"
+                    },
+                    "meta_layout": {
+                        "is_peakin": false,
+                        "show_scroll_indicator": false,
+                        "show_separator": false
+                    }
+                }
+            ]
+        }
+    ],
+    "totalViewCount": 8,
+    "footer_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/footer1.png",
+    "placeholder_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/placeholder.png",
+    "ga_key": "/h/flyout",
+    "entity_type": "category",
+    "entity_associated_with": 66704,
+    "ga_category": "/",
+    "vertical_name": "/",
+    "layout": {
+        "bg_slider": "#101010"
+    },
+    "storefront_ui_type": "v1",
+    "metadata": {},
+    "funnel_source": "flyout"
+}

@@ -1,0 +1,50 @@
+package n6gcj6;
+
+/* JADX INFO: loaded from: classes8.dex */
+public abstract class LNd998w {
+    public static final int castAdBreakMarkerColor = 2130969028;
+    public static final int castAdInProgressLabelTextAppearance = 2130969029;
+    public static final int castAdInProgressText = 2130969030;
+    public static final int castAdInProgressTextColor = 2130969031;
+    public static final int castAdLabelColor = 2130969032;
+    public static final int castAdLabelTextAppearance = 2130969033;
+    public static final int castAdLabelTextColor = 2130969034;
+    public static final int castBackground = 2130969035;
+    public static final int castBackgroundColor = 2130969036;
+    public static final int castButtonBackgroundColor = 2130969037;
+    public static final int castButtonColor = 2130969038;
+    public static final int castButtonText = 2130969039;
+    public static final int castButtonTextAppearance = 2130969040;
+    public static final int castClosedCaptionsButtonDrawable = 2130969041;
+    public static final int castControlButtons = 2130969042;
+    public static final int castDefaultAdPosterUrl = 2130969043;
+    public static final int castExpandedControllerLoadingIndicatorColor = 2130969044;
+    public static final int castExpandedControllerStyle = 2130969045;
+    public static final int castExpandedControllerToolbarStyle = 2130969046;
+    public static final int castFocusRadius = 2130969047;
+    public static final int castForward30ButtonDrawable = 2130969048;
+    public static final int castIntroOverlayStyle = 2130969049;
+    public static final int castLargePauseButtonDrawable = 2130969050;
+    public static final int castLargePlayButtonDrawable = 2130969051;
+    public static final int castLargeStopButtonDrawable = 2130969052;
+    public static final int castLiveIndicatorColor = 2130969053;
+    public static final int castMiniControllerLoadingIndicatorColor = 2130969054;
+    public static final int castMiniControllerStyle = 2130969055;
+    public static final int castMuteToggleButtonDrawable = 2130969056;
+    public static final int castPauseButtonDrawable = 2130969057;
+    public static final int castPlayButtonDrawable = 2130969058;
+    public static final int castProgressBarColor = 2130969059;
+    public static final int castRewind30ButtonDrawable = 2130969060;
+    public static final int castSeekBarProgressAndThumbColor = 2130969061;
+    public static final int castSeekBarProgressDrawable = 2130969062;
+    public static final int castSeekBarSecondaryProgressColor = 2130969063;
+    public static final int castSeekBarThumbDrawable = 2130969064;
+    public static final int castSeekBarTooltipBackgroundColor = 2130969065;
+    public static final int castSeekBarUnseekableProgressColor = 2130969066;
+    public static final int castShowImageThumbnail = 2130969067;
+    public static final int castSkipNextButtonDrawable = 2130969068;
+    public static final int castSkipPreviousButtonDrawable = 2130969069;
+    public static final int castStopButtonDrawable = 2130969070;
+    public static final int castSubtitleTextAppearance = 2130969071;
+    public static final int castTitleTextAppearance = 2130969072;
+}

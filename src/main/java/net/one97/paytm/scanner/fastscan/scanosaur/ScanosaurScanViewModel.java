@@ -1,0 +1,42 @@
+package net.one97.paytm.scanner.fastscan.scanosaur;
+
+import android.app.Application;
+import androidx.lifecycle.AfGFIA;
+import kotlin.Metadata;
+import kotlin.jvm.internal.Intrinsics;
+import net.one97.paytm.scanner.fastscan.BaseScanViewModel;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes3.dex */
+@Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0002\b\u0006\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0003\u001a\u00020\u0002¢\u0006\u0004\b\u0004\u0010\u0005J\r\u0010\u0007\u001a\u00020\u0006¢\u0006\u0004\b\u0007\u0010\bJ\u000f\u0010\t\u001a\u00020\u0006H\u0014¢\u0006\u0004\b\t\u0010\bR\u001d\u0010\u0010\u001a\b\u0012\u0004\u0012\u00020\u000b0\n8\u0006¢\u0006\f\n\u0004\b\f\u0010\r\u001a\u0004\b\u000e\u0010\u000f¨\u0006\u0011"}, d2 = {"Lnet/one97/paytm/scanner/fastscan/scanosaur/ScanosaurScanViewModel;", "Lnet/one97/paytm/scanner/fastscan/BaseScanViewModel;", "Landroid/app/Application;", "application", "<init>", "(Landroid/app/Application;)V", "", "eGN7m5", "()V", "onCleared", "Landroidx/lifecycle/AfGFIA;", "", "zYD7SXW6", "Landroidx/lifecycle/AfGFIA;", "kYt7w", "()Landroidx/lifecycle/AfGFIA;", "torchTurnedOnAutomaticallyDueToLowLight", "scannpay_release"}, k = 1, mv = {2, 1, 0}, xi = 48)
+public final class ScanosaurScanViewModel extends BaseScanViewModel {
+
+    /* JADX INFO: renamed from: zYD7SXW6, reason: from kotlin metadata */
+    public final AfGFIA torchTurnedOnAutomaticallyDueToLowLight;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ScanosaurScanViewModel(Application application) {
+        super(application);
+        Intrinsics.checkNotNullParameter(application, "application");
+        this.torchTurnedOnAutomaticallyDueToLowLight = mO2eijT().n84TFkA9();
+    }
+
+    public final void eGN7m5() {
+        R6.AAnYcst.eszJ2B0a.eszJ2B0a().dUI84(mO2eijT());
+    }
+
+    /* JADX INFO: renamed from: kYt7w, reason: from getter */
+    public final AfGFIA getTorchTurnedOnAutomaticallyDueToLowLight() {
+        return this.torchTurnedOnAutomaticallyDueToLowLight;
+    }
+
+    @Override // net.one97.paytm.scanner.fastscan.BaseScanViewModel, androidx.lifecycle.Q5YIo
+    public void onCleared() {
+        mO2eijT().q1ORKN();
+        R6.AAnYcst.MY3jR mY3jR = R6.AAnYcst.eszJ2B0a;
+        if (mY3jR.eszJ2B0a().zDWsfFRp() == mO2eijT()) {
+            mY3jR.eszJ2B0a().dUI84(null);
+        }
+        super.onCleared();
+    }
+}

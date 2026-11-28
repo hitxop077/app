@@ -1,0 +1,200 @@
+{
+  "page_id": 58666,
+  "page_name": "Wallet Home Debug version",
+  "context": {
+    "user": {
+      "user_id": 191742149,
+      "aaid": "25df8d2a-0374-44f3-8a8f-e7721b345bab",
+      "user_stage": "ALL_UPSELL"
+    },
+    "request_id": "07cc5e51-9c46-4a61-a5f6-b972d944c6b4",
+    "served_by": "sf_java"
+  },
+  "paytm_logo_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/paytm_logo.png",
+  "page": [
+    {
+      "id": 330764,
+      "views": [
+        {
+          "id": 330764,
+          "type": "custom",
+          "title": "Total Wallet Balance",
+          "image_url": "https://assetscdn1.paytm.com/images/catalog/view/327082/1686656247539.png",
+          "items": [
+            {
+              "id": 1816150,
+              "name": "Pay",
+              "url": "paytmmp://cash_wallet?featuretype=scanner&p2mt_source=WALLET_HOMEPAGE",
+              "url_type": "embed",
+              "source": "widgetServe",
+              "seourl": "paytmmp://cash_wallet?featuretype=scanner&p2mt_source=WALLET_HOMEPAGE",
+              "bannerId": "1816150",
+              "subContext": "custom",
+              "ct_campaign_id": "1693910684_20230922",
+              "j": "179249999",
+              "slotId": "1",
+              "ct_variant_id": "Variant A",
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1815420/1689663996794.png",
+              "item_id": 0,
+              "priority": 100,
+              "reason": "OVERRIDE"
+            },
+            {
+              "id": 1848060,
+              "name": "Transfer to Bank",
+              "url": "paytmmp://cash_wallet?featuretype=wallet_to_ppb",
+              "url_type": "embed",
+              "source": "widgetServe",
+              "seourl": "paytmmp://cash_wallet?featuretype=wallet_to_ppb",
+              "layout": {
+                "label": "No Fee",
+                "label_bgcolor": "#21C179"
+              },
+              "bannerId": "1848060",
+              "subContext": "custom",
+              "ct_campaign_id": "1693910684_20230922",
+              "j": "179249999",
+              "slotId": "2",
+              "ct_variant_id": "Variant C",
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1379735/1680251903105.png",
+              "item_id": 0,
+              "priority": 100,
+              "reason": "OVERRIDE"
+            },
+            {
+              "id": 1848063,
+              "name": "Send a Gift Voucher",
+              "url": "paytmmp://cash_wallet?featuretype=gift_paytm_cash&popToRoot=false",
+              "url_type": "embed",
+              "source": "widgetServe",
+              "seourl": "paytmmp://cash_wallet?featuretype=gift_paytm_cash&popToRoot=false",
+              "bannerId": "1848063",
+              "subContext": "custom",
+              "ct_campaign_id": "1693910684_20230922",
+              "j": "179249999",
+              "slotId": "3",
+              "ct_variant_id": "Variant D",
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1379736/1680252012311.png",
+              "item_id": 0,
+              "priority": 100,
+              "reason": "OVERRIDE"
+            },
+            {
+              "id": 1848065,
+              "name": "Automatic Add Money",
+              "url": "paytmmp://cash_wallet?featuretype=add_money&tab=automatic_add_money&source=Landing",
+              "url_type": "embed",
+              "source": "widgetServe",
+              "seourl": "paytmmp://cash_wallet?featuretype=add_money&tab=automatic_add_money&source=Landing",
+              "layout": {
+                "label": "12K Points",
+                "label_bgcolor": "#21C179"
+              },
+              "bannerId": "1848065",
+              "subContext": "custom",
+              "ct_campaign_id": "1693910684_20230922",
+              "j": "179249999",
+              "slotId": "4",
+              "ct_variant_id": "Variant E",
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1381492/1680506324080.png",
+              "item_id": 0,
+              "priority": 100,
+              "reason": "OVERRIDE"
+            }
+          ],
+          "viewItems": [
+            {
+              "id": 2005790,
+              "name": "UPI ID:",
+              "url": "paytmmp://mini-app?aId=840e7060809249e0a9b4a50a7b86388f&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2UsInNob3dCYWNrQnV0dG9uIjpmYWxzZX0sInBhcmFtcyI6Ij9pc1dhbGxldEludGVyb3A9dHJ1ZSIsInBhdGgiOiIvIy9tdC9zZXR0aW5ncy9teS1xci1jb2RlIn0=&url=https://webappsstatic-stg.paytmdgt.io/moneytransfer-staging/#/mt/settings/my-qr-code",
+              "url_type": "embed",
+              "source": "storefront",
+              "tag": "vpa_details",
+              "seourl": "paytmmp://mini-app?aId=840e7060809249e0a9b4a50a7b86388f&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2UsInNob3dCYWNrQnV0dG9uIjpmYWxzZX0sInBhcmFtcyI6Ij9pc1dhbGxldEludGVyb3A9dHJ1ZSIsInBhdGgiOiIvIy9tdC9zZXR0aW5ncy9teS1xci1jb2RlIn0=&url=https://webappsstatic-stg.paytmdgt.io/moneytransfer-staging/#/mt/settings/my-qr-code",
+              "layout": {},
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/2006892/1693985602865.png",
+              "item_id": 0,
+              "priority": 1,
+              "cta": {
+                "label": "",
+                "url": "",
+                "aligned": "",
+                "url_type": "",
+                "label_text_color": "",
+                "bg_color": "",
+                "tag": ""
+              },
+              "ga_category": "Others"
+            },
+            {
+              "id": 2006808,
+              "name": "Know more",
+              "url": "paytmmp://passbook?featuretype=spend_analytics&popToRoot=false",
+              "url_type": "embed",
+              "source": "storefront",
+              "tag": "know_more",
+              "seourl": "paytmmp://passbook?featuretype=spend_analytics&popToRoot=false",
+              "layout": {},
+              "item_id": 0,
+              "priority": 2,
+              "cta": {
+                "label": "",
+                "url": "",
+                "aligned": "",
+                "url_type": "",
+                "label_text_color": "",
+                "bg_color": "",
+                "tag": ""
+              },
+              "ga_category": "Others"
+            }
+          ],
+          "datasources": [
+            {
+              "manage_by_ct": 1,
+              "fulfilled_by": "WIDGET_SERVE"
+            }
+          ],
+          "viewItems_view_id": 330909,
+          "viewItems_type": "smart-icon-ticker",
+          "properties": {
+            "custom_type": "paytm_balance"
+          },
+          "auto_scroll": "False",
+          "is_bg_active": false,
+          "meta_layout": {
+            "show_scroll_indicator": false
+          }
+        }
+      ]
+    },
+    {
+      "id": 330767,
+      "views": [
+        {
+          "id": 330767,
+          "type": "custom",
+          "title": "Transit Card",
+          "image_url": "https://assetscdn1.paytm.com/images/catalog/view/327084/1688108263140.png",
+          "items": [],
+          "properties": {
+            "custom_type": "transit_card"
+          },
+          "auto_scroll": "False",
+          "is_bg_active": false,
+          "meta_layout": {
+            "show_scroll_indicator": false
+          }
+        }
+      ]
+    }
+  ],
+  "footer_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/footer1.png",
+  "placeholder_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/placeholder.png",
+  "ga_key": "/h/wallet-home-debug-version-clpid-58666",
+  "entity_type": "category",
+  "ga_category": "Others",
+  "vertical_name": "Wallet",
+  "layout": {},
+  "metadata": {}
+}

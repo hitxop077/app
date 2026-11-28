@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:layout_marginBottom="22dp"
+        android:layout_marginStart="@dimen/dimen_32dp">
+        <ImageView
+            android:layout_gravity="center"
+            android:id="@+id/iv_item_multi_view_icon"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:importantForAccessibility="no"
+            app:tint="@color/chat_color_101010"/>
+        <TextView
+            android:textSize="20sp"
+            android:textColor="?attr/textNeutralStrong"
+            android:layout_gravity="center"
+            android:id="@+id/tv_item_multi_view_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="18dp"
+            style="?attr/paytmTextAppearanceTitle4Medium"/>
+    </LinearLayout>
+    <View
+        android:id="@+id/divider"
+        android:background="?attr/borderNeutralWeak"
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:layout_marginStart="67dp"/>
+</LinearLayout>

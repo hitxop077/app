@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/layout_header_with_switch_0"
+    android:background="@color/color_11101010"
+    android:paddingLeft="@dimen/dimen_16dp"
+    android:paddingTop="@dimen/dimen_6dp"
+    android:paddingRight="@dimen/dimen_16dp"
+    android:paddingBottom="@dimen/dimen_6dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/dimen_24dp"
+    android:paddingHorizontal="@dimen/dimen_16dp">
+    <TextView
+        android:id="@+id/savedAccountsTV"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/mt_saved_accounts_label"
+        android:transitionName="TransferTitle"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/MTToBankAccountHeaderTextStyle"/>
+    <TextView
+        android:id="@+id/showDetailsTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/show_a_c_details"
+        android:transitionName="TransferTitle"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/MTToBankAccountHeaderShowDetailsTextStyle"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

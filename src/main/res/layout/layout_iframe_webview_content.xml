@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.one97.storefront.customviews.SFIFrameWebview xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/webview"
+    android:tag="layout/layout_iframe_webview_content_0"
+    android:focusable="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"/>

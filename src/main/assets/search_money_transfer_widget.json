@@ -1,0 +1,18 @@
+{
+  "id": 1,
+  "type": "line-link-display",
+  "title": "Money Transfer",
+  "view_tag": "money transfer",
+  "config": {
+    "datasource_type": "vertical_search_formatting",
+    "method": "search-mt",
+    "max_items": 20
+  },
+  "cta": {
+    "url": "paytmmp://invoke?func=requestPermissions&permissions=android.permission.READ_CONTACTS&consent=&vertical=Search&screen=Search%20Screen&eventCategory=home_search_screen",
+    "label": "Allow",
+    "url_type": "embed",
+    "text_color": "#00B8F5",
+    "border_color": "#00B8F5"
+  }
+}

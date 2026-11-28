@@ -1,0 +1,24 @@
+{
+  "layoutSchemaVersion": 8,
+  "column": {
+    "id": "oauth_login_country_picker_root",
+    "modifier": {
+      "base": {
+        "fillMaxSize": true
+      }
+    },
+    "children": [
+      {
+        "oauthLoginCountryPicker": {
+          "id": "oauth_login_country_picker_list",
+          "scope": "local",
+          "title": "{{$.picker.selectCountryTitle}}",
+          "searchPlaceholder": "{{$.picker.searchPlaceholder}}",
+          "closeA11y": "{{$.picker.closeA11y}}",
+          "emptyResultsLabel": "{{$.picker.emptyResultsLabel}}",
+          "needHelpLabel": "{{$.picker.needHelpLabel}}"
+        }
+      }
+    ]
+  }
+}

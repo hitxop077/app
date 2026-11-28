@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="bottom"
+    android:orientation="vertical"
+    android:tag="layout/item_filter_radio_button_0"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dimen_64dp">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <RadioButton
+            android:id="@+id/colorImageView"
+            android:tag="binding_1"
+            android:visibility="visible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:button="@drawable/tabbed1_filter_radio_button"
+            android:importantForAccessibility="no"
+            android:layout_marginStart="@dimen/dimen_12dp"/>
+        <net.one97.storefront.sfbaseviews.SFBaseImageView
+            android:id="@+id/iv_radio_placeholder"
+            android:layout_width="@dimen/dimen_32"
+            android:layout_height="@dimen/dimen_32dp"
+            android:layout_marginStart="@dimen/dimen_12"/>
+        <TextView
+            android:textStyle="normal"
+            android:ellipsize="end"
+            android:layout_gravity="center_vertical"
+            android:id="@+id/filterName"
+            android:tag="binding_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:layout_marginStart="@dimen/dimen_8dp"
+            android:layout_marginEnd="@dimen/dimen_8dp"/>
+    </LinearLayout>
+    <View
+        android:layout_gravity="bottom"
+        android:id="@+id/divider"
+        android:tag="binding_3"
+        android:background="@color/transparent"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dimen_1dp"
+        android:layout_marginStart="@dimen/dimen_52dp"/>
+</LinearLayout>

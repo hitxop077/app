@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.paytmbank.contactDiscovery.utils.PBShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/self_shimmer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:auto_start="true"
+    app:base_alpha="0.4"
+    app:shimmer_duration="1000">
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@color/white"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <include
+            android:id="@+id/item_1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dimen_16dp"
+            layout="@layout/layout_shimmer_item"/>
+        <include
+            android:id="@+id/item_2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dimen_16dp"
+            layout="@layout/layout_shimmer_item"/>
+    </LinearLayout>
+</com.paytmbank.contactDiscovery.utils.PBShimmerFrameLayout>

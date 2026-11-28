@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:drawable="0x7f08060d"
+        app:tsquare_state_range_middle="true"/>
+    <item
+        android:drawable="0x7f08060d"
+        app:tsquare_state_range_extend="true"/>
+    <item
+        android:state_selected="true"
+        android:drawable="0x7f08060b"
+        app:tsquare_state_highlighted="false"
+        app:tsquare_state_range_first="false"
+        app:tsquare_state_range_last="false"/>
+    <item
+        android:drawable="0x7f08060e"
+        app:tsquare_state_range_first="true"/>
+    <item
+        android:drawable="0x7f08060c"
+        app:tsquare_state_range_last="true"/>
+    <item
+        android:drawable="@drawable/state_unavailable"
+        app:tsquare_state_highlighted="true"/>
+    <item app:tsquare_state_current_month="false">
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent"/>
+        </shape>
+    </item>
+    <item
+        android:drawable="0x7f08060f"
+        app:tsquare_state_today="true"
+        app:tsquare_state_unavailable="false"/>
+    <item
+        android:drawable="0x7f081213"
+        app:tsquare_state_unavailable="true"/>
+</selector>

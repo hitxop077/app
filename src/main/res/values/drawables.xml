@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="exo_controls_fastforward">?unknown_ref: 7f080692</drawable>
+    <drawable name="exo_controls_next">?unknown_ref: 7f080695</drawable>
+    <drawable name="exo_controls_pause">?unknown_ref: 7f080696</drawable>
+    <drawable name="exo_controls_play">?unknown_ref: 7f080697</drawable>
+    <drawable name="exo_controls_previous">?unknown_ref: 7f080698</drawable>
+    <drawable name="exo_controls_repeat_all">?unknown_ref: 7f080699</drawable>
+    <drawable name="exo_controls_repeat_off">?unknown_ref: 7f08069a</drawable>
+    <drawable name="exo_controls_repeat_one">?unknown_ref: 7f08069b</drawable>
+    <drawable name="exo_controls_rewind">?unknown_ref: 7f08069c</drawable>
+    <drawable name="exo_controls_shuffle_off">?unknown_ref: 7f08069d</drawable>
+    <drawable name="exo_controls_shuffle_on">?unknown_ref: 7f08069e</drawable>
+    <drawable name="exo_controls_vr">?unknown_ref: 7f0806a0</drawable>
+    <drawable name="exo_styled_controls_audiotrack">?unknown_ref: 7f080680</drawable>
+    <drawable name="exo_styled_controls_check">?unknown_ref: 7f080681</drawable>
+    <drawable name="exo_styled_controls_fastforward">?unknown_ref: 7f080685</drawable>
+    <drawable name="exo_styled_controls_fullscreen_enter">?unknown_ref: 7f080686</drawable>
+    <drawable name="exo_styled_controls_fullscreen_exit">?unknown_ref: 7f080687</drawable>
+    <drawable name="exo_styled_controls_next">?unknown_ref: 7f08068c</drawable>
+    <drawable name="exo_styled_controls_overflow_hide">?unknown_ref: 7f080682</drawable>
+    <drawable name="exo_styled_controls_overflow_show">?unknown_ref: 7f080683</drawable>
+    <drawable name="exo_styled_controls_pause">?unknown_ref: 7f080688</drawable>
+    <drawable name="exo_styled_controls_play">?unknown_ref: 7f080689</drawable>
+    <drawable name="exo_styled_controls_previous">?unknown_ref: 7f08068d</drawable>
+    <drawable name="exo_styled_controls_repeat_all">?unknown_ref: 7f080699</drawable>
+    <drawable name="exo_styled_controls_repeat_off">?unknown_ref: 7f08069a</drawable>
+    <drawable name="exo_styled_controls_repeat_one">?unknown_ref: 7f08069b</drawable>
+    <drawable name="exo_styled_controls_rewind">?unknown_ref: 7f08068a</drawable>
+    <drawable name="exo_styled_controls_settings">?unknown_ref: 7f08068b</drawable>
+    <drawable name="exo_styled_controls_shuffle_off">?unknown_ref: 7f08069d</drawable>
+    <drawable name="exo_styled_controls_shuffle_on">?unknown_ref: 7f08069e</drawable>
+    <drawable name="exo_styled_controls_speed">?unknown_ref: 7f08068e</drawable>
+    <drawable name="exo_styled_controls_subtitle_off">?unknown_ref: 7f08068f</drawable>
+    <drawable name="exo_styled_controls_subtitle_on">?unknown_ref: 7f080690</drawable>
+    <drawable name="exo_styled_controls_vr">?unknown_ref: 7f0806a0</drawable>
+    <drawable name="material_ic_keyboard_arrow_next_black_24dp">@drawable/material_ic_keyboard_arrow_right_black_24dp</drawable>
+    <drawable name="material_ic_keyboard_arrow_previous_black_24dp">@drawable/material_ic_keyboard_arrow_left_black_24dp</drawable>
+</resources>

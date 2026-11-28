@@ -1,0 +1,9 @@
+package com.google.android.play.core.integrity;
+
+import com.google.android.gms.tasks.Task;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes.dex */
+public interface IntegrityManager {
+    Task<IntegrityTokenResponse> requestIntegrityToken(IntegrityTokenRequest integrityTokenRequest);
+}

@@ -1,0 +1,6 @@
+package coil.fetch;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes7.dex */
+public abstract /* synthetic */ class LNd998w {
+}

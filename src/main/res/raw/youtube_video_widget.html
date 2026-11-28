@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=0.9, maximum-scale=0.9, user-scalable=no">
+        <style>
+            html, body {
+                margin: 0;
+                padding: 0;
+                height: 100%;
+                width: 100%;
+                background-color: transparent;
+            }
+            .iframe-container {
+                height: 100%;
+                width: 100%;
+                background-color: #000000;
+                border-radius: {{BORDER_RADIUS}}px;
+                overflow: hidden;
+            }
+            #youtube-player-widget {
+                height: 100%;
+                width: 100%;
+                border: none;
+                display: block;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="iframe-container"
+             data-testid="youtube-video-iframe-container"
+             role="region"
+             tabindex="0">
+            <iframe
+                id="youtube-player-widget"
+                src="{{VIDEO_URL}}"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                >
+            </iframe>
+        </div>
+        <script type="text/javascript">
+            var player;
+            var progressInterval;
+            var volumeInterval;
+            var lastVolume = -1;
+            var lastMuteState = false;
+            
+            // Load YouTube iframe API
+            var tag = document.createElement('script');
+            tag.id = 'youtube-iframe-api';
+            tag.src = 'https://www.youtube.com/iframe_api';
+            var firstScriptTag = document.getElementsByTagName('script')[0];
+            firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+            
+            // This function is called when the YouTube iframe API is ready
+            function onYouTubeIframeAPIReady() {
+                // Initialize the player on the existing iframe
+                console.log('onYouTubeIframeAPIReady called');
+                player = new YT.Player('youtube-player-widget', {
+                    events: {
+                        'onReady': onPlayerReady,
+                        'onStateChange': onPlayerStateChange,
+                        'onError': onPlayerError
+                    }
+                });
+            }
+            
+            function onPlayerReady(event) {
+                console.log('onPlayerReady called');
+                // Start tracking
+                if (typeof AndroidInterface !== 'undefined') {
+                    try {
+                        AndroidInterface.onYouTubeEvent('player_ready', '');
+                        // Automatically get and send video duration
+                        setTimeout(function() {
+                            if (player && player.getDuration) {
+                                var duration = player.getDuration();
+                                if (duration > 0) {
+                                    try {
+                                        AndroidInterface.onYouTubeEvent('video_duration', duration.toString());
+                                    } catch (error) {
+                                        console.error('Error calling onYouTubeEvent for video_duration:', error);
+                                    }
+                                }
+                            }
+                        }, 1000); // Wait 1 second for duration to be available
+                    } catch (error) {
+                        console.error('Error calling onYouTubeEvent for player_ready:', error);
+                    }
+                }
+                startProgressTracking();
+                startVolumeTracking();
+            }
+            
+            function onPlayerStateChange(event) {
+                console.log('onPlayerStateChange called');
+                
+                switch(event.data) {
+                    case YT.PlayerState.UNSTARTED:
+                        console.log('Player : UNSTARTED');
+                        if (typeof AndroidInterface !== 'undefined') {
+                            AndroidInterface.onYouTubeEvent('video_unstarted', '');
+                        }
+                        break;
+                    case YT.PlayerState.ENDED:
+                        console.log('Player : ENDED');
+                        if (typeof AndroidInterface !== 'undefined') {
+                            AndroidInterface.onYouTubeEvent('video_ended', '');
+                        }
+                        stopProgressTracking();
+                        stopVolumeTracking();
+                        break;
+                    case YT.PlayerState.PLAYING:
+                        console.log('Player : PLAYING');
+                        if (typeof AndroidInterface !== 'undefined') {
+                            AndroidInterface.onYouTubeEvent('video_playing', '');
+                        }
+                        startProgressTracking();
+                        startVolumeTracking();
+                        break;
+                    case YT.PlayerState.PAUSED:
+                        console.log('Player : PAUSED');
+                        if (typeof AndroidInterface !== 'undefined') {
+                            AndroidInterface.onYouTubeEvent('video_paused', '');
+                        }
+                        break;
+                    case YT.PlayerState.BUFFERING:
+                        console.log('Player : BUFFERING');
+                        if (typeof AndroidInterface !== 'undefined') {
+                            AndroidInterface.onYouTubeEvent('video_buffering', '');
+                        }
+                        break;
+                    case YT.PlayerState.CUED:
+                        console.log('Player : CUED');
+                        if (typeof AndroidInterface !== 'undefined') {
+                            AndroidInterface.onYouTubeEvent('video_cued', '');
+                        }
+                        break;
+                }
+            }
+            
+            function onPlayerError(event) {
+                console.log('onPlayerError called');
+                if (typeof AndroidInterface !== 'undefined') {
+                    AndroidInterface.onYouTubeEvent('player_error', event.data.toString() + ' : Error');
+                }
+            }
+            
+            function startProgressTracking() {
+                if (progressInterval) return;
+                progressInterval = setInterval(function() {
+                    if (player && player.getCurrentTime && player.getDuration) {
+                        var currentTime = player.getCurrentTime();
+                        var duration = player.getDuration();
+                    }
+                }, 1000);
+            }
+            
+            function stopProgressTracking() {
+                if (progressInterval) {
+                    clearInterval(progressInterval);
+                    progressInterval = null;
+                }
+            }
+            
+            function startVolumeTracking() {
+                if (volumeInterval) return;
+                volumeInterval = setInterval(function() {
+                    if (player && player.getVolume && player.isMuted) {
+                        var currentVolume = player.getVolume();
+                        var currentMuteState = player.isMuted();
+                        
+                        try {
+                            if (currentVolume !== lastVolume || currentMuteState !== lastMuteState) {
+                                if (typeof AndroidInterface !== 'undefined') {
+                                    if (currentMuteState && !lastMuteState) {
+                                        AndroidInterface.onYouTubeEvent('video_muted', currentVolume.toString());
+                                    } else if (!currentMuteState && lastMuteState) {
+                                        AndroidInterface.onYouTubeEvent('video_unmuted', currentVolume.toString());
+                                    }
+                                }
+                                lastVolume = currentVolume;
+                                lastMuteState = currentMuteState;
+                            }
+                        } catch (error) {
+                            console.error('Error in volume tracking for :', error);
+                        }
+                    }
+                }, 500);
+            }
+            
+            function stopVolumeTracking() {
+                if (volumeInterval) {
+                    clearInterval(volumeInterval);
+                    volumeInterval = null;
+                }
+            }
+            
+            // Player control functions
+            function seekTo(time) {
+                console.log('seekTo called');
+                if (player && player.seekTo) {
+                    player.seekTo(time, true);
+                }
+            }
+            
+            function playVideo() {
+                console.log('playVideo called');
+                if (player && player.playVideo) {
+                    player.playVideo();
+                }
+            }
+            
+            function pauseVideo() {
+                console.log('pauseVideo called');
+                if (player && player.pauseVideo) {
+                    player.pauseVideo();
+                }
+            }
+            
+            function muteVideo() {
+                console.log('muteVideo called');
+                if (player && player.mute) {
+                    player.mute();
+                }
+            }
+            
+            function unMuteVideo() {
+                console.log('unMuteVideo called');
+                if (player && player.unMute) {
+                    player.unMute();
+                }
+            }
+            
+            function setVolume(volume) {
+                console.log('setVolume called');
+                if (player && player.setVolume) {
+                    player.setVolume(volume);
+                }
+            }
+            
+            function cueById(videoId) {
+                console.log('cueById called with videoId: ' + videoId);
+                if (player && player.cueVideoById) {
+                    player.cueVideoById(videoId);
+                }
+            }
+            
+            function cueByIdWithStartTime(videoId, startSeconds) {
+                console.log('cueByIdWithStartTime called with videoId: ' + videoId + ', startSeconds: ' + startSeconds);
+                if (player && player.cueVideoById) {
+                    player.cueVideoById(videoId, startSeconds);
+                }
+            }
+            
+            function resetVideoToBeginning() {
+                console.log('resetVideoToBeginning called');
+                if (player && player.seekTo) {
+                    player.seekTo(0, true);
+                    // Pause the video after seeking to show play button
+                    setTimeout(function() {
+                        if (player && player.pauseVideo) {
+                            player.pauseVideo();
+                        }
+                    }, 100);
+                }
+            }
+            
+            function showPlayButton() {
+                console.log('showPlayButton called');
+                if (player && player.cueVideoById) {
+                    // Cue the same video to show the red play button
+                    // We'll use the current video ID from the iframe src
+                    var iframe = document.getElementById('youtube-player-widget');
+                    var src = iframe.src;
+                    var videoIdMatch = src.match(/embed\/([a-zA-Z0-9_-]+)/);
+                    if (videoIdMatch && videoIdMatch[1]) {
+                        player.cueVideoById(videoIdMatch[1], 0);
+                    }
+                }
+            }
+
+            function getVideoDuration() {
+                console.log('getVideoDuration called');
+                if (player && player.getDuration) {
+                    var duration = player.getDuration();
+                    console.log('Video duration: ' + duration);
+                    if (typeof AndroidInterface !== 'undefined') {
+                        AndroidInterface.onYouTubeEvent('video_duration', duration.toString());
+                    }
+                    return duration;
+                }
+                return 0;
+            }
+            
+            function getCurrentVideoTime() {
+                console.log('getCurrentVideoTime called');
+                if (player && player.getCurrentTime) {
+                    var currentTime = player.getCurrentTime();
+                    console.log('Current video time: ' + currentTime);
+                    if (typeof AndroidInterface !== 'undefined') {
+                        AndroidInterface.onYouTubeEvent('video_current_time', currentTime.toString());
+                    }
+                    return currentTime;
+                }
+                return 0;
+            }
+        </script>
+    </body>
+</html> 

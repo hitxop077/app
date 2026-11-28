@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="@dimen/dimen_16dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <EditText
+            android:id="@+id/permissions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_8dp"
+            android:layout_marginBottom="@dimen/dimen_8dp"
+            android:text="android.permission.READ_CONTACTS"
+            android:hint="Permissions"
+            android:layout_marginVertical="@dimen/dimen_8dp"/>
+        <EditText
+            android:id="@+id/consentType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_8dp"
+            android:layout_marginBottom="@dimen/dimen_8dp"
+            android:text="CONTACTS"
+            android:hint="Consent Type"
+            android:layout_marginVertical="@dimen/dimen_8dp"/>
+        <EditText
+            android:id="@+id/verticalName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_8dp"
+            android:layout_marginBottom="@dimen/dimen_8dp"
+            android:text="Home"
+            android:hint="Vertical Name"
+            android:layout_marginVertical="@dimen/dimen_8dp"/>
+        <EditText
+            android:id="@+id/screenName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_8dp"
+            android:layout_marginBottom="@dimen/dimen_8dp"
+            android:text="Home"
+            android:hint="Screen Name"
+            android:layout_marginVertical="@dimen/dimen_8dp"/>
+        <EditText
+            android:id="@+id/eventCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_8dp"
+            android:layout_marginBottom="@dimen/dimen_8dp"
+            android:hint="Event Category"
+            android:layout_marginVertical="@dimen/dimen_8dp"/>
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_8dp"
+            android:layout_marginBottom="@dimen/dimen_8dp"
+            android:layout_marginVertical="@dimen/dimen_8dp">
+            <Button
+                android:layout_gravity="center_horizontal"
+                android:id="@+id/buttonLaunchDeeplinkFromThisActivity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dimen_2dp"
+                android:layout_marginBottom="@dimen/dimen_2dp"
+                android:text="Launch Deeplink (From this Activity)"
+                android:layout_marginVertical="@dimen/dimen_2dp"/>
+            <Button
+                android:layout_gravity="center_horizontal"
+                android:id="@+id/buttonLaunchDeeplinkFromAppContext"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dimen_2dp"
+                android:layout_marginBottom="@dimen/dimen_2dp"
+                android:text="Launch Deeplink (From Application context)"
+                android:layout_marginVertical="@dimen/dimen_2dp"/>
+        </LinearLayout>
+        <TextView
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/previewDeeplink"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_8dp"
+            android:layout_marginBottom="@dimen/dimen_8dp"
+            android:text="Preview Deeplink"
+            android:layout_marginVertical="@dimen/dimen_8dp"/>
+    </LinearLayout>
+</ScrollView>

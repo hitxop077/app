@@ -1,0 +1,811 @@
+{
+    "chrome": {
+        "pageBackground": "token:background.surface4 || #F5F5F5"
+    },
+    "column": {
+        "modifier": {
+            "base": {
+                "fillMaxSize": true,
+                "background": "token:background.surface4 || #F5F5F5"
+            }
+        },
+        "children": [
+            {
+                "lazyList": {
+                    "id": "flyout_list",
+                    "items": "{$.page}",
+                    "contentPadding": {
+                        "top": "{{sprintuistate.safeAreaTop}}"
+                    },
+                    "itemTypeExpr": "{{item.views.0.properties.custom_type ?: item.views.0.type}}",
+                    "modifier": {
+                        "base": {
+                            "fillMaxSize": true
+                        }
+                    },
+                    "itemTemplates": {
+                        "heading-v2": {
+                            "column": {
+                                "modifier": {
+                                    "base": {
+                                        "fillMaxWidth": true
+                                    }
+                                },
+                                "children": [
+                                    {
+                                        "spacer": {
+                                            "modifier": {
+                                                "base": {
+                                                    "height": 12
+                                                }
+                                            },
+                                            "visibility": {
+                                                "condition": "{{sprintuistate.platform}} == 'ios'",
+                                                "hideMode": "gone"
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "row": {
+                                            "verticalAlignment": "top",
+                                            "modifier": {
+                                                "base": {
+                                                    "fillMaxWidth": true,
+                                                    "margin": {
+                                                        "top": 4
+                                                    },
+                                                    "padding": {
+                                                        "bottom": 12,
+                                                        "start": 8,
+                                                        "end": 8
+                                                    }
+                                                }
+                                            },
+                                            "children": [
+                                                {
+                                                    "image": {
+                                                        "bundle": "home",
+                                                        "asset": "home_arrow_back",
+                                                        "colorFilter": "token:text.neutralStrong",
+                                                        "contentDescription": "Back",
+                                                        "modifier": {
+                                                            "base": {
+                                                                "size": 24,
+                                                                "margin": {
+                                                                    "top": 4
+                                                                },
+                                                                "ripple": {
+                                                                    "bounded": false,
+                                                                    "color": "token:background.surface1 || #DDE5ED",
+                                                                    "radius": 20
+                                                                }
+                                                            }
+                                                        },
+                                                        "eventActions": {
+                                                            "onClick": [
+                                                                {
+                                                                    "type": "customSprintAction",
+                                                                    "delegate": "flyout",
+                                                                    "method": "closeDrawer",
+                                                                    "delegateScope": "local"
+                                                                }
+                                                            ]
+                                                        }
+                                                    }
+                                                },
+                                                {
+                                                    "column": {
+                                                        "horizontalAlignment": "center",
+                                                        "modifier": {
+                                                            "base": {
+                                                                "weight": 1
+                                                            }
+                                                        },
+                                                        "children": [
+                                                            {
+                                                                "image": {
+                                                                    "bundle": "home",
+                                                                    "url": "{item.views.0.items.0.image_url}",
+                                                                    "placeholderAsset": "paytm_accepted_here",
+                                                                    "errorAsset": "paytm_accepted_here",
+                                                                    "contentScale": "fit",
+                                                                    "contentDescription": "Paytm",
+                                                                    "modifier": {
+                                                                        "base": {
+                                                                            "width": 90,
+                                                                            "height": 44
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "box": {
+                                                        "modifier": {
+                                                            "base": {
+                                                                "width": 24,
+                                                                "height": 1
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        },
+                        "logout_card": {
+                            "column": {
+                                "modifier": {
+                                    "base": {
+                                        "fillMaxWidth": true,
+                                        "padding": {
+                                            "horizontal": 12
+                                        }
+                                    }
+                                },
+                                "horizontalAlignment": "center",
+                                "children": [
+                                    {
+                                        "text": {
+                                            "content": "i18n:jr_lp_loginTtl||Welcome to Paytm",
+                                            "font": {
+                                                "token": "title.title3Bold"
+                                            },
+                                            "textAlign": "center",
+                                            "color": "token:text.neutralStrong",
+                                            "modifier": {
+                                                "base": {
+                                                    "margin": {
+                                                        "top": 28
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "text": {
+                                            "content": "i18n:logout_welcome_sub_text||Unlock the full Paytm Experience by logging into your account",
+                                            "font": {
+                                                "token": "body.bodyRegular"
+                                            },
+                                            "textAlign": "center",
+                                            "color": "token:text.neutralMedium",
+                                            "modifier": {
+                                                "base": {
+                                                    "margin": {
+                                                        "top": 8
+                                                    },
+                                                    "padding": {
+                                                        "horizontal": 4
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "box": {
+                                            "contentAlignment": "center",
+                                            "modifier": {
+                                                "base": {
+                                                    "fillMaxWidth": true,
+                                                    "height": 52,
+                                                    "cornerRadius": 26,
+                                                    "background": "token:background.primaryStrong",
+                                                    "margin": {
+                                                        "top": 20
+                                                    },
+                                                    "ripple": {
+                                                        "color": "token:background.surface1 || #DDE5ED"
+                                                    }
+                                                }
+                                            },
+                                            "eventActions": {
+                                                "onClick": [
+                                                    {
+                                                        "type": "customSprintAction",
+                                                        "delegate": "flyout",
+                                                        "method": "login",
+                                                        "delegateScope": "local"
+                                                    }
+                                                ]
+                                            },
+                                            "children": [
+                                                {
+                                                    "text": {
+                                                        "content": "i18n:login_to_continue||Login",
+                                                        "font": {
+                                                            "token": "title.title4SemiBold"
+                                                        },
+                                                        "color": "token:text.universalLight",
+                                                        "textAlign": "center"
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "richText": {
+                                            "textAlign": "center",
+                                            "modifier": {
+                                                "base": {
+                                                    "margin": {
+                                                        "top": 16,
+                                                        "bottom": 280
+                                                    }
+                                                }
+                                            },
+                                            "spans": [
+                                                {
+                                                    "text": "i18n:ln_dont_have_account||Don't have an account yet?",
+                                                    "color": "token:text.neutralModerate",
+                                                    "fontFamily": "inter",
+                                                    "fontSize": 14
+                                                },
+                                                {
+                                                    "text": " ",
+                                                    "color": "token:text.neutralModerate",
+                                                    "fontFamily": "inter",
+                                                    "fontSize": 14
+                                                },
+                                                {
+                                                    "text": "i18n:ln_create_an_account||Create an Account",
+                                                    "color": "token:text.primaryMedium",
+                                                    "fontFamily": "inter",
+                                                    "fontWeight": "bold",
+                                                    "fontSize": 14,
+                                                    "eventActions": {
+                                                        "onClick": [
+                                                            {
+                                                                "type": "customSprintAction",
+                                                                "delegate": "flyout",
+                                                                "method": "signup",
+                                                                "delegateScope": "local"
+                                                            }
+                                                        ]
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        },
+                        "list-small-ti": {
+                            "column": {
+                                "modifier": {
+                                    "base": {
+                                        "fillMaxWidth": true,
+                                        "margin": {
+                                            "horizontal": 12,
+                                            "vertical": 8
+                                        },
+                                        "padding": {
+                                            "vertical": 12
+                                        },
+                                        "background": "token:background.surface1",
+                                        "cornerRadius": 16,
+                                        "border": {
+                                            "color": "token:border.neutralWeak",
+                                            "width": 1
+                                        }
+                                    }
+                                },
+                                "children": [
+                                    {
+                                        "lazyList": {
+                                            "items": "{item.views.0.items}",
+                                            "useLazy": false,
+                                            "nestedScrollMode": "inline",
+                                            "modifier": {
+                                                "base": {
+                                                    "fillMaxWidth": true
+                                                }
+                                            },
+                                            "itemTemplate": {
+                                                "column": {
+                                                    "modifier": {
+                                                        "base": {
+                                                            "fillMaxWidth": true,
+                                                            "margin": {
+                                                                "bottom": 2
+                                                            }
+                                                        }
+                                                    },
+                                                    "children": [
+                                                        {
+                                                            "row": {
+                                                                "verticalAlignment": "top",
+                                                                "modifier": {
+                                                                    "base": {
+                                                                        "fillMaxWidth": true,
+                                                                        "padding": {
+                                                                            "start": 16,
+                                                                            "end": 16,
+                                                                            "vertical": 12
+                                                                        },
+                                                                        "ripple": {
+                                                                            "color": "token:background.surface1 || #DDE5ED"
+                                                                        }
+                                                                    }
+                                                                },
+                                                                "eventActions": {
+                                                                    "onClick": [
+                                                                        {
+                                                                            "type": "deeplink",
+                                                                            "url": "{item.url}"
+                                                                        }
+                                                                    ]
+                                                                },
+                                                                "children": [
+                                                                    {
+                                                                        "image": {
+                                                                            "bundle": "home",
+                                                                            "url": "{item.image_url}",
+                                                                            "placeholderAsset": "picasso_default_placeholder",
+                                                                            "errorAsset": "picasso_default_placeholder",
+                                                                            "contentDescription": "{item.name}",
+                                                                            "modifier": {
+                                                                                "base": {
+                                                                                    "size": 32
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    },
+                                                                    {
+                                                                        "column": {
+                                                                            "modifier": {
+                                                                                "base": {
+                                                                                    "weight": 1,
+                                                                                    "margin": {
+                                                                                        "start": 12,
+                                                                                        "end": 6
+                                                                                    }
+                                                                                }
+                                                                            },
+                                                                            "children": [
+                                                                                {
+                                                                                    "row": {
+                                                                                        "verticalAlignment": "center",
+                                                                                        "children": [
+                                                                                            {
+                                                                                                "text": {
+                                                                                                    "content": "{item.name}",
+                                                                                                    "font": {
+                                                                                                        "token": "body.bodyRegular"
+                                                                                                    },
+                                                                                                    "color": "token:text.neutralStrong"
+                                                                                                }
+                                                                                            },
+                                                                                            {
+                                                                                                "box": {
+                                                                                                    "contentAlignment": "center",
+                                                                                                    "modifier": {
+                                                                                                        "base": {
+                                                                                                            "height": 16,
+                                                                                                            "cornerRadius": 8,
+                                                                                                            "background": "{{item.layout.label_bgcolor}} || #F0BF44",
+                                                                                                            "margin": {
+                                                                                                                "start": 8
+                                                                                                            },
+                                                                                                            "padding": {
+                                                                                                                "horizontal": 4
+                                                                                                            }
+                                                                                                        }
+                                                                                                    },
+                                                                                                    "visibility": {
+                                                                                                        "condition": "{{item.layout.label}} != ''",
+                                                                                                        "hideMode": "gone"
+                                                                                                    },
+                                                                                                    "children": [
+                                                                                                        {
+                                                                                                            "text": {
+                                                                                                                "content": "{item.layout.label}",
+                                                                                                                "fontFamily": "inter",
+                                                                                                                "fontSize": 10,
+                                                                                                                "color": "{{item.layout.label_text_color}} || #101010",
+                                                                                                                "maxLines": 1
+                                                                                                            }
+                                                                                                        }
+                                                                                                    ]
+                                                                                                }
+                                                                                            }
+                                                                                        ]
+                                                                                    }
+                                                                                },
+                                                                                {
+                                                                                    "row": {
+                                                                                        "verticalAlignment": "center",
+                                                                                        "modifier": {
+                                                                                            "base": {
+                                                                                                "margin": {
+                                                                                                    "top": 2
+                                                                                                }
+                                                                                            }
+                                                                                        },
+                                                                                        "visibility": {
+                                                                                            "condition": "{{item.title}} != ''",
+                                                                                            "hideMode": "gone"
+                                                                                        },
+                                                                                        "children": [
+                                                                                            {
+                                                                                                "image": {
+                                                                                                    "bundle": "home",
+                                                                                                    "url": "{item.alt_image_url}",
+                                                                                                    "placeholderAsset": "picasso_default_placeholder",
+                                                                                                    "contentDescription": "",
+                                                                                                    "modifier": {
+                                                                                                        "base": {
+                                                                                                            "size": 13,
+                                                                                                            "margin": {
+                                                                                                                "end": 4
+                                                                                                            }
+                                                                                                        }
+                                                                                                    },
+                                                                                                    "visibility": {
+                                                                                                        "condition": "{{item.alt_image_url}} != ''",
+                                                                                                        "hideMode": "gone"
+                                                                                                    }
+                                                                                                }
+                                                                                            },
+                                                                                            {
+                                                                                                "text": {
+                                                                                                    "content": "{item.title}",
+                                                                                                    "fontFamily": "inter",
+                                                                                                    "fontWeight": "medium",
+                                                                                                    "fontSize": 12,
+                                                                                                    "color": "token:text.neutralStrong || #101010",
+                                                                                                    "maxLines": 1
+                                                                                                }
+                                                                                            }
+                                                                                        ]
+                                                                                    }
+                                                                                },
+                                                                                {
+                                                                                    "text": {
+                                                                                        "content": "{item.subtitle}",
+                                                                                        "font": {
+                                                                                            "token": "subtext.subtextRegular"
+                                                                                        },
+                                                                                        "color": "token:text.neutralMedium || #8A101010",
+                                                                                        "modifier": {
+                                                                                            "base": {
+                                                                                                "margin": {
+                                                                                                    "top": 2
+                                                                                                }
+                                                                                            }
+                                                                                        },
+                                                                                        "visibility": {
+                                                                                            "condition": "{{item.subtitle}} != ''",
+                                                                                            "hideMode": "gone"
+                                                                                        }
+                                                                                    }
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    },
+                                                                    {
+                                                                        "image": {
+                                                                            "bundle": "home",
+                                                                            "url": "{sprintParentItem.views.0.image_url}",
+                                                                            "placeholderAsset": "picasso_default_placeholder",
+                                                                            "contentDescription": "Open",
+                                                                            "modifier": {
+                                                                                "base": {
+                                                                                    "size": 16
+                                                                                }
+                                                                            },
+                                                                            "visibility": {
+                                                                                "condition": "{{sprintParentItem.views.0.image_url}} != '' && {{item.url}} != ''",
+                                                                                "hideMode": "invisible"
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                ],
+                                                                "analytics": {
+                                                                    "dataPath": "{item}",
+                                                                    "events": {
+                                                                        "click": {
+                                                                            "customPayloadTag": "promotion_item_click",
+                                                                            "condition": "{{sprintuistate.renderSource}} == 'network'"
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        },
+                                                        {
+                                                            "divider": {
+                                                                "color": "token:border.neutralWeak || #ECF2F8",
+                                                                "modifier": {
+                                                                    "base": {
+                                                                        "height": 0.5,
+                                                                        "margin": {
+                                                                            "start": 60
+                                                                        }
+                                                                    }
+                                                                },
+                                                                "visibility": {
+                                                                    "condition": "SUB({{ITEM_COUNT}}, 1) != {{ITEM_INDEX}}",
+                                                                    "hideMode": "invisible"
+                                                                }
+                                                            }
+                                                        }
+                                                    ],
+                                                    "transitions": [
+                                                        {
+                                                            "property": "alpha",
+                                                            "trigger": "onAppear",
+                                                            "values": [
+                                                                0.0,
+                                                                1.0
+                                                            ],
+                                                            "spec": {
+                                                                "type": "tween",
+                                                                "duration": 260,
+                                                                "easing": "easeOut"
+                                                            },
+                                                            "staggerIndex": "{{ITEM_INDEX}}"
+                                                        },
+                                                        {
+                                                            "property": "offsetY",
+                                                            "trigger": "onAppear",
+                                                            "values": [
+                                                                12,
+                                                                0
+                                                            ],
+                                                            "spec": {
+                                                                "type": "tween",
+                                                                "duration": 260,
+                                                                "easing": "easeOut"
+                                                            },
+                                                            "staggerIndex": "{{ITEM_INDEX}}"
+                                                        }
+                                                    ],
+                                                    "analytics": {
+                                                        "dataPath": "{item}",
+                                                        "emitKey": [
+                                                            "{{sprintuistate.renderSource}}",
+                                                            "{$.context.request_id}"
+                                                        ],
+                                                        "events": {
+                                                            "appear": {
+                                                                "customPayloadTag": "promotion_item_impression",
+                                                                "condition": "{{sprintuistate.renderSource}} == 'network'",
+                                                                "once": "renderCycle"
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                ]
+                            }
+                        },
+                        "flyout_footer": {
+                            "column": {
+                                "modifier": {
+                                    "base": {
+                                        "fillMaxWidth": true
+                                    }
+                                },
+                                "horizontalAlignment": "center",
+                                "children": [
+                                    {
+                                        "column": {
+                                            "modifier": {
+                                                "base": {
+                                                    "fillMaxWidth": true
+                                                }
+                                            },
+                                            "visibility": {
+                                                "condition": "{{sprintuistate.isDebugBuild}}",
+                                                "hideMode": "gone"
+                                            },
+                                            "children": [
+                                                {
+                                                    "divider": {
+                                                        "color": "token:border.neutralWeak || #ECF2F8",
+                                                        "modifier": {
+                                                            "base": {
+                                                                "height": 0.5
+                                                            }
+                                                        }
+                                                    }
+                                                },
+                                                {
+                                                    "row": {
+                                                        "verticalAlignment": "center",
+                                                        "modifier": {
+                                                            "base": {
+                                                                "fillMaxWidth": true,
+                                                                "padding": {
+                                                                    "vertical": 14,
+                                                                    "horizontal": 8
+                                                                },
+                                                                "ripple": {
+                                                                    "color": "token:background.surface1 || #DDE5ED"
+                                                                }
+                                                            }
+                                                        },
+                                                        "eventActions": {
+                                                            "onClick": [
+                                                                {
+                                                                    "type": "deeplink",
+                                                                    "url": "paytmmp://debug_setting"
+                                                                }
+                                                            ]
+                                                        },
+                                                        "children": [
+                                                            {
+                                                                "image": {
+                                                                    "bundle": "home",
+                                                                    "asset": "home_have_an_issue",
+                                                                    "colorFilter": "token:text.neutralStrong",
+                                                                    "contentDescription": "Debug Settings",
+                                                                    "modifier": {
+                                                                        "base": {
+                                                                            "size": 16
+                                                                        }
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": {
+                                                                    "content": "i18n:debug_settings_label||Debug Settings",
+                                                                    "font": {
+                                                                        "token": "body.bodyRegular"
+                                                                    },
+                                                                    "color": "token:text.neutralStrong",
+                                                                    "modifier": {
+                                                                        "base": {
+                                                                            "margin": {
+                                                                                "start": 12
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        ]
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "column": {
+                                            "modifier": {
+                                                "base": {
+                                                    "fillMaxWidth": true,
+                                                    "background": "token:background.surface1 || #FFFFFF"
+                                                }
+                                            },
+                                            "horizontalAlignment": "center",
+                                            "children": [
+                                                {
+                                                    "image": {
+                                                        "bundle": "home",
+                                                        "url": "{item.views.0.items.0.image_url}",
+                                                        "placeholderAsset": "picasso_default_placeholder",
+                                                        "errorAsset": "picasso_default_placeholder",
+                                                        "contentScale": "fillWidth",
+                                                        "modifier": {
+                                                            "base": {
+                                                                "fillMaxWidth": true,
+                                                                "aspectRatio": 2.06,
+                                                                "margin": {
+                                                                    "top": 32
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                },
+                                                {
+                                                    "richText": {
+                                                        "content": "i18n:home_policy_text",
+                                                        "markup": "html",
+                                                        "textAlign": "center",
+                                                        "fontFamily": "inter",
+                                                        "baseColor": "token:text.neutralMedium",
+                                                        "baseFontSize": 12,
+                                                        "linkColor": "token:text.primaryMedium",
+                                                        "linkFontWeight": "bold",
+                                                        "modifier": {
+                                                            "base": {
+                                                                "padding": {
+                                                                    "horizontal": 8
+                                                                },
+                                                                "margin": {
+                                                                    "top": 32,
+                                                                    "bottom": 30
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                },
+                                                {
+                                                    "image": {
+                                                        "bundle": "home",
+                                                        "url": "{item.views.0.items.0.cta.image_url}",
+                                                        "placeholderAsset": "picasso_default_placeholder",
+                                                        "errorAsset": "picasso_default_placeholder",
+                                                        "contentScale": "inside",
+                                                        "modifier": {
+                                                            "base": {
+                                                                "fillMaxWidth": true,
+                                                                "aspectRatio": 18.8,
+                                                                "margin": {
+                                                                    "bottom": 8
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                },
+                                                {
+                                                    "text": {
+                                                        "content": "{{ $.flyout_host.appVersion ?: '' }}",
+                                                        "font": {
+                                                            "token": "subtext.subtextRegular"
+                                                        },
+                                                        "color": "token:text.neutralMedium",
+                                                        "modifier": {
+                                                            "base": {
+                                                                "margin": {
+                                                                    "bottom": 16
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                },
+                                                {
+                                                    "image": {
+                                                        "bundle": "home",
+                                                        "url": "{item.views.0.items.0.alt_image_url}",
+                                                        "placeholderAsset": "picasso_default_placeholder",
+                                                        "errorAsset": "picasso_default_placeholder",
+                                                        "contentScale": "fillWidth",
+                                                        "modifier": {
+                                                            "base": {
+                                                                "fillMaxWidth": true,
+                                                                "aspectRatio": 2.72
+                                                            }
+                                                        }
+                                                    }
+                                                },
+                                                {
+                                                    "divider": {
+                                                        "color": "#00B9F5",
+                                                        "thickness": 8,
+                                                        "modifier": {
+                                                            "base": {
+                                                                "fillMaxWidth": true
+                                                            }
+                                                        }
+                                                    }
+                                                },
+                                                {
+                                                    "divider": {
+                                                        "color": "#04306C",
+                                                        "thickness": 8,
+                                                        "modifier": {
+                                                            "base": {
+                                                                "fillMaxWidth": true
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rl_footer"
+    android:tag="layout/lyt_combo_footer_0"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dimen_48dp">
+    <TextView
+        android:textSize="@dimen/dimen_8dp"
+        android:id="@+id/footer_tv"
+        android:tag="binding_1"
+        android:focusable="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="3"
+        android:layout_centerVertical="true"
+        android:fontFamily="@font/inter_medium"
+        android:lineHeight="@dimen/dimen_16dp"/>
+</RelativeLayout>

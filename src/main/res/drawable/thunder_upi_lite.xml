@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="15dp"
+    android:width="11dp"
+    android:viewportWidth="11"
+    android:viewportHeight="15">
+    <path
+        android:fillColor="@drawable/_thunder_upi_lite__0_res_0x7f08015f"
+        android:pathData="M4.196,0.953L0.29,7.801C0.11,8.117 0.337,8.527 0.692,8.527L3.579,8.527C3.918,8.527 4.146,8.904 3.998,9.22L1.996,13.483C1.771,13.962 2.371,14.418 2.728,14.04L10.718,5.598C10.999,5.3 10.785,4.785 10.38,4.785L8.48,4.785C8.123,4.785 7.896,4.37 8.081,4.054L9.603,1.461C9.789,1.145 9.562,0.73 9.204,0.73L4.574,0.73C4.418,0.73 4.275,0.815 4.196,0.953Z"/>
+</vector>

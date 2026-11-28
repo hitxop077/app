@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/gray_18px_rounded_border"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="@dimen/dimen_15dp">
+    <TextView
+        android:textSize="@dimen/dimen_14sp"
+        android:textColor="@color/color_101010"
+        android:id="@+id/amount_tv"
+        android:paddingLeft="@dimen/dimen_13dp"
+        android:paddingTop="@dimen/dimen_5dp"
+        android:paddingRight="@dimen/dimen_13dp"
+        android:paddingBottom="@dimen/dimen_5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:fontFamily="sans-serif"
+        android:paddingHorizontal="@dimen/dimen_13dp"
+        android:paddingVertical="@dimen/dimen_5dp"/>
+</LinearLayout>

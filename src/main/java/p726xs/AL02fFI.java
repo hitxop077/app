@@ -1,0 +1,127 @@
+package p726xs;
+
+import java.math.BigInteger;
+import p638us.HicDZW;
+import p638us.LNd998w;
+import p638us.N1vNRFSd;
+import p638us.W7Cnq5;
+import p638us.XbU7b;
+
+/* JADX INFO: loaded from: classes5.dex */
+public class AL02fFI extends N1vNRFSd.AAnYcst {
+    public static final XbU7b[] qLLw0g = {new ECK8f(LNd998w.aXYSYCVY)};
+    public VX4rr zPJpxWz;
+
+    public class MY3jR extends p638us.MY3jR {
+        public final /* synthetic */ long[] aXYSYCVY;
+        public final /* synthetic */ int eszJ2B0a;
+
+        public MY3jR(int i10, long[] jArr) {
+            this.eszJ2B0a = i10;
+            this.aXYSYCVY = jArr;
+        }
+
+        private HicDZW zDWsfFRp(long[] jArr, long[] jArr2) {
+            return AL02fFI.this.zPJpxWz(new ECK8f(jArr), new ECK8f(jArr2), AL02fFI.qLLw0g);
+        }
+
+        @Override // p638us.W7Cnq5
+        public int aXYSYCVY() {
+            return this.eszJ2B0a;
+        }
+
+        @Override // p638us.W7Cnq5
+        public HicDZW eLbhX59K(int i10) {
+            long[] jArrDUI84 = Cs.LNd998w.dUI84();
+            long[] jArrDUI85 = Cs.LNd998w.dUI84();
+            int i11 = i10 * 4;
+            for (int i12 = 0; i12 < 2; i12++) {
+                long[] jArr = this.aXYSYCVY;
+                jArrDUI84[i12] = jArr[i11 + i12];
+                jArrDUI85[i12] = jArr[2 + i11 + i12];
+            }
+            return zDWsfFRp(jArrDUI84, jArrDUI85);
+        }
+
+        @Override // p638us.W7Cnq5
+        public HicDZW eszJ2B0a(int i10) {
+            long[] jArrDUI84 = Cs.LNd998w.dUI84();
+            long[] jArrDUI85 = Cs.LNd998w.dUI84();
+            int i11 = 0;
+            for (int i12 = 0; i12 < this.eszJ2B0a; i12++) {
+                long j10 = ((i12 ^ i10) - 1) >> 31;
+                for (int i13 = 0; i13 < 2; i13++) {
+                    long j11 = jArrDUI84[i13];
+                    long[] jArr = this.aXYSYCVY;
+                    jArrDUI84[i13] = j11 ^ (jArr[i11 + i13] & j10);
+                    jArrDUI85[i13] = jArrDUI85[i13] ^ (jArr[(i11 + 2) + i13] & j10);
+                }
+                i11 += 4;
+            }
+            return zDWsfFRp(jArrDUI84, jArrDUI85);
+        }
+    }
+
+    public AL02fFI() {
+        super(113, 9, 0, 0);
+        this.zPJpxWz = new VX4rr(this, null, null);
+        this.aXYSYCVY = uYRSwDm(new BigInteger(1, xt.XbU7b.aXYSYCVY("00689918DBEC7E5A0DD6DFC0AA55C7")));
+        this.eLbhX59K = uYRSwDm(new BigInteger(1, xt.XbU7b.aXYSYCVY("0095E9A9EC9B297BD4BF36E059184F")));
+        this.zDWsfFRp = new BigInteger(1, xt.XbU7b.aXYSYCVY("010000000000000108789B2496AF93"));
+        this.ivfTYNl = BigInteger.valueOf(2L);
+        this.osx7Pl0E = 6;
+    }
+
+    @Override // p638us.N1vNRFSd
+    public HicDZW bsO5Vo() {
+        return this.zPJpxWz;
+    }
+
+    @Override // us.N1vNRFSd.AAnYcst
+    public boolean f4bPf() {
+        return false;
+    }
+
+    @Override // p638us.N1vNRFSd
+    public boolean fk0tr(int i10) {
+        return i10 == 6;
+    }
+
+    @Override // p638us.N1vNRFSd
+    public int n84TFkA9() {
+        return 113;
+    }
+
+    @Override // p638us.N1vNRFSd
+    public W7Cnq5 osx7Pl0E(HicDZW[] hicDZWArr, int i10, int i11) {
+        long[] jArr = new long[i11 * 4];
+        int i12 = 0;
+        for (int i13 = 0; i13 < i11; i13++) {
+            HicDZW hicDZW = hicDZWArr[i10 + i13];
+            Cs.LNd998w.zDWsfFRp(((ECK8f) hicDZW.uYRSwDm()).dUI84, 0, jArr, i12);
+            Cs.LNd998w.zDWsfFRp(((ECK8f) hicDZW.yxejkub()).dUI84, 0, jArr, i12 + 2);
+            i12 += 4;
+        }
+        return new MY3jR(i11, jArr);
+    }
+
+    @Override // p638us.N1vNRFSd
+    public HicDZW rjljd6i(XbU7b xbU7b, XbU7b xbU7b2) {
+        return new VX4rr(this, xbU7b, xbU7b2);
+    }
+
+    @Override // p638us.N1vNRFSd
+    public XbU7b uYRSwDm(BigInteger bigInteger) {
+        return new ECK8f(bigInteger);
+    }
+
+    @Override // p638us.N1vNRFSd
+    public N1vNRFSd zDWsfFRp() {
+        return new AL02fFI();
+    }
+
+    @Override // p638us.N1vNRFSd
+    public HicDZW zPJpxWz(XbU7b xbU7b, XbU7b xbU7b2, XbU7b[] xbU7bArr) {
+        return new VX4rr(this, xbU7b, xbU7b2, xbU7bArr);
+    }
+}

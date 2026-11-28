@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:id="@+id/acc_bs1_ll_parent"
+    android:tag="layout/item_carousel_bs1_0"
+    android:layout_width="131dp"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/wTopBottomMargin"
+    android:layout_marginEnd="@dimen/wLeftRightItemSpacing"
+    android:screenReaderFocusable="true">
+    <net.one97.storefront.utils.RoundedImageViewUtility
+        android:layout_gravity="center"
+        android:id="@+id/img_bs1"
+        android:tag="binding_1"
+        android:focusable="false"
+        android:focusableInTouchMode="false"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dimen_171"
+        android:layout_marginTop="1dp"
+        android:foreground="@drawable/sf_item_list_ripple"
+        android:scaleType="fitXY"/>
+    <net.one97.storefront.customviews.SFRobotoTextView
+        android:textSize="12sp"
+        android:textColor="@color/filter_text_color"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@+id/tv_name"
+        android:tag="binding_2"
+        android:focusable="false"
+        android:layout_width="@dimen/dimen_131dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_12dp"
+        android:maxLines="2"/>
+</LinearLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:background="@drawable/bg_rectangle_e2ebee"
+    android:paddingLeft="@dimen/dimen_8dp"
+    android:paddingTop="@dimen/dimen_4dp"
+    android:paddingRight="@dimen/dimen_8dp"
+    android:paddingBottom="@dimen/dimen_4dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="4dp"
+    android:weightSum="1">
+    <com.paytm.utility.RoboTextView
+        android:textSize="12sp"
+        android:textColor="#00c673"
+        android:id="@+id/tv_title"
+        android:padding="4dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_alignParentLeft="true"
+        android:layout_centerVertical="true"
+        app:fontType="robotoMedium"/>
+    <ImageView
+        android:layout_gravity="center_vertical"
+        android:id="@+id/iv_arrow"
+        android:padding="@dimen/dimen_6dp"
+        android:layout_width="@dimen/dimen_24"
+        android:layout_height="@dimen/dimen_24"
+        android:layout_toRightOf="@+id/tv_title"
+        android:contentDescription="@string/accessibility_view_winning_detail"
+        app:srcCompat="0x7f08024a"/>
+</LinearLayout>

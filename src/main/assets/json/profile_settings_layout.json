@@ -1,0 +1,289 @@
+{
+  "column": {
+    "modifier": {
+      "base": {
+        "fillMaxSize": true,
+        "background": "{$.page[0].views[0].meta_layout.bg_color}"
+      }
+    },
+    "children": [
+      {
+        "spacer": {
+          "modifier": {
+            "base": {
+              "height": 48
+            }
+          }
+        }
+      },
+      {
+        "row": {
+          "modifier": {
+            "base": {}
+          },
+          "verticalAlignment": "center",
+          "children": [
+            {
+              "image": {
+                "id": "back_arrow",
+                "url": "{$.page[0].views[0].properties.back_image}",
+                "contentScale": "fit",
+                "contentDescription": "Back Button",
+                "eventActions": {
+                  "onClick": [
+                    {
+                      "type": "goBack"
+                    }
+                  ]
+                },
+                "modifier": {
+                  "base": {
+                    "width": 24,
+                    "height": 24,
+                    "margin": {
+                      "start": 12
+                    },
+                    "cornerRadius": 12
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "spacer": {
+          "modifier": {
+            "base": {
+              "height": 12
+            }
+          }
+        }
+      },
+      {
+        "text": {
+          "content": "{$.page[0].views[0].title}",
+          "font": {
+            "weight": "bold",
+            "size": 22,
+            "lineHeight": 28
+          },
+          "color": "{$.page[0].views[0].meta_layout.title_text_color}",
+          "maxLines": 1,
+          "overflow": "ellipsis",
+          "modifier": {
+            "base": {
+              "fillMaxWidth": true,
+              "margin": {
+                "start": 12,
+                "end": 12
+              }
+            }
+          }
+        }
+      },
+      {
+        "spacer": {
+          "modifier": {
+            "base": {
+              "height": 16
+            }
+          }
+        }
+      },
+      {
+        "lazyList": {
+          "items": "{$.page[0].views[0].items}",
+          "orientation": "vertical",
+          "spacing": 0,
+          "modifier": {
+            "base": {
+              "fillMaxSize": true
+            }
+          },
+          "itemTemplate": {
+            "column": {
+              "id": "item_{item.id}",
+              "modifier": {
+                "base": {
+                  "fillMaxWidth": true
+                }
+              },
+              "visibility": {
+                "condition": "{{item.custom_properties.themeSpecific}} != true || {{item.custom_properties.isDarkMode}} == {{sprintuistate.isDarkMode}}",
+                "hideMode": "gone"
+              },
+              "children": [
+                {
+                  "row": {
+                    "id": "row_{item.id}",
+                    "modifier": {
+                      "base": {
+                        "fillMaxWidth": true,
+                        "padding": {
+                          "horizontal": 16,
+                          "vertical": 12
+                        }
+                      }
+                    },
+                    "verticalAlignment": "top",
+                    "analytics": {
+                      "dataPath": "{item}",
+                      "events": {
+                        "click": {
+                          "customPayloadTag": "promotion_item_click"
+                        },
+                        "appear": {
+                          "customPayloadTag": "promotion_item_impression"
+                        }
+                      }
+                    },
+                    "eventActions": {
+                      "onClick": [
+                        {
+                          "type": "if",
+                          "condition": "{{item.tag == 'logout'}} && {{item.url_type == 'nolink'}}",
+                          "then": [
+                            {
+                              "type": "customSprintAction",
+                              "params": {
+                                "delegate": "auth",
+                                "method": "logout",
+                                "onSuccess": [
+                                  {
+                                    "type": "showToast",
+                                    "params": {
+                                      "message": "Logged out successfully"
+                                    }
+                                  }
+                                ],
+                                "onFailure": [
+                                  {
+                                    "type": "showToast",
+                                    "params": {
+                                      "message": "Logout failed"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ],
+                          "else": [
+                            {
+                              "type": "if",
+                              "condition": "{{item.url_type == 'embed'}}",
+                              "then": [
+                                {
+                                  "type": "deeplink",
+                                  "url": "{item.url}"
+                                }
+                              ],
+                              "else": [
+                                {
+                                  "type": "deeplink",
+                                  "url": "paytmmp://{item.url_type}?url={item.url}"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "children": [
+                      {
+                        "image": {
+                          "url": "{item.image_url}",
+                          "contentScale": "fit",
+                          "modifier": {
+                            "base": {
+                              "width": 32,
+                              "height": 32
+                            }
+                          },
+                          "placeholder": "{$.page[0].views[0].properties.placeholder_color}",
+                          "errorImage": "{$.page[0].views[0].properties.placeholder_color}"
+                        }
+                      },
+                      {
+                        "box": {
+                          "modifier": {
+                            "base": {
+                              "width": 12
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "column": {
+                          "modifier": {
+                            "base": {
+                              "weight": 1
+                            }
+                          },
+                          "children": [
+                            {
+                              "text": {
+                                "content": "{item.name}",
+                                "font": {
+                                  "weight": "medium",
+                                  "size": 14,
+                                  "lineHeight": 20
+                                },
+                                "color": "{$.page[0].views[0].item_layout.name_text_color}",
+                                "maxLines": 1,
+                                "overflow": "ellipsis",
+                                "visibility": {
+                                  "condition": "{item.name}"
+                                },
+                                "modifier": {
+                                  "base": {
+                                    "margin": {
+                                      "bottom": 4
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "text": {
+                                "content": "{item.subtitle}",
+                                "color": "{$.page[0].views[0].item_layout.subtitle_text_color}",
+                                "maxLines": 2,
+                                "overflow": "ellipsis",
+                                "font": {
+                                  "weight": "regular",
+                                  "size": 12,
+                                  "lineHeight": 16
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "divider": {
+                    "thickness": 1,
+                    "color": "{$.page[0].views[0].meta_layout.separator_bottom}",
+                    "modifier": {
+                      "base": {
+                        "padding": {
+                          "left": 60
+                        }
+                      }
+                    },
+                    "visibility": {
+                      "condition": "{{ITEM_INDEX}} != SUB({{ITEM_COUNT}}, 1)"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ]
+  }
+}

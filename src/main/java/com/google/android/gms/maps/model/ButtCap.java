@@ -1,0 +1,14 @@
+package com.google.android.gms.maps.model;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes8.dex */
+public final class ButtCap extends Cap {
+    public ButtCap() {
+        super(0);
+    }
+
+    @Override // com.google.android.gms.maps.model.Cap
+    public String toString() {
+        return "[ButtCap]";
+    }
+}

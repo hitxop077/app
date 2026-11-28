@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="124dp"
+    android:width="125dp"
+    android:viewportWidth="125"
+    android:viewportHeight="124">
+    <path
+        android:fillColor="@drawable/_bank_pps_cash_back_yellow_star__0_res_0x7f08001d"
+        android:pathData="M62.54,9.31L74.27,12.18L86,15.05L62.46,60.49L62.54,9.31ZM114.71,62.65L111.85,74.38L108.98,86.11L63.53,62.57L114.71,62.65ZM88.86,105.9L99.15,99.59L62.84,63.51L78.57,112.22L88.86,105.9ZM11.86,78.25L18.08,88.6L24.3,98.95L60.72,62.99L11.86,78.25ZM49.92,111.79L38.18,108.93L61.73,63.48L61.65,114.66L49.92,111.79ZM15.1,38.3L12.23,50.03L9.36,61.76L60.55,61.84L15.1,38.3ZM35.22,18.5L45.51,12.19L61.24,60.89L24.93,24.82L35.22,18.5ZM99.78,25.46L106,35.81L112.21,46.16L63.36,61.41L99.78,25.46Z"
+        android:strokeAlpha="0.5"
+        android:fillAlpha="0.25"
+        android:fillType="evenOdd"/>
+</vector>

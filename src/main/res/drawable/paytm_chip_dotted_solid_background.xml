@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_enabled="true"
+        android:state_selected="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="?attr/radiusL"/>
+            <solid android:color="?attr/backgroundPrimaryStrong"/>
+            <stroke
+                android:width="@dimen/dimen_01"
+                android:color="?attr/transparent"/>
+        </shape>
+    </item>
+    <item android:state_enabled="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="?attr/radiusL"/>
+            <solid android:color="?attr/backgroundNeutralInverse"/>
+            <stroke
+                android:width="@dimen/dimen_01"
+                android:color="?attr/borderNeutralMedium"
+                android:dashWidth="@dimen/dimen_04"
+                android:dashGap="@dimen/dimen_04"/>
+        </shape>
+    </item>
+    <item
+        android:state_enabled="false"
+        android:state_selected="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="?attr/radiusL"/>
+            <solid android:color="?attr/backgroundNeutralWeak"/>
+        </shape>
+    </item>
+    <item android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <corners android:radius="?attr/radiusL"/>
+            <solid android:color="?attr/backgroundNeutralInverse"/>
+            <stroke
+                android:width="@dimen/dimen_01"
+                android:color="?attr/borderNeutralWeak"
+                android:dashWidth="@dimen/dimen_04"
+                android:dashGap="@dimen/dimen_04"/>
+        </shape>
+    </item>
+</selector>

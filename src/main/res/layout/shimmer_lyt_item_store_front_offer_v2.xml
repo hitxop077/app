@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/shimmer_item"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dimen_75dp"
+    android:layout_margin="@dimen/dimen_16dp"
+    app:cardBackgroundColor="@color/dummy_items_background"
+    app:cardCornerRadius="@dimen/dimen_6dp"
+    app:cardElevation="0dp"/>

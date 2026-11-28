@@ -1,0 +1,92 @@
+package p212gs;
+
+import net.one97.storefront.utils.SFConstants;
+import p211gr.JmXmcSi;
+
+/* JADX INFO: loaded from: classes5.dex */
+public interface MY3jR {
+    public static final JmXmcSi aXYSYCVY;
+    public static final JmXmcSi bsO5Vo;
+    public static final JmXmcSi c1pvtY;
+    public static final JmXmcSi ceTXybVl;
+    public static final JmXmcSi d3penA;
+    public static final JmXmcSi dUI84;
+    public static final JmXmcSi eImdmIyv;
+    public static final JmXmcSi eLbhX59K;
+    public static final JmXmcSi eTQUrp;
+    public static final JmXmcSi egsKh;
+    public static final JmXmcSi eszJ2B0a;
+    public static final JmXmcSi f4bPf;
+    public static final JmXmcSi fk0tr;
+    public static final JmXmcSi gA0EO;
+    public static final JmXmcSi ivfTYNl;
+    public static final JmXmcSi jAM6dcNA;
+    public static final JmXmcSi jdF33N;
+    public static final JmXmcSi mK94T;
+    public static final JmXmcSi mTWLV;
+    public static final JmXmcSi myMyVU;
+    public static final JmXmcSi n84TFkA9;
+    public static final JmXmcSi nyeBEo;
+    public static final JmXmcSi oZ7qYn;
+    public static final JmXmcSi osx7Pl0E;
+    public static final JmXmcSi oyaOvpOs;
+    public static final JmXmcSi q1ORKN;
+    public static final JmXmcSi qLLw0g;
+    public static final JmXmcSi rJCQt16;
+    public static final JmXmcSi rjljd6i;
+    public static final JmXmcSi rtsRj;
+    public static final JmXmcSi sMxPLer;
+    public static final JmXmcSi sgXstV;
+    public static final JmXmcSi uTIfLNK0;
+    public static final JmXmcSi uYRSwDm;
+    public static final JmXmcSi wtGiK9b;
+    public static final JmXmcSi yxejkub;
+    public static final JmXmcSi z3luKc;
+    public static final JmXmcSi zDWsfFRp;
+    public static final JmXmcSi zPJpxWz;
+
+    static {
+        JmXmcSi jmXmcSi = new JmXmcSi("1.2.410.200046");
+        eszJ2B0a = jmXmcSi;
+        JmXmcSi jmXmcSiNyeBEo = jmXmcSi.nyeBEo("1");
+        aXYSYCVY = jmXmcSiNyeBEo;
+        JmXmcSi jmXmcSiNyeBEo2 = jmXmcSiNyeBEo.nyeBEo("1");
+        eLbhX59K = jmXmcSiNyeBEo2;
+        zDWsfFRp = jmXmcSiNyeBEo.nyeBEo("2");
+        ivfTYNl = jmXmcSiNyeBEo.nyeBEo("0");
+        osx7Pl0E = jmXmcSiNyeBEo.nyeBEo("1");
+        dUI84 = jmXmcSiNyeBEo2.nyeBEo("1");
+        oZ7qYn = jmXmcSiNyeBEo2.nyeBEo("2");
+        rjljd6i = jmXmcSiNyeBEo2.nyeBEo("3");
+        zPJpxWz = jmXmcSiNyeBEo2.nyeBEo("4");
+        qLLw0g = jmXmcSiNyeBEo2.nyeBEo("5");
+        q1ORKN = jmXmcSiNyeBEo2.nyeBEo("6");
+        uTIfLNK0 = jmXmcSiNyeBEo2.nyeBEo("7");
+        uYRSwDm = jmXmcSiNyeBEo2.nyeBEo("8");
+        yxejkub = jmXmcSiNyeBEo2.nyeBEo("9");
+        mTWLV = jmXmcSiNyeBEo2.nyeBEo("10");
+        rJCQt16 = jmXmcSiNyeBEo2.nyeBEo("11");
+        jAM6dcNA = jmXmcSiNyeBEo2.nyeBEo(SFConstants.DEFAULT_RADIUS_YOUTUBE_WIDGET);
+        rtsRj = jmXmcSiNyeBEo2.nyeBEo("13");
+        oyaOvpOs = jmXmcSiNyeBEo2.nyeBEo("14");
+        n84TFkA9 = jmXmcSiNyeBEo2.nyeBEo("15");
+        bsO5Vo = jmXmcSiNyeBEo2.nyeBEo("21");
+        sMxPLer = jmXmcSiNyeBEo2.nyeBEo("22");
+        c1pvtY = jmXmcSiNyeBEo2.nyeBEo("23");
+        eImdmIyv = jmXmcSiNyeBEo2.nyeBEo("31");
+        mK94T = jmXmcSiNyeBEo2.nyeBEo("32");
+        eTQUrp = jmXmcSiNyeBEo2.nyeBEo("33");
+        nyeBEo = jmXmcSiNyeBEo2.nyeBEo("34");
+        wtGiK9b = jmXmcSiNyeBEo2.nyeBEo("35");
+        jdF33N = jmXmcSiNyeBEo2.nyeBEo("36");
+        gA0EO = jmXmcSiNyeBEo2.nyeBEo("37");
+        fk0tr = jmXmcSiNyeBEo2.nyeBEo("38");
+        z3luKc = jmXmcSiNyeBEo2.nyeBEo("39");
+        egsKh = jmXmcSiNyeBEo2.nyeBEo("40");
+        ceTXybVl = jmXmcSiNyeBEo2.nyeBEo("41");
+        d3penA = jmXmcSiNyeBEo2.nyeBEo("42");
+        f4bPf = jmXmcSiNyeBEo2.nyeBEo("43");
+        myMyVU = jmXmcSiNyeBEo2.nyeBEo("44");
+        sgXstV = jmXmcSiNyeBEo2.nyeBEo("45");
+    }
+}

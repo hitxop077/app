@@ -1,0 +1,1412 @@
+{
+  "page_id": 58625,
+  "page_name": "Paytm Homepage Bottom tabs",
+  "context": {
+    "user": {
+      "user_id": 136818102
+    },
+    "request_id": "8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+    "served_by": "sf_java"
+  },
+  "paytm_logo_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/paytm_logo.png",
+  "page": [{
+    "id": 330340,
+    "views": [{
+      "id": 330340,
+      "type": "sticky-text-header",
+      "title": "Paytm Header",
+      "image_url": "https://assetscdn1.paytm.com/images/catalog/view/319896/1672040738514.png",
+      "items": [{
+        "id": 1929053,
+        "name": "Paytm New Logo",
+        "url": "javascript://",
+        "url_type": "nolink",
+        "source": "storefront",
+        "tag": "logo",
+        "seourl": "javascript://",
+        "layout": {},
+        "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1508817/1691079056408.png",
+        "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1508817/1691079056409.png",
+        "item_id": 0,
+        "priority": 3,
+        "cta": {
+          "label": "",
+          "url": "",
+          "aligned": "",
+          "url_type": "",
+          "label_text_color": "",
+          "bg_color": "",
+          "tag": "",
+          "image_url": ""
+        },
+        "ga_category": "Others"
+      }],
+      "auto_scroll": "False",
+      "is_bg_active": false,
+      "meta_layout": {}
+    }]
+  },
+    {
+      "id": 330339,
+      "views": [{
+        "id": 330339,
+        "type": "floating-nav",
+        "title": "Scan any QR",
+        "items": [],
+        "datasources": [{
+          "manage_by_ct": 1,
+          "fulfilled_by": "fallback"
+        }],
+        "auto_scroll": "False",
+        "is_bg_active": false,
+        "meta_layout": {}
+      }]
+    },
+    {
+      "id": 330341,
+      "views": [{
+        "id": 330341,
+        "type": "scratchcard-popup",
+        "title": "scratchcard-popup",
+        "items": [],
+        "datasources": [{
+          "manage_by_ct": 1,
+          "fulfilled_by": "fallback"
+        }],
+        "auto_scroll": "False",
+        "user_event": "APP_OPEN",
+        "is_bg_active": false,
+        "meta_layout": {}
+      }]
+    },
+    {
+      "id": 330342,
+      "views": [{
+        "id": 330342,
+        "type": "smart-icon-header-v2",
+        "title": "Send money to mobile directly from bank",
+        "subtitle": "Send money to mobile directly from bank",
+        "image_url": "https://assetscdn1.paytm.com/images/catalog/view/311967/1630495096268.png",
+        "items": [],
+        "viewItems": [{
+          "id": 1861583,
+          "name": "6843_Wallet_Spends_Doodle_Fallback_20%CBP",
+          "url": "paytmmp://sflanding?url=https://storefront.paytm.com/v2/h/wallet-loyalty-program&backbtn=true&utm_source=ondeck_spends&utm_medium=doodle_lifecycle&utm_campaign=20pcbp_aug",
+          "url_type": "embed",
+          "source": "widgetServe",
+          "seourl": "paytmmp://sflanding?url=https://storefront.paytm.com/v2/h/wallet-loyalty-program&backbtn=true&utm_source=ondeck_spends&utm_medium=doodle_lifecycle&utm_campaign=20pcbp_aug",
+          "bannerId": "1861583",
+          "subContext": "smart-doodle-widget",
+          "ct_campaign_id": "1690563157_20230818",
+          "j": "265813299",
+          "ct_variant_id": "Variant F",
+          "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1861583/1690790680246.png",
+          "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1861583/1690790680248.png",
+          "item_id": 0,
+          "priority": 2,
+          "reason": "MS|684302:1",
+          "widget": "smart-doodle-widget"
+        }],
+        "datasources": [{
+          "manage_by_ct": 1,
+          "fulfilled_by": "fallback"
+        }],
+        "viewItems_view_id": 330343,
+        "viewItems_type": "smart-doodle-widget",
+        "properties": {
+          "viewItems_doodle_visibility": 0,
+          "bg_color_gradient": [
+            "#C6EEFF",
+            "#95DFFF",
+            "#78D6FF"
+          ]
+        },
+        "auto_scroll": "False",
+        "is_bg_active": false,
+        "meta_layout": {
+          "bg_color": "#c11a1a",
+          "bg_gradient": [
+            "#012A72",
+            "#012A72",
+            "#012A72"
+          ]
+        }
+      }]
+    },
+    {
+      "id": 330344,
+      "views": [{
+        "id": 330344,
+        "type": "banner-3_0",
+        "title": "Digital Thin Banner 3.0 New LC",
+        "items": [{
+          "id": 1798225,
+          "name": "Apple",
+          "url": "https://evt.paytm.com/v1/2781830715394785889?p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+          "url_type": "external",
+          "source": "widgetServe",
+          "seourl": "https://evt.paytm.com/v1/2781830715394785889?p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+          "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1798225/1692327059964.jpg",
+          "item_id": 0,
+          "priority": 1,
+          "valid_from": "2023-07-05 17:17:00",
+          "valid_upto": "2023-08-20 23:59:00",
+          "reason": "ADS",
+          "ga_category": "Mobile Prepaid",
+          "display_metadata": {
+            "id": 1798225,
+            "url": "https://evt.paytm.com/v1/2781830715394785889?p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+            "metadata": {
+              "impression_pixel1": "https://bs.serving-sys.com/Serving/adServer.bs?cn=display&c=19&pli=1079308941&adid=1090636352&ord=[timestamp]",
+              "impression_pixel2": "https://evt.paytm.com/pixel/FE75EBAD5FEE45E7/iframe"
+            },
+            "created_at": "2023-08-18T11:50:11.299655Z"
+          }
+        },
+          {
+            "id": 1904485,
+            "name": "Playpad",
+            "url": "https://evt.paytm.com/v1/2776615285067644936?af_ad_id=1904485&af_sub1=MTM2ODE4MTAy&clickid=%7Bclick_id%7D&advertising_id=&p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+            "url_type": "external",
+            "source": "widgetServe",
+            "seourl": "https://evt.paytm.com/v1/2776615285067644936?af_ad_id=1904485&af_sub1=MTM2ODE4MTAy&clickid=%7Bclick_id%7D&advertising_id=&p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1904485/1692023481443.png",
+            "item_id": 0,
+            "priority": 1,
+            "valid_from": "2023-08-14 19:44:00",
+            "valid_upto": "2023-08-31 23:59:00",
+            "reason": "ADS",
+            "ga_category": "Mobile Prepaid",
+            "display_metadata": {
+              "id": 1904485,
+              "url": "https://evt.paytm.com/v1/2776615285067644936?af_ad_id=1904485&af_sub1=MTM2ODE4MTAy&clickid=%7Bclick_id%7D&advertising_id=&p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+              "metadata": {
+                "impression_pixel1": "https://impression.appsflyer.com/com.oobedu.playpad?pid=paytm_int&c=28930&af_ad_id=1904485&af_sub1=MTM2ODE4MTAy&af_c_id=28930&af_sub2=ANDROID&af_ad_type=%7Baf_ad_type%7D&af_viewthrough_lookback=24h&clickid=65cf0425-2454-4206-90c0-243f3941c3ba&advertising_id=&impressionid=b0f7bc02-0108-436a-8415-60a5652a26d9&af_prt=paytm",
+                "impression_pixel2": "https://evt.paytm.com/pixel/FE75EBAD5FEE45E7/iframe"
+              },
+              "created_at": "2023-08-18T11:50:11.299657Z"
+            }
+          },
+          {
+            "id": 1891632,
+            "name": "PFF_Banner 3.0_92",
+            "url": "paytmmp://mini-app?aId=ea138d54553442149d159a00a05ff92b&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXJhbXMiOiI/Z3JvdXBpZD05MiZzZk5hbWU9Y29sbGVjdGlibGUtdXNlLWNhc2UiLCJwYXRoIjoiL2g1Z3Jvd3RoL3YxL2luZGV4Lmh0bWwjL2luZGVwZW5kZW5jZS1nYW1lIn0=",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://mini-app?aId=ea138d54553442149d159a00a05ff92b&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXJhbXMiOiI/Z3JvdXBpZD05MiZzZk5hbWU9Y29sbGVjdGlibGUtdXNlLWNhc2UiLCJwYXRoIjoiL2g1Z3Jvd3RoL3YxL2luZGV4Lmh0bWwjL2luZGVwZW5kZW5jZS1nYW1lIn0=",
+            "bannerId": "1891632",
+            "subContext": "banner-3_0",
+            "ct_campaign_id": "1691474463_20230818",
+            "j": "265813299",
+            "slotId": "3",
+            "ct_variant_id": "Variant A",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1891632/1692202278754.png",
+            "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1891632/1692202278755.png",
+            "item_id": 0,
+            "priority": 5,
+            "reason": "OVERRIDE"
+          },
+          {
+            "id": 1459473,
+            "name": "53_O2OC-Flights_Travel Sale_Lifecycle_Aug",
+            "url": "paytmmp://flightticket?utm_source=flightticket&utm_medium=sale&utm_campaign=thin",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://flightticket?utm_source=flightticket&utm_medium=sale&utm_campaign=thin",
+            "bannerId": "1459473",
+            "subContext": "banner-3_0",
+            "ct_campaign_id": "1691749122_20230818",
+            "j": "265813299",
+            "ct_variant_id": "Variant A",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1459473/1692242718342.jpg",
+            "item_id": 0,
+            "priority": 0,
+            "reason": "MS|53:1",
+            "widget": "banner-3_0"
+          },
+          {
+            "id": 1886329,
+            "name": "55_O2OC-Movies-Gadar-2-CLM-3.0",
+            "url": "paytmmp://mini-app?aId=4bcd546ef380454ab9695c0f1857734b&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXRoIjoiL2dhZGFyLTItbW92aWUtZGV0YWlsLTE0NTUwMiJ9",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://mini-app?aId=4bcd546ef380454ab9695c0f1857734b&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXRoIjoiL2dhZGFyLTItbW92aWUtZGV0YWlsLTE0NTUwMiJ9",
+            "bannerId": "1886329",
+            "subContext": "banner-3_0",
+            "ct_campaign_id": "1690522965_20230818",
+            "j": "265813299",
+            "ct_variant_id": "Variant B",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1886329/1691693845672.jpg",
+            "item_id": 0,
+            "priority": 0,
+            "reason": "MS|55:1",
+            "widget": "banner-3_0"
+          },
+          {
+            "id": 1349443,
+            "name": "51_O2OC-Trains_Cancel Protect_LC",
+            "url": "https://paytm.com/train-tickets",
+            "url_type": "trainticket",
+            "source": "widgetServe",
+            "seourl": "https://paytm.com/train-tickets",
+            "bannerId": "1349443",
+            "subContext": "banner-3_0",
+            "ct_campaign_id": "1659015974_20230818",
+            "j": "265813299",
+            "ct_variant_id": "Variant A",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1349443/1687527809976.jpg",
+            "item_id": 0,
+            "priority": 0,
+            "reason": "MS|51:1",
+            "widget": "banner-3_0"
+          }
+        ],
+        "datasources": [{
+          "manage_by_ct": 1,
+          "fulfilled_by": "WIDGET_SERVE"
+        }],
+        "class": "home",
+        "auto_scroll": "True",
+        "dwell_time": 5,
+        "is_bg_active": false,
+        "meta_layout": {
+          "border_color": "#cacaca"
+        }
+      }]
+    },
+    {
+      "id": 330345,
+      "views": [{
+        "id": 330345,
+        "type": "smart-icon-scroll-4xn-v2",
+        "title": "UPI Money Transfer",
+        "items": [{
+          "id": 1592743,
+          "name": "Scan &\r\nPay",
+          "url": "paytmmp://pay-scanqr",
+          "url_type": "embed",
+          "source": "widgetServe",
+          "seourl": "paytmmp://pay-scanqr",
+          "bannerId": "1592743",
+          "subContext": "smart-icon-scroll-4xn-v2",
+          "ct_campaign_id": "1687153578_20230818",
+          "j": "265813299",
+          "slotId": "1",
+          "ct_variant_id": "Variant A",
+          "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1592743/1687151899277.png",
+          "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1592743/1687151899278.png",
+          "item_id": 0,
+          "priority": 1000,
+          "reason": "OVERRIDE"
+        },
+          {
+            "id": 1605874,
+            "name": "Balance & History",
+            "url": "paytmmp://cash_wallet?featuretype=cash_ledger",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://cash_wallet?featuretype=cash_ledger",
+            "bannerId": "1605874",
+            "subContext": "smart-icon-scroll-4xn-v2",
+            "ct_campaign_id": "1687185870_20230818",
+            "j": "265813299",
+            "slotId": "2",
+            "ct_variant_id": "Variant A",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1605874/1687167715495.png",
+            "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1605874/1687167715496.png",
+            "item_id": 0,
+            "priority": 1000,
+            "reason": "OVERRIDE"
+          },
+          {
+            "id": 1592745,
+            "name": "To Mobile\r\nor Contact",
+            "url": "paytmmp://sflandingslider?url=https://storefront.paytm.com/v2/h/mt-to-mobile-slider&screen=ToMobileNumber&keyboard_state=1&login_required=true                           ",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://sflandingslider?url=https://storefront.paytm.com/v2/h/mt-to-mobile-slider&screen=ToMobileNumber&keyboard_state=1&login_required=true                           ",
+            "bannerId": "1592745",
+            "subContext": "smart-icon-scroll-4xn-v2",
+            "ct_campaign_id": "1687153578_20230818",
+            "j": "265813299",
+            "slotId": "3",
+            "ct_variant_id": "Variant B",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1592745/1687152076826.png",
+            "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1592745/1687152076827.png",
+            "item_id": 0,
+            "priority": 1000,
+            "reason": "OVERRIDE"
+          },
+          {
+            "id": 1605966,
+            "name": "Credit Cards",
+            "url": "paytmmp://mini-app?aId=605187a39ff943ca8e5623ab9c5e1783&data=eyJwYXJhbXMiOiI/cHJvZHVjdFR5cGU9Y2MmYXBwVHlwZT1Db25zdW1lciZqb3VybmV5PWNyZWRpdGNhcmQiLCJwYXRoIjoiZTJlLWRpc3RyaWJ1dGlvbi9pbmRleC5odG1sIiwic3BhcmFtcyI6eyJwdWxsUmVmcmVzaCI6ZmFsc2UsImNhblB1bGxEb3duIjpmYWxzZSwic2hvd1RpdGxlQmFyIjpmYWxzZX19&utm_source=HDFC _NTB_MyPaytm_ _&utm_medium=Targeting-ConApp&utm_campaign=overall segment",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://mini-app?aId=605187a39ff943ca8e5623ab9c5e1783&data=eyJwYXJhbXMiOiI/cHJvZHVjdFR5cGU9Y2MmYXBwVHlwZT1Db25zdW1lciZqb3VybmV5PWNyZWRpdGNhcmQiLCJwYXRoIjoiZTJlLWRpc3RyaWJ1dGlvbi9pbmRleC5odG1sIiwic3BhcmFtcyI6eyJwdWxsUmVmcmVzaCI6ZmFsc2UsImNhblB1bGxEb3duIjpmYWxzZSwic2hvd1RpdGxlQmFyIjpmYWxzZX19&utm_source=HDFC _NTB_MyPaytm_ _&utm_medium=Targeting-ConApp&utm_campaign=overall segment",
+            "bannerId": "1605966",
+            "subContext": "smart-icon-scroll-4xn-v2",
+            "ct_campaign_id": "1687185870_20230818",
+            "j": "265813299",
+            "slotId": "4",
+            "ct_variant_id": "Variant B",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1605966/1687174806879.png",
+            "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1605966/1687174806880.png",
+            "item_id": 0,
+            "priority": 1000,
+            "reason": "OVERRIDE"
+          },
+          {
+            "id": 1613772,
+            "name": "To UPI Apps",
+            "title": "To UPI Apps",
+            "url": "paytmmp://sflandingslider?url=https://storefront.paytm.com/v2/h/mt-to-mobile-sliderv2&screen=ToMobileNumber&keyboard_state=1&keyboard_type=2&variant=toUPI&button=toUPINumber",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://sflandingslider?url=https://storefront.paytm.com/v2/h/mt-to-mobile-sliderv2&screen=ToMobileNumber&keyboard_state=1&keyboard_type=2&variant=toUPI&button=toUPINumber",
+            "bannerId": "1613772",
+            "subContext": "smart-icon-scroll-4xn-v2",
+            "ct_campaign_id": "1687153578_20230818",
+            "j": "265813299",
+            "slotId": "5",
+            "ct_variant_id": "Variant C",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1508876/1684159204353.png",
+            "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1508876/1684159204353.png",
+            "item_id": 0,
+            "priority": 1000,
+            "reason": "OVERRIDE"
+          },
+          {
+            "id": 1508856,
+            "name": "Paytm Wallet",
+            "title": "Paytm Wallet",
+            "url": "paytmmp://cash_wallet?featuretype=add_money",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://cash_wallet?featuretype=add_money",
+            "bannerId": "1508856",
+            "subContext": "smart-icon-scroll-4xn-v2",
+            "ct_campaign_id": "1687185870_20230818",
+            "j": "265813299",
+            "slotId": "6",
+            "ct_variant_id": "Variant C",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1508856/1684158937199.png",
+            "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1508856/1684158937199.png",
+            "item_id": 0,
+            "priority": 1000,
+            "reason": "OVERRIDE"
+          },
+          {
+            "id": 1613862,
+            "name": "To Bank\r\nor Self A/c",
+            "url": "paytmmp://discovery?featuretype=standalone_tomobile&keyboard_state=0&keyboard_type=0&url=https://storefront.paytm.com/v2/h/mt-to-mobile-fullscreen&source=appshortcuts&login_required=true",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://cash_wallet?featuretype=money_transfer_bankaccount&variant=toBank",
+            "bannerId": "1613862",
+            "subContext": "smart-icon-scroll-4xn-v2",
+            "ct_campaign_id": "1687153578_20230818",
+            "j": "265813299",
+            "slotId": "7",
+            "ct_variant_id": "Variant D",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1592746/1687152327973.png",
+            "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1592746/1687152327974.png",
+            "item_id": 0,
+            "priority": 1000,
+            "reason": "OVERRIDE"
+          },
+          {
+            "id": 1588886,
+            "name": "Personal Loan",
+            "url": "paytmmp://personal-loan?utm_source=app&utm_medium=Mypaytm&utm_campaign=pl_growth_hp_mypaytm_acquisition_override_cir_preapproved",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://personal-loan?utm_source=app&utm_medium=Mypaytm&utm_campaign=pl_growth_hp_mypaytm_acquisition_override_cir_preapproved",
+            "bannerId": "1588886",
+            "subContext": "smart-icon-scroll-4xn-v2",
+            "ct_campaign_id": "1689770919_20230818",
+            "j": "265813299",
+            "slotId": "8",
+            "ct_variant_id": "Variant A",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1588886/1687868396233.png",
+            "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1588886/1687868396234.png",
+            "item_id": 0,
+            "priority": 51,
+            "reason": "OVERRIDE"
+          },
+          {
+            "id": 1643966,
+            "name": "Split\r\nBills",
+            "url": "paytmmp://chat?featuretype=split&source=homewidget",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://chat?featuretype=split&source=homewidget",
+            "bannerId": "1643966",
+            "subContext": "smart-icon-scroll-4xn-v2",
+            "ct_campaign_id": "1687153578_20230818",
+            "j": "265813299",
+            "slotId": "9",
+            "ct_variant_id": "Variant E",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1613858/1687272688522.png",
+            "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1613858/1687272688523.png",
+            "item_id": 0,
+            "priority": 1000,
+            "reason": "OVERRIDE"
+          },
+          {
+            "id": 1861866,
+            "name": "Paytm Postpaid",
+            "title": "Paytm Postpaid",
+            "url": "paytmmp://mini-app?aId=f3fa36bde9af49cfb8d4adc8f1738bab&data=ewogICJwYXRoIjogIi9lMmUtZGlzdHJpYnV0aW9uL2luZGV4Lmh0bWwiLAogICJwYXJhbXMiOiAiP3Byb2R1Y3RUeXBlPXBwJmpvdXJuZXk9Z2VuZXJpYyZhcHBUeXBlPUNvbnN1bWVyIiwKICAic3BhcmFtcyI6IHsKICAgICJzaG93VGl0bGVCYXIiOiBmYWxzZSwKICAgICJjYW5QdWxsRG93biI6IGZhbHNlCiAgfQp9&utm_source=pp_icon_MyPaytm&utm_medium=pp_daily_icon&utm_campaign=pp_23112021_all",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://mini-app?aId=f3fa36bde9af49cfb8d4adc8f1738bab&data=ewogICJwYXRoIjogIi9lMmUtZGlzdHJpYnV0aW9uL2luZGV4Lmh0bWwiLAogICJwYXJhbXMiOiAiP3Byb2R1Y3RUeXBlPXBwJmpvdXJuZXk9Z2VuZXJpYyZhcHBUeXBlPUNvbnN1bWVyIiwKICAic3BhcmFtcyI6IHsKICAgICJzaG93VGl0bGVCYXIiOiBmYWxzZSwKICAgICJjYW5QdWxsRG93biI6IGZhbHNlCiAgfQp9&utm_source=pp_icon_MyPaytm&utm_medium=pp_daily_icon&utm_campaign=pp_23112021_all",
+            "bannerId": "1861866",
+            "subContext": "smart-icon-scroll-4xn-v2",
+            "ct_campaign_id": "1690559202_20230818",
+            "j": "265813299",
+            "slotId": "10",
+            "ct_variant_id": "Variant A",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1605972/1687175369571.png",
+            "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1605972/1687175369571.png",
+            "item_id": 0,
+            "priority": 51,
+            "reason": "OVERRIDE"
+          },
+          {
+            "id": 1614174,
+            "name": "Receive\r\nMoney",
+            "url": "paytmmp://hamburger",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://hamburger",
+            "bannerId": "1614174",
+            "subContext": "smart-icon-scroll-4xn-v2",
+            "ct_campaign_id": "1687153578_20230818",
+            "j": "265813299",
+            "slotId": "11",
+            "ct_variant_id": "Variant F",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1508887/1684159641858.png",
+            "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1508887/1684159641858.png",
+            "item_id": 0,
+            "priority": 1000,
+            "reason": "OVERRIDE"
+          },
+          {
+            "id": 1508886,
+            "name": "Cashback & Offers",
+            "url": "paytmmp://cash_wallet?featuretype=vip&screen=newvouchers",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://cash_wallet?featuretype=vip&screen=newvouchers",
+            "bannerId": "1508886",
+            "subContext": "smart-icon-scroll-4xn-v2",
+            "ct_campaign_id": "1687185870_20230818",
+            "j": "265813299",
+            "slotId": "12",
+            "ct_variant_id": "Variant F",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1508886/1684159580260.png",
+            "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1508886/1684159580261.png",
+            "item_id": 0,
+            "priority": 1000,
+            "reason": "OVERRIDE"
+          },
+          {
+            "id": 1613860,
+            "name": "Automatic\r\nPayments",
+            "url": "paytmmp://upi_mandate_landing",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://upi_mandate_landing",
+            "bannerId": "1613860",
+            "subContext": "smart-icon-scroll-4xn-v2",
+            "ct_campaign_id": "1687153578_20230818",
+            "j": "265813299",
+            "slotId": "13",
+            "ct_variant_id": "Variant G",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1613856/1687272441508.png",
+            "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1613856/1687272441513.png",
+            "item_id": 0,
+            "priority": 1000,
+            "reason": "OVERRIDE"
+          },
+          {
+            "id": 1606340,
+            "name": "Gift Cards",
+            "url": "paytmmp://mini-app?aId=358b2bd4936a4f34918c620a3c7ac4f9&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXJhbXMiOiI/dXRtX3NvdXJjZT1QSF9TRiIsInBhdGgiOiIvc2YvdjIvaC92b3VjaGVycyJ9",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://mini-app?aId=358b2bd4936a4f34918c620a3c7ac4f9&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXJhbXMiOiI/dXRtX3NvdXJjZT1QSF9TRiIsInBhdGgiOiIvc2YvdjIvaC92b3VjaGVycyJ9",
+            "bannerId": "1606340",
+            "subContext": "smart-icon-scroll-4xn-v2",
+            "ct_campaign_id": "1687185870_20230818",
+            "j": "265813299",
+            "slotId": "14",
+            "ct_variant_id": "Variant G",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1606340/1687180889840.png",
+            "item_id": 0,
+            "priority": 1000,
+            "reason": "OVERRIDE"
+          },
+          {
+            "id": 1508889,
+            "name": "UPI\r\nSettings",
+            "url": "paytmmp://upi_landing",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://upi_landing",
+            "bannerId": "1508889",
+            "subContext": "smart-icon-scroll-4xn-v2",
+            "ct_campaign_id": "1687153578_20230818",
+            "j": "265813299",
+            "slotId": "15",
+            "ct_variant_id": "Variant H",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1508889/1684159772946.png",
+            "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1508889/1684159772946.png",
+            "item_id": 0,
+            "priority": 1000,
+            "reason": "OVERRIDE"
+          },
+          {
+            "id": 1508890,
+            "name": "All Services",
+            "url": "paytmmp://paytmmore",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://paytmmore",
+            "bannerId": "1508890",
+            "subContext": "smart-icon-scroll-4xn-v2",
+            "ct_campaign_id": "1687185870_20230818",
+            "j": "265813299",
+            "slotId": "16",
+            "ct_variant_id": "Variant H",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1508890/1686222958988.png",
+            "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1508890/1686222958988.png",
+            "item_id": 0,
+            "priority": 1000,
+            "reason": "OVERRIDE"
+          }
+        ],
+        "datasources": [{
+          "manage_by_ct": 1,
+          "fulfilled_by": "WIDGET_SERVE"
+        }],
+        "views": [{
+          "id": 330347,
+          "type": "header-4xn",
+          "title": "header",
+          "items": [{
+            "id": 1929109,
+            "name": "‎‎",
+            "url": "paytmmp://profile_card",
+            "url_type": "embed",
+            "source": "storefront",
+            "tag": "primary_vpa",
+            "seourl": "paytmmp://profile_card",
+            "layout": {},
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1518055/1685522642043.png",
+            "item_id": 0,
+            "priority": 0,
+            "cta": {
+              "label": "",
+              "url": "",
+              "aligned": ""
+            },
+            "ga_category": "Others"
+          },
+            {
+              "id": 1929110,
+              "name": "UPI Lite :‎‎‏‏‎ ‎",
+              "url": "paytmmp://mini-app?aId=7ee85e9b76c544f59ccc0c8b5fcdd655&data=eyJzcGFyYW1zIjp7ImNhblB1bGxEb3duIjpmYWxzZSwic2hvd1RpdGxlQmFyIjpmYWxzZSwicGF5dG1DaGFuZ2VTdGF0dXNCYXJDb2xvciI6IiNjZWVjZmYiLCJzdGF0dXNCYXJTdHlsZSI6MX0sInBhdGgiOiIvIy9tdC91cGktbGl0ZS9iYW5rLXNlbGVjdGlvbiJ9",
+              "url_type": "embed",
+              "source": "storefront",
+              "tag": "balance",
+              "seourl": "paytmmp://mini-app?aId=7ee85e9b76c544f59ccc0c8b5fcdd655&data=eyJzcGFyYW1zIjp7ImNhblB1bGxEb3duIjpmYWxzZSwic2hvd1RpdGxlQmFyIjpmYWxzZSwicGF5dG1DaGFuZ2VTdGF0dXNCYXJDb2xvciI6IiNjZWVjZmYiLCJzdGF0dXNCYXJTdHlsZSI6MX0sInBhdGgiOiIvIy9tdC91cGktbGl0ZS9iYW5rLXNlbGVjdGlvbiJ9",
+              "layout": {},
+              "item_id": 0,
+              "priority": 1,
+              "cta": {
+                "label": "",
+                "url": "",
+                "aligned": ""
+              },
+              "ga_category": "Others"
+            }
+          ],
+          "auto_scroll": "False",
+          "is_bg_active": false,
+          "meta_layout": {
+            "show_scroll_indicator": false
+          }
+        }],
+        "properties": {
+          "storefront_ui_type": "v2"
+        },
+        "auto_scroll": "False",
+        "is_bg_active": false,
+        "meta_layout": {
+          "bg_color": "#ffffff",
+          "border_color": "#aebed5",
+          "show_scroll_indicator": false,
+          "header_bg_color": "#e5f8fe"
+        },
+        "config": {
+          "datasource_type": "vertical_data_formatting",
+          "method": "upi_lite",
+          "destination_field": "views",
+          "strategy": "replace",
+          "source_field": "metadata.profile_detail",
+          "type": "object",
+          "source_validation": [
+            [
+              "metadata.profile_detail.primaryVpa"
+            ],
+            [
+              "metadata.profile_detail.lrnDetails"
+            ]
+          ]
+        }
+      }]
+    },
+    {
+      "id": 330366,
+      "views": [
+        {
+          "id": 330366,
+          "type": "smart-icon-button",
+          "items": [
+            {
+              "id": 1940915,
+              "name": "Refer & Win",
+              "title": "Assured ₹151",
+              "url": "paytmmp://referral?tag=referral_all&flow=new&group=UPI_BC,UPI_CBC,UPI_PSA,UPI_PSA,UPI_ES_LC,UPI_SO_FSE,UPI_OG_FSE,UPI_FASTAG_FSE,UPI_TRANSIT,UPI_RWA,UPI_ES_FSE,UPI_ES_PN,UPI_ES_MERCH,UPI_OG_MERCH,UPI_P4B,UPI_USERS,UPI_INF, UPI_USERS_M&sfname=https://storefront.paytm.com/v2/h/refer-and-earn&utm_source=Piibanner",
+              "url_type": "embed",
+              "source": "storefront",
+              "seourl": "paytmmp://referral?tag=referral_all&flow=new&group=UPI_BC,UPI_CBC,UPI_PSA,UPI_PSA,UPI_ES_LC,UPI_SO_FSE,UPI_OG_FSE,UPI_FASTAG_FSE,UPI_TRANSIT,UPI_RWA,UPI_ES_FSE,UPI_ES_PN,UPI_ES_MERCH,UPI_OG_MERCH,UPI_P4B,UPI_USERS,UPI_INF, UPI_USERS_M&sfname=https://storefront.paytm.com/v2/h/refer-and-earn&utm_source=Piibanner",
+              "layout": {
+                "border_color": "#ccdcf2"
+              },
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1940915/1692361818696.png",
+              "item_id": 0,
+              "priority": 0,
+              "cta": {
+                "label": "",
+                "url": "",
+                "aligned": "",
+                "url_type": "",
+                "label_text_color": "",
+                "bg_color": "",
+                "tag": ""
+              },
+              "ga_category": "Others"
+            },
+            {
+              "id": 1940916,
+              "name": "Get Flat ₹15",
+              "title": "Add to Wallet",
+              "url": "paytmmp://cash_wallet?featuretype=vip&screen=campaigndetails&campaignid=121485&utm_source=ondeck_am&utm_medium=button_override&utm_campaign=am_button_override_55low_anp_16August",
+              "url_type": "embed",
+              "source": "storefront",
+              "seourl": "paytmmp://cash_wallet?featuretype=vip&screen=campaigndetails&campaignid=121485&utm_source=ondeck_am&utm_medium=button_override&utm_campaign=am_button_override_55low_anp_16August",
+              "layout": {
+                "border_color": "#ccdcf2"
+              },
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1940916/1692361844411.png",
+              "item_id": 0,
+              "priority": 1,
+              "cta": {
+                "label": "",
+                "url": "",
+                "aligned": "",
+                "url_type": "",
+                "label_text_color": "",
+                "bg_color": "",
+                "tag": ""
+              },
+              "ga_category": "Others"
+            }
+          ],
+          "auto_scroll": "False",
+          "is_bg_active": false,
+          "meta_layout": {
+            "bg_color": "#f1f7fb",
+            "show_scroll_indicator": false
+          },
+          "item_layout": {
+            "border_color": "#CCDCF2"
+          }
+        }
+      ]
+    },
+    {
+      "id": 330370,
+      "views": [
+        {
+          "id": 330370,
+          "type": "smart-icon-grid-4xn",
+          "title": "Recharge & Bill Payments",
+          "items": [
+            {
+              "id": 1940962,
+              "name": "Mobile Recharge",
+              "url": "paytmmp://mobile_prepaid?url=https://catalog.paytm.com/v1/mobile/mobile-prepaid/17&utm_source=RU_Prepaid_Onus&utm_medium=Icon_HP_RechargeAndBillPayments&utm_campaign=HP_Icon",
+              "url_type": "embed",
+              "source": "storefront",
+              "seourl": "paytmmp://mobile_prepaid?url=https://catalog.paytm.com/v1/mobile/mobile-prepaid/17&utm_source=RU_Prepaid_Onus&utm_medium=Icon_HP_RechargeAndBillPayments&utm_campaign=HP_Icon",
+              "layout": {},
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1940962/1692362246119.png",
+              "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1940962/1692362246120.png",
+              "item_id": 0,
+              "priority": 8,
+              "cta": {
+                "label": "",
+                "url": "",
+                "aligned": "",
+                "url_type": "",
+                "label_text_color": "",
+                "bg_color": "",
+                "tag": ""
+              },
+              "ga_category": "Mobile Prepaid"
+            },
+            {
+              "id": 1941001,
+              "name": "Rent via Credit Card",
+              "url": "paytmmp://mymonthlypayment?&utm_source=RU_Rent_Onus&utm_medium=RU_Rent_Onus_HP_ICON&utm_campaign=RU_Rent_Onus_HP_ICON_default",
+              "url_type": "embed",
+              "source": "storefront",
+              "seourl": "paytmmp://mymonthlypayment?&utm_source=RU_Rent_Onus&utm_medium=RU_Rent_Onus_HP_ICON&utm_campaign=RU_Rent_Onus_HP_ICON_default",
+              "layout": {},
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1941001/1692362352174.png",
+              "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1941001/1692362352175.png",
+              "item_id": 0,
+              "priority": 10,
+              "cta": {
+                "label": "",
+                "url": "",
+                "aligned": "",
+                "url_type": "",
+                "label_text_color": "",
+                "bg_color": "",
+                "tag": ""
+              },
+              "ga_category": "Mobile Prepaid"
+            },
+            {
+              "id": 1941029,
+              "name": "DTH Recharge",
+              "url": "paytmmp://dth?url=https://catalog.paytm.com/v1/mobile/DTH/18$utm_medium=RU_DTH_ONUS$utm_source=Icon_HP_RechargeAndBillPayments$utm_campaign=RU_DTH_New_DTHNEW_10-100CB",
+              "url_type": "embed",
+              "source": "storefront",
+              "seourl": "paytmmp://dth?url=https://catalog.paytm.com/v1/mobile/DTH/18$utm_medium=RU_DTH_ONUS$utm_source=Icon_HP_RechargeAndBillPayments$utm_campaign=RU_DTH_New_DTHNEW_10-100CB",
+              "layout": {
+                "label": "₹10-100",
+                "label_bgcolor": "#ffd766",
+                "label_text_color": "#000000"
+              },
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1941029/1692362473730.png",
+              "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1941029/1692362473731.png",
+              "item_id": 0,
+              "priority": 12,
+              "cta": {
+                "label": "",
+                "url": "",
+                "aligned": "",
+                "url_type": "",
+                "label_text_color": "",
+                "bg_color": "",
+                "tag": ""
+              },
+              "ga_category": "Mobile Prepaid"
+            },
+            {
+              "id": 1941030,
+              "name": "Electricity Bill",
+              "url": "paytmmp://utility?url=https://digitalcatalog.paytm.com/v1/mobile/getproductlist/26?group=brand$title=electricity$home=true$category_id=26",
+              "url_type": "embed",
+              "source": "storefront",
+              "seourl": "paytmmp://utility?url=https://digitalcatalog.paytm.com/v1/mobile/getproductlist/26?group=brand$title=electricity$home=true$category_id=26",
+              "layout": {},
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1941030/1692362548598.png",
+              "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1941030/1692362548598.png",
+              "item_id": 0,
+              "priority": 14,
+              "cta": {
+                "label": "",
+                "url": "",
+                "aligned": "",
+                "url_type": "",
+                "label_text_color": "",
+                "bg_color": "",
+                "tag": ""
+              },
+              "ga_category": "Mobile Prepaid"
+            },
+            {
+              "id": 1941031,
+              "name": "Credit Card Payment",
+              "url": "paytmmp://utility_creditcard?url=https://catalog.paytm.com/v2/mobile/getproductlist/156705&utm_source=RU_CCBP_Override_Icon_Tag&utm_medium=RU_CCBP_Onus_Cashback",
+              "url_type": "embed",
+              "source": "storefront",
+              "seourl": "paytmmp://utility_creditcard?url=https://catalog.paytm.com/v2/mobile/getproductlist/156705&utm_source=RU_CCBP_Override_Icon_Tag&utm_medium=RU_CCBP_Onus_Cashback",
+              "layout": {},
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1941031/1692362594710.png",
+              "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1941031/1692362594711.png",
+              "item_id": 0,
+              "priority": 16,
+              "cta": {
+                "label": "",
+                "url": "",
+                "aligned": "",
+                "url_type": "",
+                "label_text_color": "",
+                "bg_color": "",
+                "tag": ""
+              },
+              "ga_category": "Mobile Prepaid"
+            },
+            {
+              "id": 1941032,
+              "name": "Pay Loan",
+              "url": "paytmmp://utility?url=https://catalog.paytm.com/v1/mobile/getproductlist/37217?&utm_source=RU_Loans_HP_Icon6&utm_medium=RU_Loans_Onus&utm_campaign=RU_Loans_6_New",
+              "url_type": "embed",
+              "source": "storefront",
+              "seourl": "paytmmp://utility?url=https://catalog.paytm.com/v1/mobile/getproductlist/37217?&utm_source=RU_Loans_HP_Icon6&utm_medium=RU_Loans_Onus&utm_campaign=RU_Loans_6_New",
+              "layout": {},
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1941032/1692362633529.png",
+              "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1941032/1692362633530.png",
+              "item_id": 0,
+              "priority": 18,
+              "cta": {
+                "label": "",
+                "url": "",
+                "aligned": "",
+                "url_type": "",
+                "label_text_color": "",
+                "bg_color": "",
+                "tag": ""
+              },
+              "ga_category": "Mobile Prepaid"
+            },
+            {
+              "id": 1941033,
+              "name": "Education Fees",
+              "url": "paytmmp://mymonthlypayment?category_id=289829",
+              "url_type": "embed",
+              "source": "storefront",
+              "seourl": "paytmmp://mymonthlypayment?category_id=289829",
+              "layout": {},
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1941033/1692362671889.png",
+              "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1941033/1692362671891.png",
+              "item_id": 0,
+              "priority": 20,
+              "cta": {
+                "label": "",
+                "url": "",
+                "aligned": "",
+                "url_type": "",
+                "label_text_color": "",
+                "bg_color": "",
+                "tag": ""
+              },
+              "ga_category": "Mobile Prepaid"
+            },
+            {
+              "id": 1941035,
+              "name": "View More",
+              "url": "paytmmp://mini-app?aId=dfad1cb37f834ce3b3d6300307278a72&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2UsICJwYXl0bUNoYW5nZVN0YXR1c0JhckNvbG9yIjoiI2Y1ZjlmZSIsICJ1dG1fc291cmNlIjogImFwcCIsICJ1dG1fY2FtcGFpZ24iOiAiSFBfVmlld19Nb3JlIiwgInV0bV9tZWRpdW0iOiAiaWNvbiJ9LCJwYXRoIjoiL2g1LW15LWJpbGxzL3YxL2luZGV4Lmh0bWwifQ==",
+              "url_type": "embed",
+              "source": "storefront",
+              "seourl": "paytmmp://mini-app?aId=dfad1cb37f834ce3b3d6300307278a72&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2UsICJwYXl0bUNoYW5nZVN0YXR1c0JhckNvbG9yIjoiI2Y1ZjlmZSIsICJ1dG1fc291cmNlIjogImFwcCIsICJ1dG1fY2FtcGFpZ24iOiAiSFBfVmlld19Nb3JlIiwgInV0bV9tZWRpdW0iOiAiaWNvbiJ9LCJwYXRoIjoiL2g1LW15LWJpbGxzL3YxL2luZGV4Lmh0bWwifQ==",
+              "layout": {},
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1941035/1692362710685.png",
+              "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1941035/1692362710687.png",
+              "item_id": 0,
+              "priority": 22,
+              "cta": {
+                "label": "",
+                "url": "",
+                "aligned": "",
+                "url_type": "",
+                "label_text_color": "",
+                "bg_color": "",
+                "tag": ""
+              },
+              "ga_category": "Mobile Prepaid"
+            }
+          ],
+          "min_items": 8,
+          "properties": {
+            "tab_bg_color": "#F5F9FE",
+            "tab_type": "right_small",
+            "tab_name": "My Bills",
+            "tab_cta": "paytmmp://mini-app?aId=dfad1cb37f834ce3b3d6300307278a72&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2UsICJwYXl0bUNoYW5nZVN0YXR1c0JhckNvbG9yIjoiI2Y1ZjlmZSIsICJ1dG1fc291cmNlIjogImFwcCIsICJ1dG1fY2FtcGFpZ24iOiAiSFBfTXlCaWxsc19waWxsIiwgInV0bV9tZWRpdW0iOiAicGlsbCJ9LCJwYXRoIjoiL2g1LW15LWJpbGxzL3YxL2luZGV4Lmh0bWwifQ=="
+          },
+          "auto_scroll": "False",
+          "viewall_image": "https://assetscdn1.paytm.com/images/catalog/view/1619088786263.png",
+          "viewless_image": "https://assetscdn1.paytm.com/images/catalog/view/1619088908759.png",
+          "is_bg_active": false,
+          "tag_required": 1,
+          "meta_layout": {
+            "bg_color": "#ffffff",
+            "border_color": "#aebed5",
+            "header_bg_color": "#e3f6ec"
+          }
+        }
+      ]
+    },
+    {
+      "id": 330353,
+      "views": [{
+        "id": 330353,
+        "type": "carousel-4",
+        "title": "Featured",
+        "items": [{
+          "id": 942761,
+          "name": "Refer & Win",
+          "url": "paytmmp://referral?tag=referral_all&flow=new&group=UPI_BC,UPI_CBC,UPI_PSA,UPI_PSA,UPI_ES_LC,UPI_SO_FSE,UPI_OG_FSE,UPI_FASTAG_FSE,UPI_TRANSIT,UPI_RWA,UPI_ES_FSE,UPI_ES_PN,UPI_ES_MERCH,UPI_OG_MERCH,UPI_P4B,UPI_USERS,UPI_INF, UPI_USERS_M&sfname=https://storefront.paytm.com/v2/h/refer-and-earn&utm_source=featuredicon",
+          "url_type": "embed",
+          "source": "widgetServe",
+          "seourl": "paytmmp://referral?tag=referral_all&flow=new&group=UPI_BC,UPI_CBC,UPI_PSA,UPI_PSA,UPI_ES_LC,UPI_SO_FSE,UPI_OG_FSE,UPI_FASTAG_FSE,UPI_TRANSIT,UPI_RWA,UPI_ES_FSE,UPI_ES_PN,UPI_ES_MERCH,UPI_OG_MERCH,UPI_P4B,UPI_USERS,UPI_INF, UPI_USERS_M&sfname=https://storefront.paytm.com/v2/h/refer-and-earn&utm_source=featuredicon",
+          "layout": {},
+          "bannerId": "942761",
+          "subContext": "carousel-4",
+          "ct_campaign_id": "1639647222_20230818",
+          "j": "265813299",
+          "slotId": "1",
+          "ct_variant_id": "Variant A",
+          "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/942761/1691566791301.png",
+          "item_id": 0,
+          "priority": 100,
+          "reason": "OVERRIDE"
+        },
+          {
+            "id": 1904505,
+            "name": "PlayPad",
+            "url": "https://evt.paytm.com/v1/2776615474046205988?af_ad_id=1904505&af_sub1=MTM2ODE4MTAy&clickid=%7Bclick_id%7D&advertising_id=&p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+            "url_type": "external",
+            "source": "widgetServe",
+            "seourl": "https://evt.paytm.com/v1/2776615474046205988?af_ad_id=1904505&af_sub1=MTM2ODE4MTAy&clickid=%7Bclick_id%7D&advertising_id=&p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1904505/1692023492883.png",
+            "item_id": 0,
+            "priority": 1,
+            "valid_from": "2023-08-14 19:44:00",
+            "valid_upto": "2023-08-31 23:59:00",
+            "reason": "ADS",
+            "ga_category": "Mobile Prepaid",
+            "display_metadata": {
+              "id": 1904505,
+              "url": "https://evt.paytm.com/v1/2776615474046205988?af_ad_id=1904505&af_sub1=MTM2ODE4MTAy&clickid=%7Bclick_id%7D&advertising_id=&p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+              "metadata": {
+                "impression_pixel1": "https://impression.appsflyer.com/com.oobedu.playpad?pid=paytm_int&c=28930&af_ad_id=1904505&af_sub1=MTM2ODE4MTAy&af_c_id=28930&af_sub2=ANDROID&af_ad_type=%7Baf_ad_type%7D&af_viewthrough_lookback=24h&clickid=311c9394-aa43-4af5-a4a2-0c4f9f4a6ca8&advertising_id=&impressionid=1bc48ec1-e9a8-4c30-b3fb-ababd7c6d945&af_prt=paytm"
+              },
+              "created_at": "2023-08-18T11:50:11.299659Z"
+            }
+          },
+          {
+            "id": 1587555,
+            "name": "Redeem Now",
+            "url": "paytmmp://mini-app?aId=3e27a3eae1834d5c886e42594189574e&data=eyJzcGFyYW1zIjp7InBheXRtQ2hhbmdlU3RhdHVzQmFyQ29sb3IiOiIjMDEyQTcyIiwic3RhdHVzQmFyU3R5bGUiOjEsInBheXRtU2hvd1RpdGxlQmFyIjpmYWxzZX0sInBhdGgiOiIvaDVjYXNoYmFjay92MS9pbmRleC5odG1sIy8ifQ==",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://mini-app?aId=3e27a3eae1834d5c886e42594189574e&data=eyJzcGFyYW1zIjp7InBheXRtQ2hhbmdlU3RhdHVzQmFyQ29sb3IiOiIjMDEyQTcyIiwic3RhdHVzQmFyU3R5bGUiOjEsInBheXRtU2hvd1RpdGxlQmFyIjpmYWxzZX0sInBhdGgiOiIvaDVjYXNoYmFjay92MS9pbmRleC5odG1sIy8ifQ==",
+            "bannerId": "1587555",
+            "subContext": "carousel-4",
+            "ct_campaign_id": "1664205058_20230818",
+            "j": "265813299",
+            "slotId": "6",
+            "ct_variant_id": "Variant A",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1587555/1689170668955.gif",
+            "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1587555/1689170668956.gif",
+            "item_id": 0,
+            "priority": 100,
+            "reason": "OVERRIDE"
+          },
+          {
+            "id": 1903984,
+            "name": "Myntra",
+            "url": "https://evt.paytm.com/v1/2776158661324603413?p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+            "url_type": "external",
+            "source": "widgetServe",
+            "seourl": "https://evt.paytm.com/v1/2776158661324603413?p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1903984/1691996902484.jpeg",
+            "item_id": 0,
+            "priority": 1,
+            "valid_from": "2023-08-10 00:00:00",
+            "valid_upto": "2023-08-31 23:59:00",
+            "reason": "ADS",
+            "ga_category": "Mobile Prepaid",
+            "display_metadata": {
+              "id": 1903984,
+              "url": "https://evt.paytm.com/v1/2776158661324603413?p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+              "created_at": "2023-08-18T11:50:11.299658Z"
+            }
+          },
+          {
+            "id": 1889114,
+            "name": "Astrotalk",
+            "url": "https://evt.paytm.com/v1/2780624413700161578?click_id=%7Bclick_id%7D&p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+            "url_type": "external",
+            "source": "widgetServe",
+            "seourl": "https://evt.paytm.com/v1/2780624413700161578?click_id=%7Bclick_id%7D&p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1889114/1692256843609.png",
+            "item_id": 0,
+            "priority": 1,
+            "valid_from": "2023-08-04 18:38:00",
+            "valid_upto": "2023-08-31 23:59:00",
+            "reason": "ADS",
+            "ga_category": "Mobile Prepaid",
+            "display_metadata": {
+              "id": 1889114,
+              "url": "https://evt.paytm.com/v1/2780624413700161578?click_id=%7Bclick_id%7D&p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+              "created_at": "2023-08-18T11:50:11.299658Z"
+            }
+          },
+          {
+            "id": 1370733,
+            "name": "Paytm Health",
+            "url": "paytmmp://mini-app?aId=66d29aa574e3c99d9a2e4340c9e41b89a5493eb6&data=eyJzcGFyYW1zIjp7ImNhblB1bGxEb3duIjpmYWxzZSwicHVsbFJlZnJlc2giOmZhbHNlLCJzaG93VGl0bGVCYXIiOmZhbHNlfSwicGFyYW1zIjoiP3NGSUQ9UGF5dG0tSGVhbHRoLTImaWQ9MzAyMzQ1In0=",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://mini-app?aId=66d29aa574e3c99d9a2e4340c9e41b89a5493eb6&data=eyJzcGFyYW1zIjp7ImNhblB1bGxEb3duIjpmYWxzZSwicHVsbFJlZnJlc2giOmZhbHNlLCJzaG93VGl0bGVCYXIiOmZhbHNlfSwicGFyYW1zIjoiP3NGSUQ9UGF5dG0tSGVhbHRoLTImaWQ9MzAyMzQ1In0=",
+            "bannerId": "1370733",
+            "subContext": "carousel-4",
+            "ct_campaign_id": "1676618504_20230818",
+            "j": "265813299",
+            "slotId": "10",
+            "ct_variant_id": "Variant A",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1370733/1687495618235.png",
+            "item_id": 0,
+            "priority": 15,
+            "reason": "OVERRIDE"
+          },
+          {
+            "id": 944273,
+            "name": "All Services",
+            "url": "paytmmp://paytmmore",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "paytmmp://paytmmore",
+            "layout": {},
+            "bannerId": "944273",
+            "subContext": "carousel-4",
+            "ct_campaign_id": "1646735326_20230818",
+            "j": "265813299",
+            "slotId": "11",
+            "ct_variant_id": "Variant A",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/944273/1637734967189.png",
+            "item_id": 0,
+            "priority": 10,
+            "reason": "OVERRIDE"
+          }
+        ],
+        "datasources": [{
+          "manage_by_ct": 1,
+          "fulfilled_by": "WIDGET_SERVE"
+        }],
+        "auto_scroll": "False",
+        "is_bg_active": false,
+        "meta_layout": {}
+      }]
+    },
+    {
+      "id": 330355,
+      "views": [{
+        "id": 330355,
+        "type": "combo-carousel",
+        "title": "Ticket Booking",
+        "items": [],
+        "views": [{
+          "id": 330360,
+          "type": "combo-grid-nx2",
+          "items": [{
+            "id": 1905451,
+            "name": "Flight Tickets",
+            "url": "https://paytm.com/flights",
+            "url_type": "flightticket",
+            "source": "widgetServe",
+            "seourl": "https://paytm.com/flights",
+            "bannerId": "1905451",
+            "subContext": "combo-grid-nx2",
+            "ct_campaign_id": "1692177225_20230818",
+            "j": "265813299",
+            "slotId": "1",
+            "ct_variant_id": "Variant A",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1905451/1692177065504.gif",
+            "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1905451/1692177089188.gif",
+            "item_id": 0,
+            "priority": 1,
+            "reason": "OVERRIDE"
+          },
+            {
+              "id": 1414946,
+              "name": "Bus Tickets",
+              "url": "https://paytm.com/bus-tickets",
+              "url_type": "busticket",
+              "source": "widgetServe",
+              "seourl": "https://paytm.com/bus-tickets",
+              "bannerId": "1414946",
+              "subContext": "combo-grid-nx2",
+              "ct_campaign_id": "1692177225_20230818",
+              "j": "265813299",
+              "slotId": "3",
+              "ct_variant_id": "Variant B",
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/918430/1635238409863.png",
+              "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/918430/1636619311934.png",
+              "item_id": 0,
+              "priority": 1,
+              "reason": "OVERRIDE"
+            },
+            {
+              "id": 1414945,
+              "name": "Train Tickets",
+              "url": "https://paytm.com/train-tickets",
+              "url_type": "trainticket",
+              "source": "widgetServe",
+              "seourl": "https://paytm.com/train-tickets",
+              "bannerId": "1414945",
+              "subContext": "combo-grid-nx2",
+              "ct_campaign_id": "1692177225_20230818",
+              "j": "265813299",
+              "slotId": "5",
+              "ct_variant_id": "Variant C",
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1293147/1676448568290.png",
+              "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1293147/1676448568290.png",
+              "item_id": 0,
+              "priority": 1,
+              "reason": "OVERRIDE"
+            },
+            {
+              "id": 1846407,
+              "name": "Hotels",
+              "url": "paytmmp://hotel-booking",
+              "url_type": "hotel-booking",
+              "source": "widgetServe",
+              "seourl": "paytmmp://hotel-booking",
+              "bannerId": "1846407",
+              "subContext": "combo-grid-nx2",
+              "ct_campaign_id": "1690791041_20230818",
+              "j": "265813299",
+              "slotId": "6",
+              "ct_variant_id": "Variant A",
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/964521/1639644853855.png",
+              "item_id": 0,
+              "priority": 0,
+              "reason": "OVERRIDE"
+            }
+          ],
+          "datasources": [{
+            "manage_by_ct": 1,
+            "fulfilled_by": "WIDGET_SERVE"
+          }],
+          "auto_scroll": "False",
+          "is_bg_active": false,
+          "meta_layout": {}
+        },
+          {
+            "id": 330361,
+            "type": "combo-square",
+            "items": [{
+              "id": 1317485,
+              "name": "Travel Sale",
+              "url": "paytmmp://flightticket?utm_source=flightticket&utm_medium=sale&utm_campaign=square",
+              "url_type": "embed",
+              "source": "widgetServe",
+              "seourl": "paytmmp://flightticket?utm_source=flightticket&utm_medium=sale&utm_campaign=square",
+              "bannerId": "1317485",
+              "subContext": "combo-square",
+              "ct_campaign_id": "1692176703_20230818",
+              "j": "265813299",
+              "slotId": "1",
+              "ct_variant_id": "Variant A",
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1317485/1692274630256.jpeg",
+              "item_id": 0,
+              "priority": 1,
+              "reason": "OVERRIDE"
+            }],
+            "datasources": [{
+              "manage_by_ct": 1,
+              "fulfilled_by": "WIDGET_SERVE"
+            }],
+            "auto_scroll": "False",
+            "is_bg_active": false,
+            "meta_layout": {}
+          },
+          {
+            "id": 330362,
+            "type": "combo-rectangle-1",
+            "items": [],
+            "datasources": [{
+              "manage_by_ct": 1,
+              "fulfilled_by": "fallback"
+            }],
+            "auto_scroll": "False",
+            "is_bg_active": false,
+            "meta_layout": {}
+          }
+        ],
+        "auto_scroll": "False",
+        "is_bg_active": false,
+        "meta_layout": {
+          "bg_color": "#e0f6fa"
+        }
+      }]
+    },
+    {
+      "id": 330356,
+      "views": [{
+        "id": 330356,
+        "type": "thin-small",
+        "title": "Personal Loan Thin",
+        "items": [{
+          "id": 1272490,
+          "name": "6802_CL-Pl_Small thin_Risk_ PaytmHP",
+          "url": "paytmmp://personal-loan?utm_source=app&utm_medium=Superthin&utm_campaign=pl_growth_hp_superthin_acquisition_override_cir_preapproved",
+          "url_type": "embed",
+          "source": "widgetServe",
+          "seourl": "paytmmp://personal-loan?utm_source=app&utm_medium=Superthin&utm_campaign=pl_growth_hp_superthin_acquisition_override_cir_preapproved",
+          "bannerId": "1272490",
+          "subContext": "thin-small",
+          "ct_campaign_id": "1689773047_20230818",
+          "j": "265813299",
+          "slotId": "1",
+          "ct_variant_id": "Variant A",
+          "image_url": "https://5gop9r2qy7.execute-api.ap-south-1.amazonaws.com/staging/trigger?t=pl-acq-ciroffer-jn-1&merchant_name=Mohini&amount=500000",
+          "alt_image_url": "https://5gop9r2qy7.execute-api.ap-south-1.amazonaws.com/staging/trigger?t=pl-acq-ciroffer-jn-1&merchant_name=Mohini%20%0A%20&amount=500000",
+          "item_id": 0,
+          "priority": 1,
+          "reason": "OVERRIDE",
+          "metadataSourceId": "1"
+        }],
+        "datasources": [{
+          "manage_by_ct": 1,
+          "fulfilled_by": "WIDGET_SERVE"
+        }],
+        "auto_scroll": "False",
+        "is_bg_active": false,
+        "meta_layout": {}
+      }]
+    },
+    {
+      "id": 330357,
+      "views": [{
+        "id": 330357,
+        "type": "banner-2_0",
+        "title": "TODAY'S BLOCKBUSTER-H1 2.0",
+        "image_url": "https://assetscdn1.paytm.com/images/catalog/view/302728/1590043822898.png",
+        "items": [{
+          "id": 1904879,
+          "name": "Techno",
+          "url": "https://evt.paytm.com/v1/2781829255105905200?p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+          "url_type": "external",
+          "source": "widgetServe",
+          "seourl": "https://evt.paytm.com/v1/2781829255105905200?p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+          "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1904879/1692326974962.png",
+          "item_id": 0,
+          "priority": 1,
+          "valid_from": "2023-08-15 12:08:00",
+          "valid_upto": "2023-08-31 23:59:00",
+          "reason": "ADS",
+          "ga_category": "Mobile Prepaid",
+          "display_metadata": {
+            "id": 1904879,
+            "url": "https://evt.paytm.com/v1/2781829255105905200?p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+            "created_at": "2023-08-18T11:50:11.29966Z"
+          }
+        },
+          {
+            "id": 1891649,
+            "name": "Celebration",
+            "url": "https://evt.paytm.com/v1/2782054362931855596?p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+            "url_type": "embed",
+            "source": "widgetServe",
+            "seourl": "https://evt.paytm.com/v1/2782054362931855596?p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1891649/1692340077848.jpg",
+            "item_id": 0,
+            "priority": 1,
+            "valid_from": "2023-08-04 16:44:00",
+            "valid_upto": "2023-08-31 23:59:00",
+            "reason": "ADS",
+            "ga_category": "Mobile Prepaid",
+            "display_metadata": {
+              "id": 1891649,
+              "url": "https://evt.paytm.com/v1/2782054362931855596?p_t_ref_id=MTM2ODE4MTAy&p_t_m_ad_id=&p_t_imp_id=8a4d7a54-3879-4e17-a89a-b9f78b8d3933",
+              "created_at": "2023-08-18T11:50:11.299659Z"
+            }
+          },
+          {
+            "id": 1049695,
+            "name": "51_O2OC-Trains_Train Booking on Paytm_override",
+            "url": "https://paytm.com/train-tickets",
+            "url_type": "trainticket",
+            "source": "widgetServe",
+            "seourl": "https://paytm.com/train-tickets",
+            "layout": {},
+            "bannerId": "1049695",
+            "subContext": "banner-2_0",
+            "ct_campaign_id": "1655957449_20230818",
+            "j": "265813299",
+            "slotId": "3",
+            "ct_variant_id": "Variant A",
+            "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1049695/1684319756757.jpg",
+            "item_id": 0,
+            "priority": 18,
+            "reason": "OVERRIDE"
+          }
+        ],
+        "datasources": [{
+          "manage_by_ct": 1,
+          "fulfilled_by": "WIDGET_SERVE"
+        }],
+        "class": "home",
+        "auto_scroll": "True",
+        "dwell_time": 5,
+        "is_bg_active": false,
+        "meta_layout": {
+          "border_color": "#cacaca"
+        }
+      }]
+    },
+    {
+      "id": 330359,
+      "views": [{
+        "id": 330359,
+        "type": "custom-popup",
+        "title": "sms popup",
+        "items": [],
+        "datasources": [{
+          "manage_by_ct": 1,
+          "fulfilled_by": "fallback"
+        }],
+        "auto_scroll": "False",
+        "is_bg_active": false,
+        "meta_layout": {}
+      }]
+    },
+    {
+      "id": 330363,
+      "views": [{
+        "id": 330363,
+        "type": "interstitial",
+        "title": "Interstial",
+        "items": [],
+        "datasources": [{
+          "manage_by_ct": 1,
+          "fulfilled_by": "fallback"
+        }],
+        "auto_scroll": "False",
+        "is_bg_active": true,
+        "meta_layout": {}
+      }]
+    }
+  ],
+  "footer_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/footer1.png",
+  "placeholder_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/placeholder.png",
+  "ga_key": "/h/paytm-homepage-bottom-tabs-clpid-58625",
+  "entity_type": "category",
+  "ga_category": "Others",
+  "vertical_name": "/",
+  "layout": {},
+  "storefront_ui_type": "v2",
+  "metadata": {}
+}

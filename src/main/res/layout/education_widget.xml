@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:id="@+id/education_widget_view"
+    android:paddingTop="@dimen/dimen_2dp"
+    android:paddingBottom="@dimen/dimen_2dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@+id/iconType"
+        android:layout_width="@dimen/dimen_17dp"
+        android:layout_height="@dimen/dimen_17dp"
+        android:adjustViewBounds="true"/>
+    <TextView
+        android:textSize="@dimen/dimen_12sp"
+        android:textStyle="normal"
+        android:textColor="?attr/textNeutralStrong"
+        android:id="@+id/message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif"
+        android:textAlignment="viewStart"
+        android:paddingStart="@dimen/dimen_4dp"
+        android:paddingEnd="@dimen/dimen_4dp"
+        android:layout_marginStart="@dimen/dimen_2dp"
+        android:textFontWeight="450"/>
+</LinearLayout>

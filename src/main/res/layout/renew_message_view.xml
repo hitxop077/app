@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:tag="layout/renew_message_view_0"
+    android:background="?attr/surface1"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="@dimen/dimen_12sp"
+        android:textColor="?attr/textNeutralMedium"
+        android:gravity="center_horizontal"
+        android:id="@+id/tv_renewMsg"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dimen_8dp"
+        android:text="@string/pg_native_max_limit_reached"
+        android:fontFamily="sans-serif-medium"
+        android:backgroundTint="?attr/surface1"/>
+</LinearLayout>

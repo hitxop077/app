@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/parentCheckBalance"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textColor="?attr/textNeutralStrong"
+        android:id="@+id/availBalTv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/passbook_avail_balance_txt"
+        android:lineSpacingExtra="@dimen/dimen_3sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="?attr/paytmTextAppearanceBody"/>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textColor="?attr/textNeutralStrong"
+        android:ellipsize="end"
+        android:id="@+id/amountTv"
+        android:visibility="visible"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="2"
+        android:lineSpacingExtra="@dimen/dimen_3sp"
+        android:layout_marginStart="@dimen/dimen_4dp"
+        app:layout_constrainedWidth="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toEndOf="@+id/availBalTv"
+        app:layout_constraintTop_toTopOf="parent"
+        style="?attr/paytmTextAppearanceBodyBold"/>
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/progress"
+        android:visibility="gone"
+        android:layout_width="@dimen/dimen_60dp"
+        android:layout_height="@dimen/dimen_14dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/availBalTv"
+        app:layout_constraintTop_toTopOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/parent"
+        android:padding="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <TextView
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="OneTime"/>
+        <EditText
+            android:id="@+id/limit_onetime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="10"
+            android:hint="Work Execution Time in Seconds"
+            android:inputType="textNoSuggestions|numberPassword"/>
+        <EditText
+            android:id="@+id/oneTimeWorkPolicy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:hint="0:Keep|1:Replace|2:Append|3.Parallel"
+            android:inputType="textNoSuggestions|numberPassword"/>
+        <Button
+            android:id="@+id/register_one_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Schedule OneTime Task"/>
+        <Button
+            android:id="@+id/cancel_one_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cancel OneTime Task"/>
+        <View
+            android:background="@color/black"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:alpha="0.1"/>
+        <TextView
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Periodic"/>
+        <EditText
+            android:id="@+id/limit_periodic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="10"
+            android:hint="Work Execution Time in Seconds, Max: 120 seconds allowed"
+            android:inputType="textNoSuggestions|numberPassword"/>
+        <EditText
+            android:id="@+id/frequency_periodic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="360"
+            android:hint="Frequency in Mins: Min:360 seconds allowed"
+            android:inputType="textNoSuggestions|numberPassword"/>
+        <EditText
+            android:id="@+id/periodicWorkPolicy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:hint="0:Keep|1:Replace"
+            android:inputType="textNoSuggestions|numberPassword"/>
+        <Button
+            android:id="@+id/register_periodic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Schedule Periodic Task"/>
+        <Button
+            android:id="@+id/cancel_periodic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cancel Periodic Task by Tag"/>
+        <Button
+            android:id="@+id/cancel_task_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cancel Periodic Task by name"/>
+        <Button
+            android:id="@+id/cancel_all"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cancel All Tasks"/>
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <Button
+                android:id="@+id/livedata_by_id"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="LiveData by id"/>
+            <Button
+                android:id="@+id/livedata_by_tag"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="LiveData by Tag"/>
+        </LinearLayout>
+        <View
+            android:background="@color/black"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:layout_marginBottom="@dimen/_20sdp"
+            android:alpha="0.1"
+            android:layout_marginVertical="@dimen/_20sdp"/>
+        <TextView
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chained Workers"/>
+        <EditText
+            android:id="@+id/limit_chained"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2"
+            android:hint="Work Execution Time in Seconds"
+            android:inputType="textNoSuggestions|numberPassword"/>
+        <EditText
+            android:id="@+id/chained_worker_et_policy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="0:Keep|1:Replace|2:Append|3.Parallel"
+            android:inputType="textNoSuggestions|numberPassword"/>
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <CheckBox
+                android:id="@+id/checkbox_testing"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SyncAndSaveWorkKotlin"/>
+            <CheckBox
+                android:id="@+id/sms_checkbox"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sms Worker"/>
+            <CheckBox
+                android:id="@+id/app_manager_checkbox"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="App Manager Worker"/>
+        </LinearLayout>
+        <CheckBox
+            android:id="@+id/parallel_checkbox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Allow last 2 requests parallel?"/>
+        <Button
+            android:id="@+id/register_chained_task"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Schedule Chained Task"/>
+        <Button
+            android:id="@+id/cancel_chained_task"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cancel Chained Task"/>
+        <Button
+            android:id="@+id/cpu_stress_task"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Launch Cpu stress task"/>
+    </LinearLayout>
+</ScrollView>

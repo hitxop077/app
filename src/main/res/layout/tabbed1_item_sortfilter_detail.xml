@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:tag="layout/tabbed1_item_sortfilter_detail_0"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="@dimen/dimen_14dp"
+        android:id="@+id/sortFilterName"
+        android:tag="binding_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_22dp"
+        android:layout_marginBottom="@dimen/dimen_22dp"
+        android:layout_alignParentTop="true"
+        android:fontFamily="@font/inter_medium"/>
+    <net.one97.storefront.sfbaseviews.SFBaseImageView
+        android:id="@+id/imagSelected"
+        android:visibility="gone"
+        android:layout_width="@dimen/dimen_24dp"
+        android:layout_height="@dimen/dimen_24dp"
+        android:scaleType="centerCrop"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="@dimen/dimen_16dp"
+        android:layout_alignParentEnd="true"
+        app:srcCompat="@drawable/tabbed1_sorting_selected_tick"/>
+    <View
+        android:tag="binding_2"
+        android:background="@color/color_E0E0E0"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dimen_1dp"
+        android:layout_below="@+id/sortFilterName"/>
+</RelativeLayout>

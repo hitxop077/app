@@ -1,0 +1,284 @@
+{
+    "context": {
+        "request_id": "0c561494-4a25-4dc1-90da-38640f4bcde7-05090935",
+        "serv_by": "j21",
+        "user": {
+            "aaid": "e3d7b91c-cb7b-4a24-9f04-cee73fcd039a",
+            "i_user": false,
+            "user_id": 640795289,
+            "user_stage": "REACTIVATION"
+        }
+    },
+    "entity_type": "category",
+    "footer_image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/footer1.png",
+    "ga_category": "Others",
+    "ga_key": "/h/wallet-landing-page-clpid-58105",
+    "layout": {},
+    "metadata": {},
+    "page": [
+        {
+            "id": 338436,
+            "views": [
+                {
+                    "auto_scroll": "True",
+                    "class": "home",
+                    "dwell_time": 4,
+                    "id": 338436,
+                    "items": [
+                        {
+                            "cta": {
+                                "aligned": "",
+                                "bg_color": "",
+                                "label": "",
+                                "label_text_color": "",
+                                "tag": "",
+                                "text_color": "",
+                                "url": "",
+                                "url_type": ""
+                            },
+                            "ga_category": "Others",
+                            "id": 2570479,
+                            "image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/1710519383093.png",
+                            "item_id": 0,
+                            "layout": {},
+                            "name": "Add money off",
+                            "priority": 0,
+                            "seourl": "paytmmp://contactus?utm_campaign=PaytmHelpSupport",
+                            "source": "storefront",
+                            "url": "paytmmp://contactus?utm_campaign=PaytmHelpSupport",
+                            "url_type": "external"
+                        }
+                    ],
+                    "meta_layout": {},
+                    "title": "Add money stopped banner",
+                    "type": "banner-3_0"
+                }
+            ]
+        },
+        {
+            "id": 338608,
+            "views": [
+                {
+                    "id": 338608,
+                    "image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/ic-wallet-1686656247539.png",
+                    "items": [
+                        {
+                            "cta": {
+                                "aligned": "",
+                                "bg_color": "",
+                                "label": "",
+                                "label_text_color": "",
+                                "tag": "",
+                                "text_color": "",
+                                "url": "",
+                                "url_type": ""
+                            },
+                            "ga_category": "Others",
+                            "id": 2580792,
+                            "image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/1710944859317.png",
+                            "item_id": 0,
+                            "layout": {},
+                            "name": "Pay",
+                            "priority": 0,
+                            "seourl": "paytmmp://cash_wallet?featuretype=scanner&p2mt_source=WALLET_HOMEPAGE",
+                            "source": "storefront",
+                            "url": "paytmmp://cash_wallet?featuretype=scanner&p2mt_source=WALLET_HOMEPAGE",
+                            "url_type": "embed"
+                        },
+                        {
+                            "cta": {
+                                "aligned": "",
+                                "bg_color": "",
+                                "label": "",
+                                "label_text_color": "",
+                                "tag": "",
+                                "text_color": "",
+                                "url": "",
+                                "url_type": ""
+                            },
+                            "ga_category": "Others",
+                            "id": 2580793,
+                            "image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/1710944938289.png",
+                            "item_id": 0,
+                            "layout": {},
+                            "name": "Transfer to Bank",
+                            "priority": 1,
+                            "seourl": "paytmmp://cash_wallet?featuretype=wallet_to_ppb",
+                            "source": "storefront",
+                            "url": "paytmmp://cash_wallet?featuretype=wallet_to_ppb",
+                            "url_type": "embed"
+                        },
+                        {
+                            "cta": {
+                                "aligned": "",
+                                "bg_color": "",
+                                "label": "",
+                                "label_text_color": "",
+                                "tag": "",
+                                "text_color": "",
+                                "url": "",
+                                "url_type": ""
+                            },
+                            "ga_category": "Others",
+                            "id": 2580794,
+                            "image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/1710945016524.png",
+                            "item_id": 0,
+                            "layout": {},
+                            "name": "Fastag",
+                            "priority": 2,
+                            "seourl": "paytmmp://mini-app?aId=dcdb8651f559d43d96061bd7b6d0a940fe456b49&data=eyJwYXJhbXMiOiIiLCJwYXRoIjoiL21hbmFnZS1mYXN0YWciLCJzcGFyYW1zIjp7InNob3dTdGF0dXNCYXIiOnRydWUsInJlbmRlcldpdGhpblNhZmVBcmVhIjp0cnVlLCJzaG93VGl0bGVCYXIiOmZhbHNlfX0=",
+                            "source": "storefront",
+                            "url": "paytmmp://mini-app?aId=dcdb8651f559d43d96061bd7b6d0a940fe456b49&data=eyJwYXJhbXMiOiIiLCJwYXRoIjoiL21hbmFnZS1mYXN0YWciLCJzcGFyYW1zIjp7InNob3dTdGF0dXNCYXIiOnRydWUsInJlbmRlcldpdGhpblNhZmVBcmVhIjp0cnVlLCJzaG93VGl0bGVCYXIiOmZhbHNlfX0=",
+                            "url_type": "embed"
+                        },
+                        {
+                            "cta": {
+                                "aligned": "",
+                                "bg_color": "",
+                                "label": "",
+                                "label_text_color": "",
+                                "tag": "",
+                                "text_color": "",
+                                "url": "",
+                                "url_type": ""
+                            },
+                            "ga_category": "Others",
+                            "id": 2580795,
+                            "image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/1710945078999.png",
+                            "item_id": 0,
+                            "layout": {},
+                            "name": "Passbook",
+                            "priority": 3,
+                            "seourl": "paytmmp://cash_wallet?featuretype=cash_ledger&tab=prepaid_wallet",
+                            "source": "storefront",
+                            "url": "paytmmp://cash_wallet?featuretype=cash_ledger&tab=prepaid_wallet",
+                            "url_type": "embed"
+                        }
+                    ],
+                    "meta_layout": {
+                        "show_scroll_indicator": false
+                    },
+                    "properties": {
+                        "custom_type": "paytm_balance"
+                    },
+                    "title": "Total Wallet Balance",
+                    "type": "custom"
+                }
+            ]
+        },
+        {
+            "id": 327084,
+            "views": [
+                {
+                    "id": 327084,
+                    "image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/1688108263140.png",
+                    "items": [],
+                    "meta_layout": {
+                        "show_scroll_indicator": false
+                    },
+                    "properties": {
+                        "custom_type": "transit_card"
+                    },
+                    "title": "Wallet & NCMC Card",
+                    "type": "custom"
+                }
+            ]
+        },
+        {
+            "id": 326151,
+            "views": [
+                {
+                    "datasources": [
+                        {
+                            "manage_by_ct": 1
+                        }
+                    ],
+                    "id": 326151,
+                    "items": [
+                        {
+                            "id": 1381596,
+                            "image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/1687268721954.png",
+                            "item_id": 0,
+                            "name": "Request Wallet Statement",
+                            "priority": 0,
+                            "reason": "SF|ws-fallback|JOURNEY|reactivation|OCL-NC_BANK-NI_PML-NI",
+                            "seourl": "paytmmp://cash_wallet?featuretype=statement_download&popToRoot=false",
+                            "source": "storefrontFallback",
+                            "subtitle": "Get your payment detail on e-mail",
+                            "url": "paytmmp://cash_wallet?featuretype=statement_download&popToRoot=false",
+                            "url_type": "embed"
+                        },
+                        {
+                            "id": 1381585,
+                            "image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/1687268547651.png",
+                            "item_id": 0,
+                            "name": "View Spend Analytics",
+                            "priority": 0,
+                            "reason": "SF|ws-fallback|JOURNEY|reactivation|OCL-NC_BANK-NI_PML-NI",
+                            "seourl": "paytmmp://passbook?featuretype=spend_analytics&popToRoot=false",
+                            "subtitle": "View all your monthly expenditures",
+                            "source": "storefrontFallback",
+                            "url": "paytmmp://passbook?featuretype=spend_analytics&popToRoot=false",
+                            "url_type": "embed"
+                        },
+                        {
+                            "id": 1891598,
+                            "name": "Manage Beneficiaries",
+                            "url": "paytmmp://common_bank?featuretype=without_pass&open_screen=manage_beneficiary_list",
+                            "url_type": "embed",
+                            "source": "storefrontFallback",
+                            "seourl": "paytmmp://common_bank?featuretype=without_pass&open_screen=manage_beneficiary_list",
+                            "image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/1652801356963.png",
+                            "subtitle": "View, add and remove your Beneficiaries",
+                            "item_id": 0,
+                            "priority": 0,
+                            "reason": "SF|ws-fallback|JOURNEY|reactivation|OCL-NC_BANK-NI_PML-NI"
+                        },
+                        {
+                            "id": 2554894,
+                            "image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/1709553711229.png",
+                            "item_id": 0,
+                            "name": "Manage Profile",
+                            "priority": 0,
+                            "reason": "SF|ws-fallback|JOURNEY|reactivation|OCL-NC_BANK-NI_PML-NI",
+                            "seourl": "paytmmp://common_bank?featuretype=without_pass&open_screen=kyc_details",
+                            "source": "storefrontFallback",
+                            "subtitle": "View and update your Paytm Payments Bank Profile",
+                            "url": "paytmmp://common_bank?featuretype=without_pass&open_screen=kyc_details",
+                            "url_type": "embed"
+                        }
+                    ],
+                    "meta_layout": {
+                        "bg_color": "#ffffff",
+                        "border_color": "#cacaca",
+                        "show_scroll_indicator": false
+                    },
+                    "type": "list-small-ti"
+                }
+            ]
+        },
+        {
+            "id": 330936,
+            "views": [
+                {
+                    "datasources": [
+                        {
+                            "manage_by_ct": 1
+                        }
+                    ],
+                    "id": 330936,
+                    "is_bg_active": true,
+                    "items": [],
+                    "meta_layout": {},
+                    "title": "Reactivation Interstitial",
+                    "type": "interstitial"
+                }
+            ]
+        }
+    ],
+    "page_id": 58105,
+    "page_name": "wallet landing page",
+    "paytm_logo_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/paytm_logo.png",
+    "placeholder_image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/placeholder.png",
+    "vertical_name": "Wallet"
+}

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <com.paytmbank.walletnew.walletwrapper.WalletRoboTextView
+            android:textSize="15sp"
+            android:textStyle="normal"
+            android:textColor="#000000"
+            android:id="@+id/tv_issued_by"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:lineSpacingExtra="7sp"
+            android:fontFamily="sans-serif"
+            app:fontType="robotoRegular"/>
+        <ImageView
+            android:id="@+id/iv_issuer_image"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="@dimen/dimen_25dp"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"/>
+    </RelativeLayout>
+    <com.paytmbank.walletnew.walletwrapper.WalletRoboTextView
+        android:textSize="12sp"
+        android:textStyle="normal"
+        android:textColor="@color/color_222222"
+        android:id="@+id/tv_request_expires"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_8dp"
+        android:text="@string/wallet_passbook_food_wallet_expires"
+        android:lineSpacingExtra="-2sp"
+        android:fontFamily="sans-serif"
+        app:fontType="robotoRegular"/>
+</LinearLayout>

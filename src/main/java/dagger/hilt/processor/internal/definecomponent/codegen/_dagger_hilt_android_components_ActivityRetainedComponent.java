@@ -1,0 +1,6 @@
+package dagger.hilt.processor.internal.definecomponent.codegen;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes11.dex */
+public class _dagger_hilt_android_components_ActivityRetainedComponent {
+}

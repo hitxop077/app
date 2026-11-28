@@ -1,0 +1,16 @@
+package p499qa;
+
+import kotlin.jvm.JvmClassMappingKt;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.reflect.KClass;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes11.dex */
+public abstract class XR9Xco {
+    public static final StackTraceElement eszJ2B0a(KClass kClass, String methodName, String fileName, int i10) {
+        Intrinsics.checkNotNullParameter(kClass, "kClass");
+        Intrinsics.checkNotNullParameter(methodName, "methodName");
+        Intrinsics.checkNotNullParameter(fileName, "fileName");
+        return new StackTraceElement(JvmClassMappingKt.getJavaClass(kClass).getName(), methodName, fileName, i10);
+    }
+}

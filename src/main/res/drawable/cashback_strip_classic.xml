@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="32dp"
+    android:width="344dp"
+    android:viewportWidth="344"
+    android:viewportHeight="32">
+    <path
+        android:fillColor="@drawable/_cashback_strip_classic__0_res_0x7f080047"
+        android:pathData="M0,0h344v32h-344z"/>
+</vector>

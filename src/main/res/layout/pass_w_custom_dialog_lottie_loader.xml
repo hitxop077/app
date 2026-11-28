@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:background="@drawable/passbook_round_white_bg"
+        android:paddingLeft="@dimen/dimen_16dp"
+        android:paddingTop="@dimen/dimen_45dp"
+        android:paddingRight="@dimen/dimen_16dp"
+        android:paddingBottom="@dimen/dimen_45dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="@dimen/dimen_16dp"
+        android:paddingVertical="@dimen/dimen_45dp">
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/passbook_loader"
+            android:visibility="visible"
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            app:amount="5"
+            app:animationDirectionbundle="left"
+            app:circleSize="15"
+            app:duration="@android:integer/config_mediumAnimTime"
+            app:endColor="@color/light_blue_A400"
+            app:startColor="@color/light_blue_A700"/>
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textColor="?attr/textNeutralStrong"
+            android:gravity="center"
+            android:id="@+id/message"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_8dp"
+            android:text="@string/passbook_custom_progress_message"
+            android:lineSpacingExtra="@dimen/dimen_10dp"
+            style="?attr/paytmTextAppearanceTitle4"/>
+    </LinearLayout>
+</LinearLayout>

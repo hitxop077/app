@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/pb_cb_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <include layout="@layout/layout_pb_checkbalance_education"/>
+    <include layout="@layout/layout_pb_cb_progress"/>
+    <include layout="@layout/layout_pb_linked_ac_find_progress"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

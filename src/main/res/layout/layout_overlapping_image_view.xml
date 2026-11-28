@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <net.one97.paytm.recharge.common.widget.CJRCircleImageViewV8
+        android:id="@+id/img_add_on1"
+        android:visibility="gone"
+        android:layout_width="@dimen/dimen_20dp"
+        android:layout_height="@dimen/dimen_20dp"
+        android:contentDescription="@string/addon_benefit_icon_desc"
+        app:srcCompat="@drawable/ic_green_tick_plan_highlights"/>
+    <net.one97.paytm.recharge.common.widget.CJRCircleImageViewV8
+        android:id="@+id/img_add_on2"
+        android:visibility="gone"
+        android:layout_width="@dimen/dimen_20dp"
+        android:layout_height="@dimen/dimen_20dp"
+        android:contentDescription="@string/addon_benefit_icon_desc"
+        android:layout_marginStart="-10dp"
+        app:srcCompat="@drawable/ru_ic_checkbox_selected"/>
+    <net.one97.paytm.recharge.common.widget.CJRCircleImageViewV8
+        android:id="@+id/img_add_on3"
+        android:visibility="gone"
+        android:layout_width="@dimen/dimen_20dp"
+        android:layout_height="@dimen/dimen_20dp"
+        android:contentDescription="@string/addon_benefit_icon_desc"
+        android:layout_marginStart="-10dp"
+        app:srcCompat="@drawable/ic_green_tick_plan_highlights"/>
+</LinearLayout>

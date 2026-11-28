@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dimen_50dp"
+    android:layout_marginTop="@dimen/dimen_2dp">
+    <ViewStub
+        android:id="@+id/row_action1"
+        android:layout="@layout/flyout_action_item"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/dimen_40dp"
+        android:layout_weight="1"/>
+    <View
+        android:id="@+id/marginView1"
+        android:visibility="gone"
+        android:layout_width="@dimen/dimen_8dp"
+        android:layout_height="@dimen/dimen_40dp"/>
+    <ViewStub
+        android:id="@+id/row_action2"
+        android:layout="@layout/flyout_action_item"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/dimen_40dp"
+        android:layout_weight="1"/>
+    <View
+        android:id="@+id/marginView2"
+        android:visibility="gone"
+        android:layout_width="@dimen/dimen_8dp"
+        android:layout_height="@dimen/dimen_40dp"/>
+    <ViewStub
+        android:id="@+id/row_action3"
+        android:layout="@layout/flyout_action_item"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/dimen_40dp"
+        android:layout_weight="1"/>
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/lap_other_header_root"
+    android:background="?attr/surface1"
+    android:paddingTop="@dimen/dimen_18dp"
+    android:paddingBottom="@dimen/dimen_18dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/dimen_16dp">
+    <TextView
+        android:textSize="@dimen/dimen_18sp"
+        android:textStyle="bold"
+        android:textColor="?attr/textNeutralStrong"
+        android:id="@+id/otherBankTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/upi_all_other_banks"
+        android:layout_centerVertical="true"
+        android:layout_alignParentStart="true"/>
+</RelativeLayout>

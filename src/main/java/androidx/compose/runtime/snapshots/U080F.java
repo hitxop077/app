@@ -1,0 +1,23 @@
+package androidx.compose.runtime.snapshots;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes7.dex */
+public abstract class U080F {
+    public static final int eszJ2B0a(int[] iArr, int i10) {
+        int length = iArr.length - 1;
+        int i11 = 0;
+        while (i11 <= length) {
+            int i12 = (i11 + length) >>> 1;
+            int i13 = iArr[i12];
+            if (i10 > i13) {
+                i11 = i12 + 1;
+            } else {
+                if (i10 >= i13) {
+                    return i12;
+                }
+                length = i12 - 1;
+            }
+        }
+        return -(i11 + 1);
+    }
+}

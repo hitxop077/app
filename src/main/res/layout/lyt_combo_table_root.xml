@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/acc_ll_parent"
+    android:tag="layout/lyt_combo_table_root_0"
+    android:paddingTop="@dimen/wTopBottomMarginV2"
+    android:paddingBottom="@dimen/wTopBottomMarginV2"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/wLeftRightMarginV2"
+    android:paddingEnd="@dimen/wLeftRightMarginV2"
+    android:screenReaderFocusable="true">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:tag="binding_1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false">
+        <include
+            android:id="@+id/ll_left"
+            android:layout_width="@dimen/dimen_0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            layout="@layout/lyt_combo_ti"/>
+        <include
+            android:id="@+id/ll_right"
+            android:layout_width="@dimen/dimen_0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="@dimen/dimen_8dp"
+            layout="@layout/lyt_combo_ti"/>
+    </LinearLayout>
+    <TextView
+        android:textSize="@dimen/dimen_8dp"
+        android:id="@+id/footer_tv"
+        android:tag="binding_2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_8dp"
+        android:maxHeight="@dimen/dimen_48dp"
+        android:maxLines="3"
+        android:fontFamily="@font/inter_medium"
+        android:screenReaderFocusable="true"
+        android:lineHeight="@dimen/dimen_16dp"/>
+</LinearLayout>

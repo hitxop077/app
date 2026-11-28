@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@drawable/wallet_pass_passbook_filter_sheet_bg"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="25dp">
+        <com.paytmbank.walletnew.walletwrapper.WalletRoboTextView
+            android:textSize="@dimen/text_size_21sp"
+            android:textStyle="bold"
+            android:textColor="@color/color_222222"
+            android:id="@+id/title_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/wallet_passbook_wallet_filter_tran"
+            android:layout_centerVertical="true"
+            android:lineSpacingExtra="-6sp"
+            android:fontFamily="sans-serif"
+            app:fontType="robotoBold"/>
+        <ImageView
+            android:id="@+id/iv_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/wallet_ic_dismiss"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:contentDescription="@string/wallet_passbook_close_filter"/>
+    </RelativeLayout>
+    <RadioGroup
+        android:id="@+id/radioGropFilter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dimen_25dp"/>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="40dp"/>
+</LinearLayout>

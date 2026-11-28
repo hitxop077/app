@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/acc_ll_parent"
+    android:tag="layout/lyt_scroll_4xn_0"
+    android:paddingBottom="6dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/acc_pager"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:screenReaderFocusable="true"/>
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/into_tab_layout"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dimen_10dp"
+        app:tabBackground="@drawable/tab_pager_selector"
+        app:tabGravity="center"
+        app:tabIndicatorHeight="0dp"
+        app:tabMaxWidth="@dimen/dimen_18dp"
+        app:tabRippleColor="@color/light_gray"
+        app:tabUnboundedRipple="true"/>
+</LinearLayout>

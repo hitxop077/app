@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingBottom="@dimen/dimen_10dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <include
+        android:id="@+id/et_min_amount"
+        android:layout_width="@dimen/dimen_0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_6dp"
+        android:layout_marginStart="@dimen/dimen_16dp"
+        android:layout_marginEnd="@dimen/dimen_16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        layout="@layout/pb_text_input_layout"/>
+    <include
+        android:id="@+id/et_max_amount"
+        android:layout_width="@dimen/dimen_0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dimen_16dp"
+        android:layout_marginEnd="@dimen/dimen_16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/et_min_amount"
+        layout="@layout/pb_text_input_layout"/>
+    <View
+        android:id="@+id/view_global_error"
+        android:visibility="gone"
+        android:layout_width="@dimen/dimen_0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="@+id/et_min_amount"
+        app:layout_constraintEnd_toEndOf="@+id/et_max_amount"
+        app:layout_constraintStart_toStartOf="@+id/et_min_amount"
+        app:layout_constraintTop_toTopOf="@+id/et_min_amount"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

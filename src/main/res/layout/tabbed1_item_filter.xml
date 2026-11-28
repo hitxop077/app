@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:id="@+id/filterTxt"
+    android:tag="layout/tabbed1_item_filter_0"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="wrap_content"
+    android:layout_height="32dp"
+    android:layout_marginTop="@dimen/dimen_12"
+    android:layout_marginBottom="@dimen/dimen_12"
+    android:paddingStart="@dimen/dimen_12dp"
+    android:paddingEnd="@dimen/dimen_12dp"
+    android:layout_marginStart="@dimen/dimen_12dp"
+    android:layout_marginVertical="@dimen/dimen_12">
+    <TextView
+        android:textSize="@dimen/dimen_14dp"
+        android:id="@+id/filterTxtValue1"
+        android:tag="binding_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:importantForAccessibility="no"
+        android:lineHeight="@dimen/dimen_16"/>
+    <TextView
+        android:textSize="@dimen/dimen_14"
+        android:id="@+id/filterTxtValue2"
+        android:tag="binding_2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/filter_fixed_value"
+        android:importantForAccessibility="no"
+        android:layout_marginStart="@dimen/dimen_2dp"
+        android:lineHeight="@dimen/dimen_16dp"/>
+</LinearLayout>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layoutSelectionMenu"
+    android:background="?attr/backgroundNeutralInverse"
+    android:layout_width="match_parent"
+    android:layout_height="?attr/actionBarSize">
+    <ImageView
+        android:id="@+id/selectionMenuBack"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:padding="14dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/chat_back_to_chat_page"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/arrow_with_tail_left"
+        app:tint="?attr/iconNeutralStrong"/>
+    <TextView
+        android:textColor="?attr/textNeutralStrong"
+        android:id="@+id/selectionMenuCount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dimen_12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/selectionMenuBack"
+        app:layout_constraintTop_toTopOf="parent"
+        style="?attr/paytmTextAppearanceTitle3Bold"/>
+    <ImageView
+        android:id="@+id/selectionMenuPin"
+        android:layout_width="@dimen/dimen_24dp"
+        android:layout_height="@dimen/dimen_24dp"
+        android:layout_marginEnd="@dimen/dimen_20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/star_off"
+        app:tint="?attr/iconNeutralMedium"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/item_image_banner_rect_combo_0"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <net.one97.storefront.utils.RoundedImageViewUtility
+        android:id="@+id/acc_image"
+        android:tag="binding_1"
+        android:layout_width="@dimen/dimen_230dp"
+        android:layout_height="@dimen/dimen_92dp"
+        android:foreground="@drawable/sf_item_list_ripple"
+        android:scaleType="fitXY"
+        android:screenReaderFocusable="true"/>
+</LinearLayout>

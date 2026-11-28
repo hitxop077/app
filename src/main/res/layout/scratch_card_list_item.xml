@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/scratchCardItem"
+    android:layout_width="wrap_content"
+    android:layout_height="116dp"
+    android:layout_marginStart="@dimen/dimen_12dp">
+    <ImageView
+        android:id="@+id/scratchCardImage"
+        android:layout_width="100dp"
+        android:layout_height="178dp"
+        android:layout_marginTop="@dimen/dimen_4dp"
+        android:contentDescription="@string/accessibility_scratchcardimage"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/lucky_draw_image"
+        android:visibility="gone"
+        android:layout_width="@dimen/dimen_70dp"
+        android:layout_height="@dimen/dimen_40dp"
+        android:layout_marginBottom="10dp"
+        android:contentDescription="@string/accessibility_lucky_draw_image"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/scratchCardImage"
+        app:layout_constraintStart_toStartOf="@+id/scratchCardImage"/>
+    <TextView
+        android:textSize="@dimen/dimen_10dp"
+        android:textColor="@color/color_101010"
+        android:ellipsize="end"
+        android:id="@+id/unlockText"
+        android:paddingLeft="@dimen/dimen_2dp"
+        android:paddingTop="2dp"
+        android:paddingRight="@dimen/dimen_2dp"
+        android:paddingBottom="2dp"
+        android:visibility="visible"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:fontFamily="sans-serif-medium"
+        android:textAlignment="center"
+        android:paddingHorizontal="@dimen/dimen_2dp"
+        android:textFontWeight="600"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/scratchCardImage"
+        app:layout_constraintStart_toStartOf="@+id/scratchCardImage"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

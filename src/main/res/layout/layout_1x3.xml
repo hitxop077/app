@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/acc_ll_parent"
+    android:tag="layout/layout_1x3_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:screenReaderFocusable="true"
+    style="@style/widget_container_style_fix_non_border_non_banner">
+    <ViewStub
+        android:id="@+id/Shimmer_view"
+        android:focusable="false"
+        android:layout="@layout/layout_1x3_shimmer"
+        android:inflatedId="@+id/shimmer_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/acc_rv"
+        android:visibility="visible"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:screenReaderFocusable="true"/>
+</LinearLayout>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardViewRefereeImage"
+        android:layout_width="@dimen/dimen_64dp"
+        android:layout_height="@dimen/dimen_64dp"
+        android:layout_centerHorizontal="true"
+        app:cardElevation="@dimen/dimen_0dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/refreeImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/accessibility_profile_picture"/>
+    </androidx.cardview.widget.CardView>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/dimen_14sp"
+        android:textStyle="bold"
+        android:textColor="@color/color_ffffff"
+        android:gravity="center"
+        android:id="@+id/imageText"
+        android:visibility="gone"
+        android:layout_width="@dimen/dimen_0dp"
+        android:layout_height="@dimen/dimen_0dp"
+        android:maxLength="2"
+        android:elevation="10dp"
+        app:fontFamily="@string/font_family_roboto_regular"
+        app:layout_constraintBottom_toBottomOf="@+id/cardViewRefereeImage"
+        app:layout_constraintEnd_toEndOf="@+id/cardViewRefereeImage"
+        app:layout_constraintStart_toStartOf="@+id/cardViewRefereeImage"
+        app:layout_constraintTop_toTopOf="@+id/cardViewRefereeImage"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

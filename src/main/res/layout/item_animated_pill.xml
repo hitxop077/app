@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:id="@+id/acc_itemPill"
+    android:tag="layout/item_animated_pill_0"
+    android:background="@drawable/sf_bg_pill_solid_round"
+    android:paddingLeft="@dimen/dimen_6dp"
+    android:paddingTop="@dimen/dimen_6dp"
+    android:paddingRight="@dimen/dimen_6dp"
+    android:paddingBottom="@dimen/dimen_6dp"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/dimen_32dp"
+    android:foreground="@drawable/sf_item_list_ripple_8dp_radius_new"
+    android:paddingHorizontal="@dimen/dimen_6dp"
+    android:paddingVertical="@dimen/dimen_6dp"
+    android:screenReaderFocusable="true">
+    <net.one97.storefront.sfbaseviews.SFBaseImageView
+        android:id="@+id/thumbnail"
+        android:tag="binding_1"
+        android:focusable="false"
+        android:layout_width="@dimen/dimen_20dp"
+        android:layout_height="@dimen/dimen_20dp"
+        android:layout_marginEnd="@dimen/dimen_2dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/name"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <ViewFlipper
+        android:gravity="end"
+        android:id="@+id/viewFlipper"
+        android:focusable="false"
+        android:clickable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:importantForAccessibility="no"/>
+</LinearLayout>

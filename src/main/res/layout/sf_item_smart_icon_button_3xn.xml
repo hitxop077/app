@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:id="@+id/acc_cashbackView"
+    android:tag="layout/sf_item_smart_icon_button_3xn_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:foreground="@drawable/sf_item_list_ripple"
+    android:screenReaderFocusable="true">
+    <net.one97.storefront.sfbaseviews.SFBaseImageView
+        android:id="@+id/buttonIcon"
+        android:tag="binding_1"
+        android:focusable="false"
+        android:layout_width="@dimen/dimen_32dp"
+        android:layout_height="@dimen/dimen_32dp"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/acc_smart_rl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/dimen_8dp"
+        android:screenReaderFocusable="true">
+        <net.one97.storefront.customviews.SFRobotoTextView
+            android:textSize="@dimen/dimen_12dp"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:id="@+id/tv_name"
+            android:tag="binding_2"
+            android:focusable="false"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dimen_36dp"
+            android:maxLines="2"
+            android:includeFontPadding="false"
+            app:fontFamily="@font/inter_medium"/>
+    </LinearLayout>
+</LinearLayout>

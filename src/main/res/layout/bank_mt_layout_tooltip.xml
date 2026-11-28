@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingTop="@dimen/dimen_4dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/ll_verified_details"
+        android:background="@drawable/bank_mt_tooltip_background"
+        android:padding="@dimen/dimen_8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dimen_36dp"
+        android:layout_marginTop="-1.5dp"
+        android:layout_marginRight="@dimen/dimen_36dp"
+        android:layout_below="@+id/iv_tooltip_top"
+        android:layout_marginHorizontal="@dimen/dimen_36dp">
+        <TextView
+            android:textStyle="bold"
+            android:id="@+id/tv_verified_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Verified Name"
+            android:drawablePadding="@dimen/dimen_6dp"
+            app:drawableEndCompat="@drawable/bank_mt_ic_badge_check_themed"/>
+        <TextView
+            android:id="@+id/tv_verified_name_info"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <ImageView
+        android:id="@+id/iv_tooltip_top"
+        android:visibility="invisible"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:srcCompat="@drawable/bank_mt_ic_tooltip_top"/>
+</RelativeLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/parentLayout"
+    android:tag="layout/fragment_pay_layout_0"
+    android:background="?attr/surface1"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    android:visibility="invisible"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:filterTouchesWhenObscured="true">
+    <WebView
+        android:id="@+id/wv_payment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <ProgressBar
+        android:id="@+id/payment_load_indicator"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"/>
+    <include
+        android:id="@+id/dialog_web_progress_fragment_pay"
+        layout="@layout/dialog_payment_web_progress_native"/>
+</RelativeLayout>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/circularBar"
+    android:background="@android:color/transparent"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    android:visibility="gone"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <net.one97.paytm.phoenix.util.CircularProgressBar
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:indeterminate="true"
+        app:animateProgress="true"
+        app:backgroundStrokeColor="?attr/circularProgressBackgroundStrokeColor"
+        app:backgroundStrokeWidth="3dp"
+        app:drawBackgroundStroke="true"
+        app:foregroundStrokeCap="butt"
+        app:foregroundStrokeColor="?attr/circularProgressForegroundStrokeColor"
+        app:foregroundStrokeWidth="3dp"
+        app:indeterminate="true"
+        app:indeterminateMinimumAngle="0"
+        app:indeterminateRotationAnimationDuration="4000"
+        app:indeterminateSweepAnimationDuration="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:startAngle="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

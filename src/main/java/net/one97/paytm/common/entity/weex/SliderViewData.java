@@ -1,0 +1,29 @@
+package net.one97.paytm.common.entity.weex;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes12.dex */
+public class SliderViewData {
+    private String image_url;
+    private String type;
+
+    public SliderViewData(String str, String str2) {
+        this.type = str;
+        this.image_url = str2;
+    }
+
+    public String getType() {
+        return this.type;
+    }
+
+    public String getUrl() {
+        return this.image_url;
+    }
+
+    public void setType(String str) {
+        this.type = str;
+    }
+
+    public void setUrl(String str) {
+        this.image_url = str;
+    }
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="amoount_payed">15sp</dimen>
+    <dimen name="auto_complete_preferred_item_height">44dp</dimen>
+    <dimen name="recharge_desc">14sp</dimen>
+    <dimen name="timestamp">12sp</dimen>
+</resources>

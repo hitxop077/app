@@ -1,0 +1,1121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="alphabet_array">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+        <item>I</item>
+        <item>J</item>
+        <item>K</item>
+        <item>L</item>
+        <item>M</item>
+        <item>N</item>
+        <item>O</item>
+        <item>P</item>
+        <item>Q</item>
+        <item>R</item>
+        <item>S</item>
+        <item>T</item>
+        <item>U</item>
+        <item>V</item>
+        <item>W</item>
+        <item>X</item>
+        <item>Y</item>
+        <item>Z</item>
+        <item>#</item>
+    </array>
+    <array name="assume_strong_biometrics_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </array>
+    <array name="automatic_option_list_descriptions">
+        <item>@string/automatic_recharge_option_description</item>
+        <item>@string/automatic_auto_add_money_description</item>
+        <item>@string/automatic_gold_sip_description</item>
+        <item>@string/automatic_active_subscription_description</item>
+        <item>@string/desc_subscription_via_paytm</item>
+    </array>
+    <array name="automatic_option_list_titles">
+        <item>@string/recharge_and_bill_payments</item>
+        <item>@string/auto_add_money</item>
+        <item>@string/gold_sip</item>
+        <item>@string/active_subscriptions</item>
+        <item>@string/subscriptions_via_paytm</item>
+    </array>
+    <array name="automatic_recharge_duration">
+        <item>7 days</item>
+        <item>15 days</item>
+        <item>28 days</item>
+        <item>30 days</item>
+        <item>45 days</item>
+    </array>
+    <array name="avatar_icon_bg_color_array">
+        <item>@color/background_offset_weak</item>
+        <item>@color/background_neutral_inverse</item>
+    </array>
+    <array name="background_color">
+        <item>@color/bg_primary</item>
+        <item>@color/bg_negative</item>
+        <item>@color/bg_notice</item>
+        <item>@color/bg_positive</item>
+        <item>@color/bg_default</item>
+        <item>@color/bg_overlay</item>
+        <item>@color/bg_overlay_muted</item>
+        <item>@color/bg_dark_high_emphasis</item>
+        <item>@color/bg_dark_medium_emphasis</item>
+        <item>@color/bg_dark_low_emphasis</item>
+        <item>@color/bg_primary_muted</item>
+        <item>@color/bg_negative_muted</item>
+        <item>@color/bg_positive_muted</item>
+        <item>@color/bg_offset_1</item>
+        <item>@color/bg_notice_muted</item>
+        <item>@color/bg_offset_2</item>
+        <item>@color/bg_button_pressed</item>
+        <item>@color/bg_primary</item>
+        <item>@color/bg_negative</item>
+        <item>@color/bg_notice</item>
+        <item>@color/bg_positive</item>
+        <item>@color/bg_default</item>
+        <item>@color/bg_overlay</item>
+        <item>@color/bg_overlay_muted</item>
+        <item>@color/bg_dark_high_emphasis</item>
+        <item>@color/bg_dark_medium_emphasis</item>
+        <item>@color/bg_dark_low_emphasis</item>
+        <item>@color/bg_primary_muted</item>
+        <item>@color/bg_negative_muted</item>
+        <item>@color/bg_positive_muted</item>
+        <item>@color/bg_offset_1</item>
+        <item>@color/bg_notice_muted</item>
+        <item>@color/bg_offset_2</item>
+        <item>@color/sky_blue_400</item>
+        <item>@color/sky_blue_50</item>
+        <item>@color/green_400</item>
+        <item>@color/green_50</item>
+        <item>@color/orange_700</item>
+        <item>@color/orange_50</item>
+        <item>@color/red_400</item>
+        <item>@color/red_50</item>
+        <item>@color/slate_100</item>
+        <item>@color/slate_50</item>
+        <item>@color/mono_900</item>
+        <item>@color/mono_600</item>
+        <item>@color/mono_200</item>
+        <item>@color/mono_50</item>
+        <item>@color/mono_50</item>
+        <item>@color/mono_900</item>
+        <item>@color/transparent</item>
+    </array>
+    <array name="basic_colors">
+        <item>@color/brand_primary</item>
+        <item>@color/brand_secondary</item>
+        <item>@color/white</item>
+        <item>@color/white_800</item>
+        <item>@color/white_500</item>
+        <item>@color/white_900</item>
+        <item>@color/black</item>
+        <item>@color/black_300</item>
+        <item>@color/primary_50</item>
+        <item>@color/negative_400</item>
+        <item>@color/negative_50</item>
+        <item>@color/notice_700</item>
+        <item>@color/notice_50</item>
+        <item>@color/positive_400</item>
+        <item>@color/positive_50</item>
+        <item>@color/offset_100</item>
+        <item>@color/offset_50</item>
+        <item>@color/dark_900</item>
+        <item>@color/dark_600</item>
+        <item>@color/dark_500</item>
+        <item>@color/dark_200</item>
+        <item>@color/dark_100</item>
+        <item>@color/vivid_teal_light</item>
+        <item>@color/vivid_teal</item>
+        <item>@color/vivid_green</item>
+        <item>@color/vivid_green_light</item>
+        <item>@color/vivid_gold_yellow_light</item>
+        <item>@color/vivid_pink</item>
+        <item>@color/vivid_yellow</item>
+        <item>@color/vivid_gold_yellow</item>
+        <item>@color/vivid_red</item>
+        <item>@color/vivid_maroon</item>
+        <item>@color/vivid_blue</item>
+        <item>@color/vivid_dark_blue</item>
+        <item>@color/sky_blue_900</item>
+        <item>@color/sky_blue_800</item>
+        <item>@color/sky_blue_700</item>
+        <item>@color/sky_blue_600</item>
+        <item>@color/sky_blue_500</item>
+        <item>@color/sky_blue_400</item>
+        <item>@color/sky_blue_300</item>
+        <item>@color/sky_blue_200</item>
+        <item>@color/sky_blue_100</item>
+        <item>@color/sky_blue_50</item>
+        <item>@color/royal_blue_900</item>
+        <item>@color/royal_blue_800</item>
+        <item>@color/royal_blue_700</item>
+        <item>@color/royal_blue_600</item>
+        <item>@color/royal_blue_500</item>
+        <item>@color/royal_blue_400</item>
+        <item>@color/royal_blue_300</item>
+        <item>@color/royal_blue_200</item>
+        <item>@color/royal_blue_100</item>
+        <item>@color/royal_blue_50</item>
+        <item>@color/red_900</item>
+        <item>@color/red_800</item>
+        <item>@color/red_700</item>
+        <item>@color/red_600</item>
+        <item>@color/red_500</item>
+        <item>@color/red_400</item>
+        <item>@color/red_300</item>
+        <item>@color/red_200</item>
+        <item>@color/red_100</item>
+        <item>@color/red_50</item>
+        <item>@color/orange_900</item>
+        <item>@color/orange_800</item>
+        <item>@color/orange_700</item>
+        <item>@color/orange_600</item>
+        <item>@color/orange_500</item>
+        <item>@color/orange_400</item>
+        <item>@color/orange_300</item>
+        <item>@color/orange_200</item>
+        <item>@color/orange_100</item>
+        <item>@color/orange_50</item>
+        <item>@color/green_900</item>
+        <item>@color/green_800</item>
+        <item>@color/green_700</item>
+        <item>@color/green_600</item>
+        <item>@color/green_500</item>
+        <item>@color/green_400</item>
+        <item>@color/green_300</item>
+        <item>@color/green_200</item>
+        <item>@color/green_100</item>
+        <item>@color/green_50</item>
+        <item>@color/dusk_900</item>
+        <item>@color/dusk_800</item>
+        <item>@color/dusk_700</item>
+        <item>@color/dusk_600</item>
+        <item>@color/dusk_500</item>
+        <item>@color/dusk_400</item>
+        <item>@color/dusk_300</item>
+        <item>@color/dusk_200</item>
+        <item>@color/dusk_100</item>
+        <item>@color/dusk_50</item>
+        <item>@color/navy_blue_900</item>
+        <item>@color/navy_blue_800</item>
+        <item>@color/navy_blue_700</item>
+        <item>@color/navy_blue_600</item>
+        <item>@color/navy_blue_500</item>
+        <item>@color/navy_blue_400</item>
+        <item>@color/navy_blue_300</item>
+        <item>@color/navy_blue_200</item>
+        <item>@color/navy_blue_100</item>
+        <item>@color/navy_blue_50</item>
+        <item>@color/shadow_900</item>
+        <item>@color/shadow_800</item>
+        <item>@color/shadow_700</item>
+        <item>@color/shadow_600</item>
+        <item>@color/shadow_500</item>
+        <item>@color/shadow_400</item>
+        <item>@color/shadow_300</item>
+        <item>@color/shadow_200</item>
+        <item>@color/shadow_100</item>
+        <item>@color/shadow_50</item>
+        <item>@color/mono_900</item>
+        <item>@color/mono_800</item>
+        <item>@color/mono_700</item>
+        <item>@color/mono_600</item>
+        <item>@color/mono_500</item>
+        <item>@color/mono_400</item>
+        <item>@color/mono_300</item>
+        <item>@color/mono_200</item>
+        <item>@color/mono_100</item>
+        <item>@color/mono_50</item>
+        <item>@color/charcoal_900</item>
+        <item>@color/charcoal_800</item>
+        <item>@color/charcoal_700</item>
+        <item>@color/charcoal_600</item>
+        <item>@color/charcoal_500</item>
+        <item>@color/charcoal_400</item>
+        <item>@color/charcoal_300</item>
+        <item>@color/charcoal_200</item>
+        <item>@color/charcoal_100</item>
+        <item>@color/charcoal_50</item>
+        <item>@color/charcoal_90</item>
+        <item>@color/slate_900</item>
+        <item>@color/slate_800</item>
+        <item>@color/slate_700</item>
+        <item>@color/slate_600</item>
+        <item>@color/slate_500</item>
+        <item>@color/slate_400</item>
+        <item>@color/slate_300</item>
+        <item>@color/slate_200</item>
+        <item>@color/slate_100</item>
+        <item>@color/slate_50</item>
+    </array>
+    <array name="border_color">
+        <item>@color/border_dark_high_emphasis</item>
+        <item>@color/border_dark_medium_emphasis</item>
+        <item>@color/border_light_high_emphasis</item>
+        <item>@color/border_dark_low_emphasis</item>
+        <item>@color/border_light_medium_emphasis</item>
+        <item>@color/border_primary</item>
+        <item>@color/border_negative</item>
+        <item>@color/border_notice</item>
+        <item>@color/border_light_low_emphasis</item>
+        <item>@color/border_positive</item>
+        <item>@color/mono_900</item>
+        <item>@color/mono_600</item>
+        <item>@color/mono_200</item>
+        <item>@color/mono_50</item>
+        <item>@color/sky_blue_400</item>
+        <item>@color/green_400</item>
+        <item>@color/orange_700</item>
+        <item>@color/red_400</item>
+    </array>
+    <array name="brand_logos">
+        <item>@drawable/ic_paytm</item>
+        <item>@drawable/ic_paytm_bank</item>
+        <item>@drawable/ic_paytm_first</item>
+        <item>@drawable/ic_paytm_insurance</item>
+        <item>@drawable/ic_paytm_credit_card</item>
+        <item>@drawable/ic_paytm_mall</item>
+        <item>@drawable/ic_paytm_cashback</item>
+        <item>@drawable/ic_p4b_english</item>
+        <item>@drawable/ic_p4b_hindi</item>
+        <item>@drawable/ic_accepted_hindi</item>
+        <item>@drawable/ic_accepted_english</item>
+        <item>@drawable/ic_home_loan</item>
+        <item>@drawable/ic_personal_loan</item>
+        <item>@drawable/ic_first_games</item>
+        <item>@drawable/ic_paytm_inverse</item>
+        <item>@drawable/ic_paytm_bank_inverse</item>
+        <item>@drawable/ic_paytm_first_inverse</item>
+        <item>@drawable/ic_paytm_insurance_inverse</item>
+        <item>@drawable/ic_paytm_credit_card_inverse</item>
+        <item>@drawable/ic_paytm_mall_inverse</item>
+        <item>@drawable/ic_paytm_cashback_inverse</item>
+        <item>@drawable/ic_p4b_english_inverse</item>
+        <item>@drawable/ic_p4b_hindi_inverse</item>
+        <item>@drawable/ic_accepted_hindi_inverse</item>
+        <item>@drawable/ic_accepted_english_inverse</item>
+        <item>@drawable/ic_home_loan_inverse</item>
+        <item>@drawable/ic_personal_loan_inverse</item>
+        <item>@drawable/ic_first_games_inverse</item>
+    </array>
+    <array name="cast_expanded_controller_default_control_buttons">
+        <item>@id/cast_button_type_closed_caption</item>
+        <item>@id/cast_button_type_skip_previous</item>
+        <item>@id/cast_button_type_skip_next</item>
+        <item>@id/cast_button_type_mute_toggle</item>
+    </array>
+    <array name="chat_module_alphabet_array">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+        <item>I</item>
+        <item>J</item>
+        <item>K</item>
+        <item>L</item>
+        <item>M</item>
+        <item>N</item>
+        <item>O</item>
+        <item>P</item>
+        <item>Q</item>
+        <item>R</item>
+        <item>S</item>
+        <item>T</item>
+        <item>U</item>
+        <item>V</item>
+        <item>W</item>
+        <item>X</item>
+        <item>Y</item>
+        <item>Z</item>
+        <item>#</item>
+    </array>
+    <array name="country_codes">
+        <item>-</item>
+        <item>AR</item>
+        <item>AU</item>
+        <item>BR</item>
+        <item>BG</item>
+        <item>CA</item>
+        <item>CH</item>
+        <item>CN</item>
+        <item>CZ</item>
+        <item>DE</item>
+        <item>DK</item>
+        <item>ES</item>
+        <item>FI</item>
+        <item>FR</item>
+        <item>GB</item>
+        <item>GR</item>
+        <item>HU</item>
+        <item>ID</item>
+        <item>IT</item>
+        <item>JP</item>
+        <item>KR</item>
+        <item>NL</item>
+        <item>PL</item>
+        <item>PT</item>
+        <item>RO</item>
+        <item>RU</item>
+        <item>SE</item>
+        <item>SK</item>
+        <item>SI</item>
+        <item>TR</item>
+        <item>TW</item>
+        <item>US</item>
+    </array>
+    <array name="crypto_fingerprint_fallback_prefixes">
+    </array>
+    <array name="crypto_fingerprint_fallback_vendors">
+        <item>samsung</item>
+    </array>
+    <array name="dark_landing_mock_key">
+        <item>API Driven (Default)</item>
+        <item>Camera Dark</item>
+        <item>Doodle Dark</item>
+    </array>
+    <array name="dark_landing_mock_value">
+        <item>default</item>
+        <item>camera_dark</item>
+        <item>dark</item>
+    </array>
+    <array name="delay_showing_prompt_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </array>
+    <array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>Normal</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </array>
+    <array name="hide_fingerprint_instantly_prefixes">
+        <item>SM-A50</item>
+        <item>SM-G973</item>
+        <item>SM-G975</item>
+        <item>SM-G977</item>
+        <item>SM-G770</item>
+        <item>SM-N970</item>
+        <item>SM-N971</item>
+        <item>SM-N975</item>
+        <item>SM-N976</item>
+        <item>SM-N770</item>
+        <item>SC-03L</item>
+        <item>SC-04L</item>
+        <item>SC-05L</item>
+        <item>SC-01M</item>
+        <item>SCV41</item>
+        <item>SCV42</item>
+        <item>SCV45</item>
+    </array>
+    <array name="icon_color">
+        <item>@color/icon_dark_high_emphasis</item>
+        <item>@color/icon_dark_medium_emphasis</item>
+        <item>@color/icon_dark_low_emphasis</item>
+        <item>@color/icon_light_high_emphasis</item>
+        <item>@color/icon_light_medium_emphasis</item>
+        <item>@color/icon_light_low_emphasis</item>
+        <item>@color/icon_link</item>
+        <item>@color/icon_link_inverse</item>
+        <item>@color/icon_negative</item>
+        <item>@color/icon_notice</item>
+        <item>@color/icon_positive</item>
+        <item>@color/icon_neutral_strong</item>
+        <item>@color/icon_neutral_medium</item>
+        <item>@color/icon_neutral_weak</item>
+        <item>@color/icon_neutral_inverse</item>
+        <item>@color/icon_neutral_variant</item>
+        <item>@color/icon_primary_strong</item>
+        <item>@color/icon_positive_strong</item>
+        <item>@color/icon_notice_strong</item>
+        <item>@color/icon_negative_strong</item>
+        <item>@color/icon_universal_strong</item>
+        <item>@color/icon_secondary_strong</item>
+        <item>@color/icon_universal_inverse_strong</item>
+    </array>
+    <array name="method_names">
+        <item>https://securegw.paytm.in/pay</item>
+        <item>https://secure.paytmpayments.com/pay</item>
+        <item>basic-card</item>
+    </array>
+    <array name="pastel_strong_colors">
+        <item>@color/pastel_01_strong</item>
+        <item>@color/pastel_02_strong</item>
+        <item>@color/pastel_03_strong</item>
+        <item>@color/pastel_04_strong</item>
+        <item>@color/pastel_05_strong</item>
+        <item>@color/pastel_06_strong</item>
+        <item>@color/pastel_07_strong</item>
+        <item>@color/pastel_08_strong</item>
+        <item>@color/pastel_09_strong</item>
+        <item>@color/pastel_10_strong</item>
+        <item>@color/pastel_11_strong</item>
+        <item>@color/pastel_12_strong</item>
+    </array>
+    <array name="pastel_weak_colors">
+        <item>@color/pastel_01_weak</item>
+        <item>@color/pastel_02_weak</item>
+        <item>@color/pastel_03_weak</item>
+        <item>@color/pastel_04_weak</item>
+        <item>@color/pastel_05_weak</item>
+        <item>@color/pastel_06_weak</item>
+        <item>@color/pastel_07_weak</item>
+        <item>@color/pastel_08_weak</item>
+        <item>@color/pastel_09_weak</item>
+        <item>@color/pastel_10_weak</item>
+        <item>@color/pastel_11_weak</item>
+        <item>@color/pastel_12_weak</item>
+    </array>
+    <array name="preferences_front_light_options">
+        <item>@string/preferences_front_light_on</item>
+        <item>@string/preferences_front_light_auto</item>
+        <item>@string/preferences_front_light_off</item>
+    </array>
+    <array name="preferences_front_light_values">
+        <item>ON</item>
+        <item>AUTO</item>
+        <item>OFF</item>
+    </array>
+    <array name="recharge_summary_cancel_messages">
+        <item>@string/cancel_recharge_message_1</item>
+        <item>@string/cancel_recharge_message_2</item>
+    </array>
+    <array name="recharge_summary_imps_cancel_messages">
+        <item>@string/cancel_recharge_imps_message_1</item>
+    </array>
+    <array name="recharge_summary_moeny_deducted_messages">
+        <item>@string/money_deducted_message_1</item>
+        <item>@string/money_deducted_message_2</item>
+        <item>@string/money_deducted_message_3</item>
+        <item>@string/money_deducted_message_4</item>
+    </array>
+    <array name="text_color">
+        <item>@color/text_dark_high_emphasis</item>
+        <item>@color/text_dark_medium_emphasis</item>
+        <item>@color/text_dark_low_emphasis</item>
+        <item>@color/text_link_inverse</item>
+        <item>@color/text_link</item>
+        <item>@color/text_negative</item>
+        <item>@color/text_light_low_emphasis</item>
+        <item>@color/text_notice</item>
+        <item>@color/text_positive</item>
+        <item>@color/text_light_high_emphasis</item>
+        <item>@color/text_light_medium_emphasis</item>
+        <item>@color/mono_900</item>
+        <item>@color/mono_600</item>
+        <item>@color/mono_400</item>
+        <item>@color/mono_50</item>
+        <item>@color/mono_900</item>
+        <item>@color/sky_blue_400</item>
+        <item>@color/green_400</item>
+        <item>@color/orange_700</item>
+        <item>@color/red_400</item>
+        <item>@color/mono_50</item>
+        <item>@color/mono_900</item>
+        <item>@color/pastel_01_strong</item>
+        <item>@color/pastel_02_strong</item>
+        <item>@color/pastel_03_strong</item>
+        <item>@color/pastel_04_strong</item>
+        <item>@color/pastel_05_strong</item>
+        <item>@color/pastel_06_strong</item>
+        <item>@color/pastel_07_strong</item>
+        <item>@color/pastel_08_strong</item>
+        <item>@color/pastel_09_strong</item>
+        <item>@color/pastel_10_strong</item>
+        <item>@color/pastel_11_strong</item>
+        <item>@color/pastel_12_strong</item>
+    </array>
+    <array name="text_styles">
+        <item>@style/Display1</item>
+        <item>@style/Display1.Bold</item>
+        <item>@style/Display1.Medium</item>
+        <item>@style/Display2</item>
+        <item>@style/Display2.Bold</item>
+        <item>@style/Display3</item>
+        <item>@style/Display3.Bold</item>
+        <item>@style/Display3.Medium</item>
+        <item>@style/Title1</item>
+        <item>@style/Title1.Bold</item>
+        <item>@style/Title2</item>
+        <item>@style/Title2.Bold</item>
+        <item>@style/Title3</item>
+        <item>@style/Title3.Bold</item>
+        <item>@style/Title3.Medium</item>
+        <item>@style/Title4</item>
+        <item>@style/Title4.SemiBold</item>
+        <item>@style/Title4.Bold</item>
+        <item>@style/Title4.Medium</item>
+        <item>@style/Body</item>
+        <item>@style/Body.SemiBold</item>
+        <item>@style/Body.Bold</item>
+        <item>@style/Body.Medium</item>
+        <item>@style/Subtext</item>
+        <item>@style/Subtext.SemiBold</item>
+        <item>@style/Subtext.Bold</item>
+        <item>@style/Subtext.Medium</item>
+        <item>@style/Caption</item>
+        <item>@style/Caption.SemiBold</item>
+        <item>@style/Overline1</item>
+        <item>@style/Overline1.SemiBold</item>
+        <item>@style/Overline2</item>
+        <item>@style/Overline2.SemiBold</item>
+        <item>@style/TabBarLabel</item>
+        <item>@style/Default</item>
+    </array>
+    <array name="ultra_avatar_icon_bg_color_array">
+        <item>@color/ultra_background_offset_weak</item>
+        <item>@color/ultra_background_neutral_inverse</item>
+    </array>
+    <array name="ultra_background_color_array">
+        <item>@color/ultra_background_primary_strong</item>
+        <item>@color/ultra_background_primary_weak</item>
+        <item>@color/ultra_background_positive_strong</item>
+        <item>@color/ultra_background_positive_weak</item>
+        <item>@color/ultra_background_notice_strong</item>
+        <item>@color/ultra_background_notice_weak</item>
+        <item>@color/ultra_background_negative_strong</item>
+        <item>@color/ultra_background_negative_weak</item>
+        <item>@color/ultra_background_offset_strong</item>
+        <item>@color/ultra_background_offset_weak</item>
+        <item>@color/ultra_background_offset_medium</item>
+        <item>@color/ultra_background_neutral_strong</item>
+        <item>@color/ultra_background_neutral_medium</item>
+        <item>@color/ultra_background_neutral_weak</item>
+        <item>@color/ultra_background_neutral_inverse</item>
+        <item>@color/ultra_background_universal_inverse_strong</item>
+        <item>@color/transparent</item>
+        <item>@color/ultra_bg_primary</item>
+        <item>@color/ultra_bg_default</item>
+        <item>@color/ultra_surface1</item>
+        <item>@color/ultra_surface2</item>
+        <item>@color/ultra_surface3</item>
+        <item>@color/ultra_surface4</item>
+    </array>
+    <array name="ultra_border_color_array">
+        <item>@color/ultra_border_neutral_strong</item>
+        <item>@color/ultra_border_neutral_medium</item>
+        <item>@color/ultra_border_neutral_weak</item>
+        <item>@color/ultra_border_neutral_inverse</item>
+        <item>@color/ultra_border_primary_strong</item>
+        <item>@color/ultra_border_positive_strong</item>
+        <item>@color/ultra_border_notice_strong</item>
+        <item>@color/ultra_border_negative_strong</item>
+        <item>@color/border_light_medium_emphasis</item>
+        <item>@color/border_light_low_emphasis</item>
+    </array>
+    <array name="ultra_icon_color_array">
+        <item>@color/ultra_icon_neutral_strong</item>
+        <item>@color/ultra_icon_neutral_medium</item>
+        <item>@color/ultra_icon_neutral_weak</item>
+        <item>@color/ultra_icon_neutral_inverse</item>
+        <item>@color/ultra_icon_neutral_variant</item>
+        <item>@color/ultra_icon_primary_strong</item>
+        <item>@color/ultra_icon_positive_strong</item>
+        <item>@color/ultra_icon_notice_strong</item>
+        <item>@color/ultra_icon_negative_strong</item>
+        <item>@color/ultra_icon_universal_strong</item>
+        <item>@color/ultra_icon_secondary_strong</item>
+        <item>@color/ultra_icon_universal_inverse_strong</item>
+        <item>@color/icon_light_medium_emphasis</item>
+        <item>@color/icon_light_low_emphasis</item>
+        <item>@color/ultra_icon_neutral_moderate</item>
+    </array>
+    <array name="ultra_text_color_array">
+        <item>@color/ultra_text_neutral_strong</item>
+        <item>@color/ultra_text_neutral_medium</item>
+        <item>@color/ultra_text_neutral_weak</item>
+        <item>@color/ultra_text_neutral_inverse</item>
+        <item>@color/ultra_text_neutral_variant</item>
+        <item>@color/ultra_text_primary_strong</item>
+        <item>@color/ultra_text_positive_strong</item>
+        <item>@color/ultra_text_notice_strong</item>
+        <item>@color/ultra_text_negative_strong</item>
+        <item>@color/ultra_text_universal_strong</item>
+        <item>@color/ultra_text_universal_inverse_strong</item>
+        <item>@color/text_light_medium_emphasis</item>
+        <item>@color/text_light_low_emphasis</item>
+        <item>@color/ultra_text_neutral_moderate</item>
+    </array>
+    <array name="ultra_text_styles">
+        <item>@style/UltraDisplay1</item>
+        <item>@style/UltraDisplay1.Bold</item>
+        <item>@style/UltraDisplay1.Medium</item>
+        <item>@style/UltraDisplay2</item>
+        <item>@style/UltraDisplay2.Bold</item>
+        <item>@style/UltraDisplay3</item>
+        <item>@style/UltraDisplay3.Bold</item>
+        <item>@style/UltraDisplay3.Medium</item>
+        <item>@style/UltraTitle1</item>
+        <item>@style/UltraTitle1.Bold</item>
+        <item>@style/UltraTitle2</item>
+        <item>@style/UltraTitle2.Bold</item>
+        <item>@style/UltraTitle3</item>
+        <item>@style/UltraTitle3.Bold</item>
+        <item>@style/UltraTitle3.Medium</item>
+        <item>@style/UltraTitle4</item>
+        <item>@style/UltraTitle4.SemiBold</item>
+        <item>@style/UltraTitle4.Bold</item>
+        <item>@style/UltraTitle4.Medium</item>
+        <item>@style/UltraBody</item>
+        <item>@style/UltraBody.SemiBold</item>
+        <item>@style/UltraBody.Bold</item>
+        <item>@style/UltraBody.Medium</item>
+        <item>@style/UltraSubtext</item>
+        <item>@style/UltraSubtext.SemiBold</item>
+        <item>@style/UltraSubtext.Bold</item>
+        <item>@style/UltraSubtext.Medium</item>
+        <item>@style/UltraCaption</item>
+        <item>@style/UltraCaption.SemiBold</item>
+        <item>@style/UltraOverline1</item>
+        <item>@style/UltraOverline1.SemiBold</item>
+        <item>@style/UltraOverline2</item>
+        <item>@style/UltraOverline2.SemiBold</item>
+        <item>@style/UltraTabBarLabel</item>
+    </array>
+    <array name="ultra_vivid_color_array">
+        <item>@color/ultra_vivid_01_strong</item>
+        <item>@color/ultra_vivid_01_weak</item>
+        <item>@color/ultra_vivid_02_strong</item>
+        <item>@color/ultra_vivid_02_weak</item>
+        <item>@color/ultra_vivid_03_strong</item>
+        <item>@color/ultra_vivid_03_weak</item>
+        <item>@color/ultra_vivid_04_strong</item>
+        <item>@color/ultra_vivid_05_strong</item>
+        <item>@color/ultra_vivid_06_strong</item>
+        <item>@color/ultra_vivid_06_weak</item>
+        <item>@color/ultra_vivid_07_strong</item>
+        <item>@color/ultra_vivid_07_weak</item>
+    </array>
+    <array name="upi_mandate_frequency_array">
+        <item>@string/upi_monthly</item>
+        <item>@string/upi_daily</item>
+        <item>@string/upi_weekly</item>
+        <item>@string/upi_fortnightly</item>
+        <item>@string/upi_bimonthly</item>
+        <item>@string/upi_quarterly</item>
+        <item>@string/upi_half_yearly</item>
+        <item>@string/upi_yearly</item>
+    </array>
+    <array name="upi_mandate_schedule_payment_array">
+        <item>@string/upi_mandate_on_scheduled_date</item>
+        <item>@string/upi_mandate_before_scheduled_date</item>
+        <item>@string/upi_mandate_after_scheduled_date</item>
+    </array>
+    <array name="upi_mandate_weekly_array">
+        <item>@string/upi_monday</item>
+        <item>@string/upi_tuesday</item>
+        <item>@string/upi_wednesday</item>
+        <item>@string/upi_thursday</item>
+        <item>@string/upi_friday</item>
+        <item>@string/upi_saturday</item>
+        <item>@string/upi_sunday</item>
+    </array>
+    <array name="v3_basic_colors">
+        <item>@color/pearl_50</item>
+        <item>@color/pearl_100</item>
+        <item>@color/pearl_200</item>
+        <item>@color/pearl_800</item>
+        <item>@color/pearl_850</item>
+        <item>@color/pearl_900</item>
+        <item>@color/v3_sky_blue_50</item>
+        <item>@color/v3_sky_blue_100</item>
+        <item>@color/v3_sky_blue_150</item>
+        <item>@color/v3_sky_blue_200</item>
+        <item>@color/v3_sky_blue_300</item>
+        <item>@color/v3_sky_blue_350</item>
+        <item>@color/v3_sky_blue_400</item>
+        <item>@color/v3_sky_blue_500</item>
+        <item>@color/v3_sky_blue_600</item>
+        <item>@color/v3_sky_blue_700</item>
+        <item>@color/v3_sky_blue_825</item>
+        <item>@color/v3_sky_blue_850</item>
+        <item>@color/v3_sky_blue_875</item>
+        <item>@color/v3_sky_blue_890</item>
+        <item>@color/v3_sky_blue_900</item>
+        <item>@color/v3_green_50</item>
+        <item>@color/v3_green_100</item>
+        <item>@color/v3_green_200</item>
+        <item>@color/v3_green_300</item>
+        <item>@color/v3_green_400</item>
+        <item>@color/v3_green_500</item>
+        <item>@color/v3_green_600</item>
+        <item>@color/v3_green_700</item>
+        <item>@color/v3_green_800</item>
+        <item>@color/v3_green_900</item>
+        <item>@color/v3_orange_50</item>
+        <item>@color/v3_orange_100</item>
+        <item>@color/v3_orange_200</item>
+        <item>@color/v3_orange_300</item>
+        <item>@color/v3_orange_400</item>
+        <item>@color/v3_orange_500</item>
+        <item>@color/v3_orange_600</item>
+        <item>@color/v3_orange_700</item>
+        <item>@color/v3_orange_800</item>
+        <item>@color/v3_orange_900</item>
+        <item>@color/v3_red_50</item>
+        <item>@color/v3_red_100</item>
+        <item>@color/v3_red_200</item>
+        <item>@color/v3_red_300</item>
+        <item>@color/v3_red_400</item>
+        <item>@color/v3_red_500</item>
+        <item>@color/v3_red_600</item>
+        <item>@color/v3_red_700</item>
+        <item>@color/v3_red_800</item>
+        <item>@color/v3_red_900</item>
+        <item>@color/v3_mono_50</item>
+        <item>@color/v3_mono_90</item>
+        <item>@color/v3_mono_100</item>
+        <item>@color/v3_mono_175</item>
+        <item>@color/v3_mono_200</item>
+        <item>@color/v3_dusk_300</item>
+        <item>@color/v3_mono_400</item>
+        <item>@color/v3_mono_500</item>
+        <item>@color/v3_mono_550</item>
+        <item>@color/v3_mono_600</item>
+        <item>@color/v3_mono_700</item>
+        <item>@color/v3_mono_800</item>
+        <item>@color/v3_mono_850</item>
+        <item>@color/v3_mono_860</item>
+        <item>@color/v3_mono_875</item>
+        <item>@color/v3_mono_880</item>
+        <item>@color/v3_mono_890</item>
+        <item>@color/v3_mono_900</item>
+        <item>@color/v3_mono_900</item>
+        <item>@color/v3_shadow_100</item>
+        <item>@color/v3_shadow_200</item>
+        <item>@color/v3_shadow_300</item>
+        <item>@color/v3_shadow_400</item>
+        <item>@color/v3_shadow_500</item>
+        <item>@color/v3_shadow_600</item>
+        <item>@color/v3_shadow_700</item>
+        <item>@color/v3_shadow_800</item>
+        <item>@color/v3_shadow_900</item>
+    </array>
+    <array name="v3_dark_background_color_array">
+        <item>@color/v3_dark_background_positive_strong</item>
+        <item>@color/v3_dark_background_positive_weak</item>
+        <item>@color/v3_dark_background_notice_strong</item>
+        <item>@color/v3_dark_background_notice_weak</item>
+        <item>@color/v3_dark_background_negative_strong</item>
+        <item>@color/v3_dark_background_negative_weak</item>
+        <item>@color/v3_dark_background_primary_strong</item>
+        <item>@color/v3_dark_background_primary_medium</item>
+        <item>@color/v3_dark_background_primary_weak</item>
+        <item>@color/v3_dark_background_offset1_strong</item>
+        <item>@color/v3_dark_background_offset1_medium</item>
+        <item>@color/v3_dark_background_offset1_weak</item>
+        <item>@color/v3_dark_background_offset2_strong</item>
+        <item>@color/v3_dark_background_offset2_medium</item>
+        <item>@color/v3_dark_background_offset2_weak</item>
+        <item>@color/v3_dark_background_neutral_strong</item>
+        <item>@color/v3_dark_background_neutral_medium</item>
+        <item>@color/v3_dark_background_neutral_weak</item>
+        <item>@color/v3_dark_background_neutral_inverse</item>
+        <item>@color/v3_dark_background_universal_dark</item>
+        <item>@color/v3_dark_background_universal_light</item>
+    </array>
+    <array name="v3_dark_border_color_array">
+        <item>@color/v3_dark_border_neutral_strong</item>
+        <item>@color/v3_dark_border_neutral_medium</item>
+        <item>@color/v3_dark_border_neutral_weak</item>
+        <item>@color/v3_dark_border_neutral_inverse</item>
+        <item>@color/v3_dark_border_positive_strong</item>
+        <item>@color/v3_dark_border_notice_strong</item>
+        <item>@color/v3_dark_border_negative_strong</item>
+        <item>@color/v3_dark_border_primary_strong</item>
+        <item>@color/v3_dark_border_primary_medium</item>
+        <item>@color/v3_dark_border_offset_1_strong</item>
+        <item>@color/v3_dark_border_offset_1_medium</item>
+        <item>@color/v3_dark_border_offset_2_strong</item>
+        <item>@color/v3_dark_border_offset_2_medium</item>
+        <item>@color/v3_dark_border_primary_variant</item>
+    </array>
+    <array name="v3_dark_icon_color_array">
+        <item>@color/v3_dark_icon_neutral_strong</item>
+        <item>@color/v3_dark_icon_neutral_moderate</item>
+        <item>@color/v3_dark_icon_neutral_medium</item>
+        <item>@color/v3_dark_icon_neutral_weak</item>
+        <item>@color/v3_dark_icon_neutral_inverse</item>
+        <item>@color/v3_dark_icon_primary_strong</item>
+        <item>@color/v3_dark_icon_primary_medium</item>
+        <item>@color/v3_dark_icon_positive_strong</item>
+        <item>@color/v3_dark_icon_notice_strong</item>
+        <item>@color/v3_dark_icon_negative_strong</item>
+        <item>@color/v3_dark_icon_universal_dark</item>
+        <item>@color/v3_dark_icon_universal_light</item>
+        <item>@color/v3_dark_icon_primary_variant</item>
+    </array>
+    <array name="v3_dark_overlay_color_array">
+        <item>@color/v3_dark_overlay_strong</item>
+        <item>@color/v3_dark_overlay_weak</item>
+    </array>
+    <array name="v3_dark_pastel_colors">
+        <item>@color/dark_pastel_01_strong</item>
+        <item>@color/dark_pastel_01_weak</item>
+        <item>@color/dark_pastel_02_strong</item>
+        <item>@color/dark_pastel_02_weak</item>
+        <item>@color/dark_pastel_03_strong</item>
+        <item>@color/dark_pastel_03_weak</item>
+        <item>@color/dark_pastel_04_strong</item>
+        <item>@color/dark_pastel_04_weak</item>
+        <item>@color/dark_pastel_05_strong</item>
+        <item>@color/dark_pastel_05_weak</item>
+        <item>@color/dark_pastel_06_strong</item>
+        <item>@color/dark_pastel_06_weak</item>
+        <item>@color/dark_pastel_07_strong</item>
+        <item>@color/dark_pastel_07_weak</item>
+        <item>@color/dark_pastel_08_strong</item>
+        <item>@color/dark_pastel_08_weak</item>
+        <item>@color/dark_pastel_09_strong</item>
+        <item>@color/dark_pastel_09_weak</item>
+        <item>@color/dark_pastel_10_strong</item>
+        <item>@color/dark_pastel_10_weak</item>
+        <item>@color/dark_pastel_11_strong</item>
+        <item>@color/dark_pastel_11_weak</item>
+        <item>@color/dark_pastel_12_strong</item>
+        <item>@color/dark_pastel_12_weak</item>
+    </array>
+    <array name="v3_dark_surface_color_array">
+        <item>@color/v3_dark_surface_1</item>
+        <item>@color/v3_dark_surface_2</item>
+        <item>@color/v3_dark_surface_3</item>
+        <item>@color/v3_dark_surface_4</item>
+    </array>
+    <array name="v3_dark_text_color_array">
+        <item>@color/v3_dark_text_neutral_strong</item>
+        <item>@color/v3_dark_text_neutral_moderate</item>
+        <item>@color/v3_dark_text_neutral_medium</item>
+        <item>@color/v3_dark_text_neutral_weak</item>
+        <item>@color/v3_dark_text_neutral_inverse</item>
+        <item>@color/v3_dark_text_primary_strong</item>
+        <item>@color/v3_dark_text_primary_medium</item>
+        <item>@color/v3_dark_text_positive_strong</item>
+        <item>@color/v3_dark_text_notice_strong</item>
+        <item>@color/v3_dark_text_negative_strong</item>
+        <item>@color/v3_dark_text_universal_dark</item>
+        <item>@color/v3_dark_text_universal_light</item>
+        <item>@color/v3_dark_text_primary_variant</item>
+    </array>
+    <array name="v3_light_background_color_array">
+        <item>@color/v3_light_background_positive_strong</item>
+        <item>@color/v3_light_background_positive_weak</item>
+        <item>@color/v3_light_background_notice_strong</item>
+        <item>@color/v3_light_background_notice_weak</item>
+        <item>@color/v3_light_background_negative_strong</item>
+        <item>@color/v3_light_background_negative_weak</item>
+        <item>@color/v3_light_background_primary_strong</item>
+        <item>@color/v3_light_background_primary_medium</item>
+        <item>@color/v3_light_background_primary_weak</item>
+        <item>@color/v3_light_background_offset1_strong</item>
+        <item>@color/v3_light_background_offset1_medium</item>
+        <item>@color/v3_light_background_offset1_weak</item>
+        <item>@color/v3_light_background_offset2_strong</item>
+        <item>@color/v3_light_background_offset2_medium</item>
+        <item>@color/v3_light_background_offset2_weak</item>
+        <item>@color/v3_light_background_neutral_strong</item>
+        <item>@color/v3_light_background_neutral_medium</item>
+        <item>@color/v3_light_background_neutral_weak</item>
+        <item>@color/v3_light_background_neutral_inverse</item>
+        <item>@color/v3_light_background_universal_dark</item>
+        <item>@color/v3_light_background_universal_light</item>
+    </array>
+    <array name="v3_light_border_color_array">
+        <item>@color/v3_light_border_neutral_strong</item>
+        <item>@color/v3_light_border_neutral_medium</item>
+        <item>@color/v3_light_border_neutral_weak</item>
+        <item>@color/v3_light_border_neutral_inverse</item>
+        <item>@color/v3_light_border_positive_strong</item>
+        <item>@color/v3_light_border_notice_strong</item>
+        <item>@color/v3_light_border_negative_strong</item>
+        <item>@color/v3_light_border_primary_strong</item>
+        <item>@color/v3_light_border_primary_medium</item>
+        <item>@color/v3_light_border_offset_1_strong</item>
+        <item>@color/v3_light_border_offset_1_medium</item>
+        <item>@color/v3_light_border_offset_2_strong</item>
+        <item>@color/v3_light_border_offset_2_medium</item>
+        <item>@color/v3_light_border_primary_variant</item>
+    </array>
+    <array name="v3_light_icon_color_array">
+        <item>@color/v3_light_icon_neutral_strong</item>
+        <item>@color/v3_light_icon_neutral_moderate</item>
+        <item>@color/v3_light_icon_neutral_medium</item>
+        <item>@color/v3_light_icon_neutral_weak</item>
+        <item>@color/v3_light_icon_neutral_inverse</item>
+        <item>@color/v3_light_icon_primary_strong</item>
+        <item>@color/v3_light_icon_primary_medium</item>
+        <item>@color/v3_light_icon_positive_strong</item>
+        <item>@color/v3_light_icon_notice_strong</item>
+        <item>@color/v3_light_icon_negative_strong</item>
+        <item>@color/v3_light_icon_universal_dark</item>
+        <item>@color/v3_light_icon_universal_light</item>
+        <item>@color/v3_light_icon_primary_variant</item>
+    </array>
+    <array name="v3_light_overlay_color_array">
+        <item>@color/v3_light_overlay_strong</item>
+        <item>@color/v3_light_overlay_weak</item>
+    </array>
+    <array name="v3_light_pastel_colors">
+        <item>@color/light_pastel_01_strong</item>
+        <item>@color/light_pastel_01_weak</item>
+        <item>@color/light_pastel_02_strong</item>
+        <item>@color/light_pastel_02_weak</item>
+        <item>@color/light_pastel_03_strong</item>
+        <item>@color/light_pastel_03_weak</item>
+        <item>@color/light_pastel_04_strong</item>
+        <item>@color/light_pastel_04_weak</item>
+        <item>@color/light_pastel_05_strong</item>
+        <item>@color/light_pastel_05_weak</item>
+        <item>@color/light_pastel_06_strong</item>
+        <item>@color/light_pastel_06_weak</item>
+        <item>@color/light_pastel_07_strong</item>
+        <item>@color/light_pastel_07_weak</item>
+        <item>@color/light_pastel_08_strong</item>
+        <item>@color/light_pastel_08_weak</item>
+        <item>@color/light_pastel_09_strong</item>
+        <item>@color/light_pastel_09_weak</item>
+        <item>@color/light_pastel_10_strong</item>
+        <item>@color/light_pastel_10_weak</item>
+        <item>@color/light_pastel_11_strong</item>
+        <item>@color/light_pastel_11_weak</item>
+        <item>@color/light_pastel_12_strong</item>
+        <item>@color/light_pastel_12_weak</item>
+    </array>
+    <array name="v3_light_surface_color_array">
+        <item>@color/v3_light_surface_1</item>
+        <item>@color/v3_light_surface_2</item>
+        <item>@color/v3_light_surface_3</item>
+        <item>@color/v3_light_surface_4</item>
+    </array>
+    <array name="v3_light_text_color_array">
+        <item>@color/v3_light_text_neutral_strong</item>
+        <item>@color/v3_light_text_neutral_moderate</item>
+        <item>@color/v3_light_text_neutral_medium</item>
+        <item>@color/v3_light_text_neutral_weak</item>
+        <item>@color/v3_light_text_neutral_inverse</item>
+        <item>@color/v3_light_text_primary_strong</item>
+        <item>@color/v3_light_text_primary_medium</item>
+        <item>@color/v3_light_text_positive_strong</item>
+        <item>@color/v3_light_text_notice_strong</item>
+        <item>@color/v3_light_text_negative_strong</item>
+        <item>@color/v3_light_text_universal_dark</item>
+        <item>@color/v3_light_text_universal_light</item>
+        <item>@color/v3_light_text_primary_variant</item>
+    </array>
+    <array name="v8_os_money_deducted_messages">
+        <item>@string/v8_os_money_deducted_message_1</item>
+        <item>@string/v8_os_money_deducted_message_2</item>
+        <item>@string/v8_os_money_deducted_message_3</item>
+    </array>
+    <array name="v8_os_money_deducted_messages_emandate">
+        <item>@string/v8_os_money_deducted_message_emandate_1</item>
+        <item>@string/v8_os_money_deducted_message_emandate_2</item>
+        <item>@string/v8_os_money_deducted_message_emandate_3</item>
+    </array>
+    <array name="vivid_color">
+        <item>@color/vivid_teal_light</item>
+        <item>@color/vivid_teal</item>
+        <item>@color/vivid_green</item>
+        <item>@color/vivid_green_light</item>
+        <item>@color/vivid_gold_yellow_light</item>
+        <item>@color/vivid_pink</item>
+        <item>@color/vivid_yellow</item>
+        <item>@color/vivid_gold_yellow</item>
+        <item>@color/vivid_red</item>
+        <item>@color/vivid_maroon</item>
+        <item>@color/vivid_blue</item>
+        <item>@color/vivid_dark_blue</item>
+        <item>@color/vivid_01_strong</item>
+        <item>@color/vivid_01_weak</item>
+        <item>@color/vivid_02_strong</item>
+        <item>@color/vivid_02_weak</item>
+        <item>@color/vivid_03_strong</item>
+        <item>@color/vivid_03_weak</item>
+        <item>@color/vivid_04_strong</item>
+        <item>@color/vivid_05_strong</item>
+        <item>@color/vivid_06_strong</item>
+        <item>@color/vivid_06_weak</item>
+        <item>@color/vivid_07_strong</item>
+        <item>@color/vivid_07_weak</item>
+    </array>
+    <array name="wallet_passbook_allowance_generic_wallet_how_it_works_points">
+        <item>Allowance Wallet balance will be automatically used when you pay with Paytm at elligible merchants</item>
+        <item>In case of insufficient balance in your Allowance wallet, the remainder would be deducted from your Paytm Wallet</item>
+        <item>While paying you will see the combined balance of your wallets that is available for payment at the merchant</item>
+    </array>
+    <array name="wallet_passbook_communication_wallet_how_it_works_points">
+        <item>Communication Wallet balance will be automatically used when you pay with Paytm for recharges, bill payments and DTH</item>
+        <item>In case of insufficient balance in your Fuel wallet, the remainder would be deducted from your Paytm Wallet</item>
+        <item>While paying you will see the combined balance of your wallets that is available for payment at the merchant</item>
+    </array>
+    <array name="wallet_passbook_first_game_wallet_how_it_works_points">
+        <item>Paytm Firstgames.com bonus will be automatically used when you pay with Paytm at PaytmFirstGames.com</item>
+        <item>In case of insufficient balance in your FirstGames bonus wallet, the remainder would be deducted from your Paytm Wallet</item>
+        <item>While paying you will see the combined balance of your wallets that is available for payment at the PaytmFirstGames.com</item>
+        <item>Bonus amounts are priortised for payment on the basis of expiry</item>
+    </array>
+    <array name="wallet_passbook_food_wallet_how_it_works_points">
+        <item>Food Wallet balance will be automatically used when you pay with Paytm at any food merchant</item>
+        <item>In case of insufficient balance in your food wallet, the remainder would be deducted from your Paytm Wallet</item>
+        <item>While paying you will see the combined balance of your wallets that is available for payment at the merchant</item>
+        <item>Selected merchants segregate food and non food items during billing, food wallet balance is applicable only on food items for such merchants</item>
+        <item>In case you have more than 1 food wallet with available balance, the wallet expiring sooner will be prioritised for payment</item>
+    </array>
+    <array name="wallet_passbook_fuel_wallet_how_it_works_points">
+        <item>Fuel Wallet balance will be automatically used when you pay with Paytm at fuel pumps</item>
+        <item>In case of insufficient balance in your Fuel wallet, the remainder would be deducted from your Paytm Wallet</item>
+        <item>While paying you will see the combined balance of your wallets that is available for payment at the fuel pump</item>
+    </array>
+    <array name="wallet_passbook_gift_wallet_how_it_works_points">
+        <item>Gift Wallet balance will be automatically used when you pay with Paytm at any merchant</item>
+        <item>In case of insufficient balance in your Gift wallet, the remainder would be deducted from your Paytm Wallet</item>
+        <item>While paying you will see the combined balance of your wallets that is available for payment at the merchant</item>
+        <item>In case you have more than 1 Gift wallet with available balance, the wallet expiring sooner will be prioritised for payment</item>
+    </array>
+    <array name="wallet_passbook_loyalty_wallet_generic_how_it_works_points">
+        <item>Loyalty Wallet balance will be automatically used when you pay with Paytm at the issuing merchant</item>
+        <item>In case of insufficient balance in your Loaylty wallet, the remainder would be deducted from your Paytm Wallet</item>
+        <item>While paying you will see the combined balance of your wallets that is available for payment at the merchant</item>
+    </array>
+    <array name="wallet_passbook_paytm_coins_know_more_points">
+    </array>
+    <array name="wallet_passbook_saving_account_tabs">
+        <item>All</item>
+        <item>Withdrawals</item>
+        <item>Deposits</item>
+    </array>
+    <array name="wallet_passbook_search_tabs">
+        <item>All</item>
+    </array>
+    <array name="wallet_passbook_tabs">
+        <item>All</item>
+        <item>Paid</item>
+        <item>Received</item>
+        <item>Added</item>
+        <item>On Hold</item>
+    </array>
+    <array name="wallet_passbook_tabs_gift_voucher">
+        <item>All</item>
+        <item>Paid</item>
+        <item>Purchased</item>
+    </array>
+    <array name="wallet_passbook_toll_wallet_how_it_works_points">
+        <item>Your toll wallet needs to maintain a balance of Rs 150</item>
+        <item>Direct debits from your Paytm Wallet</item>
+        <item>Incase of insufficient balance in your Paytm Wallet, payment would be deducted from your Toll wallet.</item>
+    </array>
+</resources>

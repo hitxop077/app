@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:id="@+id/ll_container"
+    android:padding="@dimen/dimen_21dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:animateLayoutChanges="true">
+    <net.one97.storefront.sfbaseviews.SFBaseImageView
+        android:id="@+id/groupImageView"
+        android:layout_width="@dimen/dimen_24dp"
+        android:layout_height="@dimen/dimen_24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <View
+        android:layout_gravity="top"
+        android:id="@+id/dot"
+        android:background="@drawable/circle_red"
+        android:layout_width="@dimen/dimen_8dp"
+        android:layout_height="@dimen/dimen_8dp"
+        app:layout_constraintStart_toEndOf="@+id/groupImageView"
+        app:layout_constraintTop_toTopOf="@+id/groupImageView"/>
+    <TextView
+        android:textSize="@dimen/dimen_14dp"
+        android:textStyle="bold"
+        android:textColor="@color/sf_white"
+        android:ellipsize="end"
+        android:layout_gravity="center"
+        android:id="@+id/tvLabel"
+        android:focusable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxWidth="@dimen/dimen_120dp"
+        android:maxLines="1"
+        android:textAllCaps="false"
+        app:fontFamily="sans-serif"/>
+</LinearLayout>

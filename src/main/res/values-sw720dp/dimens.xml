@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="_10sdp">24dp</dimen>
+    <dimen name="_12sdp">28.8dp</dimen>
+    <dimen name="_1sdp">2.4dp</dimen>
+    <dimen name="_20sdp">48dp</dimen>
+    <dimen name="_24sdp">57.6dp</dimen>
+    <dimen name="_32sdp">76.8dp</dimen>
+    <dimen name="_36sdp">86.4dp</dimen>
+    <dimen name="_3sdp">7.2dp</dimen>
+    <dimen name="_4sdp">9.6dp</dimen>
+    <dimen name="_7ssp">16.8sp</dimen>
+    <dimen name="_8sdp">19.2dp</dimen>
+    <dimen name="mr_dialog_fixed_width_major">50%</dimen>
+    <dimen name="mr_dialog_fixed_width_minor">70%</dimen>
+</resources>

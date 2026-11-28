@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SeekBar xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/custom_seekbar"
+    android:tag="layout/lyt_custom_seekbar_0"
+    android:padding="@dimen/dimen_0dp"
+    android:visibility="visible"
+    android:layout_width="@dimen/dimen_70dp"
+    android:layout_height="wrap_content"
+    android:max="100"
+    android:progress="0"
+    android:progressDrawable="@drawable/sf_seekbar_bg"
+    android:thumb="@drawable/sf_seekbar_thumb"
+    android:thumbOffset="-2dp"
+    android:importantForAccessibility="no"
+    android:splitTrack="false"
+    android:thumbTint="@null"/>

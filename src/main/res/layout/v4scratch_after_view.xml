@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root_v4_scratch_card_item"
+    android:layout_width="@dimen/v4_sc_width"
+    android:layout_height="@dimen/v4_sc_height">
+    <com.google.android.material.card.MaterialCardView
+        android:theme="@style/Theme.MaterialComponents.DayNight"
+        android:id="@+id/cardview_scratch_card_after_rootview"
+        android:focusable="true"
+        android:layout_width="@dimen/v4_sc_width"
+        android:layout_height="@dimen/v4_sc_height"
+        android:importantForAccessibility="no"
+        app:cardBackgroundColor="@color/transparent"
+        app:cardCornerRadius="@dimen/dimen_20dp"
+        app:cardElevation="@dimen/dimen_0dp">
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/v4_after_bg_image"
+            android:layout_width="@dimen/v4_sc_width"
+            android:layout_height="@dimen/v4_sc_height"
+            android:contentDescription="@string/accessibility_v4_after_bg_image"/>
+        <include
+            android:id="@+id/v4_scratch_card_cashback_coins_layout"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            layout="@layout/v4_scratch_card_cashback_coins"/>
+        <include
+            android:id="@+id/v4scratch_card_deal_layout"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            layout="@layout/v4_scratch_card_deal"/>
+        <include
+            android:id="@+id/v4scratch_card_collectible_layout"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            layout="@layout/v4_scratch_card_collectible"/>
+        <include
+            android:id="@+id/v4scratch_card_blnt"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            layout="@layout/v4_scratch_card_blnt"/>
+    </com.google.android.material.card.MaterialCardView>
+</FrameLayout>

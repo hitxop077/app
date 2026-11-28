@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="23dp"
+    android:width="23dp"
+    android:viewportWidth="23"
+    android:viewportHeight="23">
+    <path
+        android:fillColor="#121212"
+        android:pathData="M11.458,22.916C17.786,22.916 22.916,17.786 22.916,11.458C22.916,5.13 17.786,0 11.458,0C5.13,0 0,5.13 0,11.458C0,17.786 5.13,22.916 11.458,22.916Z"/>
+    <path
+        android:fillColor="@drawable/_bank_pps_cash_back_star__0_res_0x7f080019"
+        android:pathData="M1.33,16.099C-1.994,9.482 2.244,1.405 9.549,0.297C13.657,-0.417 18.035,1.463 20.363,4.918C17.15,0.378 10.515,-1.03 5.777,1.875C0.904,4.65 -1.069,11.032 1.33,16.099Z"/>
+    <path
+        android:fillColor="@drawable/_bank_pps_cash_back_star__1_res_0x7f08001a"
+        android:pathData="M21.556,15.574C20.41,18.659 17.73,21.116 14.562,22.008C13.523,22.303 12.404,22.434 11.323,22.402C15.694,22.278 19.761,19.563 21.556,15.574Z"
+        android:strokeAlpha="0.3"
+        android:fillAlpha="0.3"/>
+    <path
+        android:fillColor="@drawable/_bank_pps_cash_back_star__2_res_0x7f08001b"
+        android:pathData="M10.654,4.437C10.85,3.854 11.677,3.854 11.873,4.437L13.179,8.338C13.267,8.597 13.508,8.773 13.782,8.777L17.895,8.813C18.512,8.818 18.766,9.604 18.271,9.971L14.965,12.418C14.744,12.581 14.652,12.867 14.735,13.128L15.971,17.051C16.156,17.639 15.487,18.123 14.987,17.767L11.639,15.38C11.416,15.22 11.116,15.22 10.893,15.38L7.544,17.767C7.042,18.125 6.376,17.639 6.56,17.051L7.797,13.128C7.88,12.867 7.785,12.583 7.567,12.418L4.261,9.971C3.766,9.604 4.022,8.818 4.637,8.813L8.749,8.777C9.024,8.775 9.265,8.599 9.353,8.338L10.659,4.437H10.654Z"/>
+    <path
+        android:fillColor="@drawable/_bank_pps_cash_back_star__3_res_0x7f08001c"
+        android:pathData="M6.061,4.12C7.437,3.144 8.071,1.673 7.476,0.835C6.882,-0.003 5.284,0.11 3.908,1.086C2.532,2.063 1.898,3.534 2.493,4.372C3.087,5.21 4.685,5.097 6.061,4.12Z"
+        android:strokeAlpha="0.8"
+        android:fillAlpha="0.8"/>
+</vector>

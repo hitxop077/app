@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/pendingItemRootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="40dp">
+    <com.airbnb.lottie.LottieAnimationView
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/pendingPointLottie"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:adjustViewBounds="true"
+        android:layout_alignParentBottom="true"
+        android:contentDescription="@string/accessibility_pendingpointlottie"
+        app:amount="5"
+        app:animationDirectionbundle="left"
+        app:circleSize="15"
+        app:duration="@android:integer/config_mediumAnimTime"
+        app:endColor="@color/light_blue_A400"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:startColor="@color/light_blue_A700"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

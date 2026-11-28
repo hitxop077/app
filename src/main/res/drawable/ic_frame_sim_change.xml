@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="64dp"
+    android:width="82dp"
+    android:viewportWidth="82"
+    android:viewportHeight="64">
+    <group>
+        <clip-path android:pathData="M0,0H81.454V64H0z"/>
+        <path
+            android:fillColor="#f27b6b"
+            android:pathData="M38.659,38.53L27.28,27.668V1.293h52.88v37.236H38.66z"/>
+        <path
+            android:fillColor="#fff0ca"
+            android:pathData="M71.24,9.697v20.557c0,0.905 -0.775,1.552 -1.551,1.552H51.976c-0.905,0 -1.552,-0.776 -1.552,-1.552V9.697c0,-0.906 0.776,-1.552 1.552,-1.552h17.713c0.776,-0.13 1.552,0.646 1.552,1.552z"
+            android:strokeColor="#ff8f29"
+            android:strokeWidth="1.293"/>
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M71.24,9.697v20.557c0,0.905 -0.775,1.552 -1.551,1.552H51.976c-0.905,0 -1.552,-0.776 -1.552,-1.552V9.697c0,-0.906 0.776,-1.552 1.552,-1.552h17.713c0.776,-0.13 1.552,0.646 1.552,1.552z"
+            android:strokeColor="#9b3c32"
+            android:strokeWidth="1.293"/>
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M50.295,23.531h8.016"
+            android:strokeColor="#ff8f29"
+            android:strokeWidth="0.97"/>
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M50.295,16.68h7.24M57.535,8.016v15.256M64.517,31.805V8.015M64.517,23.273h6.724M64.517,16.55h6.724"
+            android:strokeColor="#9b3c32"
+            android:strokeWidth="1.293"/>
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M38.659,38.53L27.28,27.668V1.293h52.88v37.236H38.66z"
+            android:strokeColor="#07448e"
+            android:strokeWidth="2.586"/>
+        <path
+            android:fillColor="#ffcf36"
+            android:pathData="M13.834,62.708L1.293,50.813V21.98h57.923v40.728H13.834z"/>
+        <path
+            android:fillColor="#fff0ca"
+            android:pathData="M49.52,31.16v22.497c0,0.905 -0.777,1.68 -1.682,1.68H28.444c-0.905,0 -1.68,-0.775 -1.68,-1.68V31.16c0,-0.905 0.775,-1.681 1.68,-1.681h19.394c0.905,-0.13 1.681,0.646 1.681,1.68z"
+            android:strokeColor="#ff8f29"
+            android:strokeWidth="1.293"/>
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M49.52,31.16v22.497c0,0.905 -0.777,1.68 -1.682,1.68H28.444c-0.905,0 -1.68,-0.775 -1.68,-1.68V31.16c0,-0.905 0.775,-1.681 1.68,-1.681h19.394c0.905,-0.13 1.681,0.646 1.681,1.68zM26.376,46.287h8.662M26.634,38.787h7.887M34.521,29.348v16.678M42.15,55.465V29.348M42.15,46.027h7.37M42.15,38.658h7.37"
+            android:strokeColor="#ff8f29"
+            android:strokeWidth="1.293"/>
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M13.834,62.708L1.293,50.813V21.98h57.923v40.728H13.834z"
+            android:strokeColor="#07448e"
+            android:strokeWidth="2.586"/>
+        <path
+            android:fillColor="#07448e"
+            android:pathData="M6.853,16.678c0,-0.388 1.034,-8.275 10.73,-10.602l0.647,2.457c-8.016,1.94 -11.377,7.887 -11.377,8.145z"/>
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M13.576,4.008l5.947,2.327 -2.068,5.818"
+            android:strokeColor="#07448e"
+            android:strokeWidth="2.586"/>
+        <path
+            android:fillColor="#07448e"
+            android:pathData="M78.48,42.02c0,0.387 -1.034,8.274 -10.73,10.602l-0.647,-2.457c7.887,-1.94 11.378,-7.887 11.378,-8.145z"/>
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M71.758,54.562l-5.948,-2.198 1.94,-5.948"
+            android:strokeColor="#07448e"
+            android:strokeWidth="2.586"/>
+    </group>
+</vector>

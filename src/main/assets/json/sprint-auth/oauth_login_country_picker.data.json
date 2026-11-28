@@ -1,0 +1,10 @@
+{
+  "dataSchemaVersion": 1,
+  "picker": {
+    "selectCountryTitle": "i18n:lbl_a11y_select_country||Select Country",
+    "searchPlaceholder": "i18n:hint_search_country||Search country",
+    "closeA11y": "i18n:lbl_a11y_close||Close",
+    "emptyResultsLabel": "i18n:lbl_country_code_not_found||Country code not found",
+    "needHelpLabel": "i18n:lbl_need_help||Need Help?"
+  }
+}

@@ -1,0 +1,7 @@
+package ksex6;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes.dex */
+public interface MY3jR {
+    long eszJ2B0a();
+}

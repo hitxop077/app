@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootLayout"
+    android:paddingTop="@dimen/dimen_200dp"
+    android:clickable="false"
+    android:clipChildren="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:id="@+id/empty_card_container"
+        android:layout_width="310dp"
+        android:layout_height="545dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="parent"/>
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/loadScratchConfetii"
+        android:visibility="visible"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dimen_355dp"
+        android:translationY="@dimen/dimen_72dp"
+        android:importantForAccessibility="no"
+        android:layout_marginStart="@dimen/dimen_32dp"
+        android:layout_marginEnd="@dimen/dimen_32dp"
+        app:layout_constraintBottom_toBottomOf="@+id/rootLayout"
+        app:layout_constraintLeft_toLeftOf="@+id/rootLayout"
+        app:layout_constraintRight_toRightOf="@+id/rootLayout"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,75 @@
+{
+  "page_id": 59968,
+  "page_name": "mt-to-mobile-fullscreen",
+  "context": {
+    "user": {
+      "user_stage": "ALL_UPSELL",
+      "i_user": false
+    },
+    "request_id": "d9e41979-eff0-4bb5-8e37-72fcd8f04615-07042214",
+    "serv_by": "j21"
+  },
+  "paytm_logo_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/paytm_logo.png",
+  "page": [
+    {
+      "id": 352154,
+      "views": [
+        {
+          "id": 352154,
+          "type": "custom",
+          "title": "Suggestions",
+          "items": [],
+          "properties": {
+            "custom_type": "suggestion",
+            "vertical_properties": {
+              "limit": 8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 345967,
+      "views": [
+        {
+          "id": 345967,
+          "type": "custom",
+          "title": "Recent Payments",
+          "items": [],
+          "properties": {
+            "custom_type": "recent",
+            "vertical_properties": {
+              "limit": 10,
+              "custom_types": "p2p::user,p2p::merchant,p2c::vpa,p2bk::bank,p2c::vpam,p2c::store"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 345968,
+      "views": [
+        {
+          "id": 345968,
+          "type": "custom",
+          "title": "Contacts",
+          "items": [],
+          "properties": {
+            "custom_type": "contact",
+            "vertical_properties": {
+              "limit": 10
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "footer_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/footer1.png",
+  "placeholder_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/placeholder.png",
+  "ga_key": "/h/mt-to-mobile-fullscreen-clpid-59968",
+  "entity_type": "category",
+  "ga_category": "UPI",
+  "vertical_name": "UPI",
+  "layout": {},
+  "metadata": {}
+}

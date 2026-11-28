@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:id="@+id/llMandateItemRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginBottom="@dimen/dimen_10dp"
+    android:weightSum="5">
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/subscription"
+        android:layout_weight="3.5"
+        style="?attr/paytmTextAppearanceBody"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/llValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.5"
+        android:paddingStart="@dimen/_4sdp"
+        android:paddingEnd="@dimen/_4sdp">
+        <TextView
+            android:id="@+id/tvValue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="?attr/paytmTextAppearanceBodySemiBold"/>
+        <TextView
+            android:id="@+id/tvSubText"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="?attr/paytmTextAppearanceSubTextSemiBold"/>
+    </LinearLayout>
+</LinearLayout>

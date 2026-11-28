@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.paytmbank.ppssdk.widget.BankPPSMinimalisticPrimaryCardView
+        android:id="@+id/minimilisticCv"
+        android:background="@drawable/bank_mt_pps_grey_rounded_bg_stroked"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dimen_16dp"
+        android:layout_marginTop="@dimen/dimen_8dp"
+        android:layout_marginRight="@dimen/dimen_16dp"
+        android:layout_marginHorizontal="@dimen/dimen_16dp"
+        app:cardCornerRadius="@dimen/bank_pps_dimen_12dp"
+        app:cardElevation="@dimen/bank_pps_dimen_0dp"
+        app:layout_constraintEnd_toEndOf="@+id/endGl"
+        app:layout_constraintStart_toStartOf="@+id/startGl"
+        app:layout_constraintTop_toTopOf="parent"/>
+</FrameLayout>

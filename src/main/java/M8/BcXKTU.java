@@ -1,0 +1,57 @@
+package M8;
+
+import com.paytmbank.ppssdk.model.BankPPPSMetaInfo;
+import java.util.List;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function4;
+import kotlin.jvm.internal.Lambda;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes10.dex */
+public final class BcXKTU extends Lambda implements Function4 {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final /* synthetic */ List f259a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final /* synthetic */ FgkUs1 f260b;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public BcXKTU(List list, FgkUs1 fgkUs1) {
+        super(4);
+        this.f259a = list;
+        this.f260b = fgkUs1;
+    }
+
+    @Override // kotlin.jvm.functions.Function4
+    public final Object invoke(Object obj, Object obj2, Object obj3, Object obj4) {
+        int i10;
+        androidx.compose.foundation.lazy.RFQ3AA8 rfq3aa8 = (androidx.compose.foundation.lazy.RFQ3AA8) obj;
+        int iIntValue = ((Number) obj2).intValue();
+        androidx.compose.runtime.SFMiYa sFMiYa = (androidx.compose.runtime.SFMiYa) obj3;
+        int iIntValue2 = ((Number) obj4).intValue();
+        if ((iIntValue2 & 6) == 0) {
+            i10 = (sFMiYa.mTWLV(rfq3aa8) ? 4 : 2) | iIntValue2;
+        } else {
+            i10 = iIntValue2;
+        }
+        if ((iIntValue2 & 48) == 0) {
+            i10 |= sFMiYa.n84TFkA9(iIntValue) ? 32 : 16;
+        }
+        if ((i10 & 147) == 146 && sFMiYa.aXYSYCVY()) {
+            sFMiYa.qLLw0g();
+        } else {
+            if (androidx.compose.runtime.Gyx10a.d3penA()) {
+                androidx.compose.runtime.Gyx10a.rrOpSI(-632812321, i10, -1, "androidx.compose.foundation.lazy.items.<anonymous> (LazyDsl.kt:152)");
+            }
+            BankPPPSMetaInfo bankPPPSMetaInfo = (BankPPPSMetaInfo) this.f259a.get(iIntValue);
+            sFMiYa.rJCQt16(1032849029);
+            CpUzy.osx7Pl0E(bankPPPSMetaInfo, this.f260b, sFMiYa, 0);
+            sFMiYa.uYRSwDm();
+            if (androidx.compose.runtime.Gyx10a.d3penA()) {
+                androidx.compose.runtime.Gyx10a.m7KrVcu();
+            }
+        }
+        return Unit.INSTANCE;
+    }
+}

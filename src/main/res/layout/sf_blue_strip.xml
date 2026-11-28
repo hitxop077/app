@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/acc_blue_strip"
+    android:tag="layout/sf_blue_strip_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/dimen_68dp"
+    android:contentDescription="@string/paytm_footer"
+    android:screenReaderFocusable="true">
+    <View
+        android:id="@+id/view"
+        android:background="@color/sf_footer_top_color"
+        android:focusable="false"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dimen_6dp"/>
+    <View
+        android:id="@+id/view1"
+        android:background="@color/sf_footer_bottom_color"
+        android:focusable="false"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dimen_6dp"/>
+</LinearLayout>

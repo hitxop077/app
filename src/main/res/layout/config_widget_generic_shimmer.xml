@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.one97.paytm.common.views.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/shimmer_parent"
+    android:background="@color/sf_new_white"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dimen_200dp">
+    <net.one97.storefront.sfbaseviews.SFBaseImageView
+        android:id="@+id/shimmer_imageview"
+        android:background="@drawable/generic_shimmer"
+        android:visibility="visible"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dimen_200dp"
+        android:scaleType="centerCrop"/>
+</net.one97.paytm.common.views.ShimmerFrameLayout>

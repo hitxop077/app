@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:jarvis="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="0x7f0813d5"
+        android:textColorHint="@android:color/black"
+        android:id="@+id/action_savingacc_help"
+        android:visible="false"
+        android:title="@string/wallet_passbook_help"
+        jarvis:showAsAction="collapseActionView|always"/>
+    <item
+        android:icon="0x7f0813d5"
+        android:textColorHint="@android:color/black"
+        android:id="@+id/action_how_it_works_bs_info"
+        android:visible="false"
+        android:title="@string/wallet_passbook_help"
+        jarvis:showAsAction="collapseActionView|always"/>
+    <item
+        android:icon="@drawable/wallet_ic_action_search"
+        android:textColorHint="@android:color/black"
+        android:id="@+id/action_passbook_search"
+        android:title="@string/wallet_passbook_search"
+        jarvis:actionViewClass="androidx.appcompat.widget.SearchView"
+        jarvis:showAsAction="collapseActionView|always"/>
+    <item
+        android:icon="@drawable/wallet_ic_action_search"
+        android:textColorHint="@android:color/black"
+        android:id="@+id/action_passbook_search_new"
+        android:visible="false"
+        android:title="@string/wallet_passbook_search"
+        jarvis:showAsAction="collapseActionView|always"/>
+</menu>

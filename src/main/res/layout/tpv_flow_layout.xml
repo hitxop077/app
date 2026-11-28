@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/tpv_banner_rounded_bg"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:backgroundTint="?attr/backgroundNoticeWeak"
+    android:clipToOutline="true">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <ImageView
+            android:id="@+id/iv_tpv_information_yellow"
+            android:layout_width="@dimen/dimen_18dp"
+            android:layout_height="@dimen/dimen_18dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginStart="@dimen/dimen_10dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/ic_information_yellow"/>
+        <TextView
+            android:textSize="15dp"
+            android:textStyle="bold"
+            android:textColor="?attr/textNeutralStrong"
+            android:id="@+id/tv_important_bold_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Important"
+            android:layout_marginStart="@dimen/dimen_38dp"
+            app:layout_constraintStart_toStartOf="parent"/>
+        <TextView
+            android:textColor="?attr/textNeutralStrong"
+            android:id="@+id/tv_please_ensure_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="To complete the payment please ensure you are only paying using your a/c"
+            android:lineSpacingExtra="2sp"
+            android:layout_marginStart="@dimen/dimen_38dp"
+            app:layout_constraintStart_toStartOf="@+id/tv_important_bold_text"
+            app:layout_constraintTop_toBottomOf="@+id/tv_important_bold_text"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

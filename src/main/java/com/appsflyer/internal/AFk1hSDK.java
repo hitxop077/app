@@ -1,0 +1,7 @@
+package com.appsflyer.internal;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes.dex */
+public final class AFk1hSDK {
+    public int getCurrencyIso4217Code;
+}

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:background="#11101010"
+    android:paddingLeft="@dimen/dimen_16dp"
+    android:paddingTop="@dimen/dimen_8dp"
+    android:paddingRight="@dimen/dimen_16dp"
+    android:paddingBottom="@dimen/dimen_8dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/dimen_16dp"
+    android:paddingVertical="@dimen/dimen_8dp">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/dimen_14sp"
+        android:textStyle="bold"
+        android:textColor="@color/color_101010"
+        android:id="@+id/tv_mt_header"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/p2p_mt_recent_saved_ac_new"
+        android:includeFontPadding="false"
+        android:layout_weight="1"
+        android:lineSpacingExtra="@dimen/dimen_2sp"
+        android:fontFamily="@string/font_family_roboto_regular"
+        android:letterSpacing="0.07"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <TextView
+        android:textSize="@dimen/dimen_12sp"
+        android:textColor="#00b8f5"
+        android:id="@+id/showAccDetailTv"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@string/font_family_roboto_medium"
+        android:layout_marginStart="@dimen/dimen_16dp"/>
+</LinearLayout>

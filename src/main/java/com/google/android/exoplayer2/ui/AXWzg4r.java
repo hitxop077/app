@@ -1,0 +1,49 @@
+package com.google.android.exoplayer2.ui;
+
+/* JADX INFO: loaded from: classes8.dex */
+public abstract class AXWzg4r {
+    public static final int ExoMediaButton = 2132083194;
+    public static final int ExoMediaButton_FastForward = 2132083195;
+    public static final int ExoMediaButton_Next = 2132083196;
+    public static final int ExoMediaButton_Pause = 2132083197;
+    public static final int ExoMediaButton_Play = 2132083198;
+    public static final int ExoMediaButton_Previous = 2132083199;
+    public static final int ExoMediaButton_Rewind = 2132083200;
+    public static final int ExoMediaButton_VR = 2132083201;
+    public static final int ExoStyledControls = 2132083202;
+    public static final int ExoStyledControls_Button = 2132083203;
+    public static final int ExoStyledControls_Button_Bottom = 2132083204;
+    public static final int ExoStyledControls_Button_Bottom_AudioTrack = 2132083205;
+    public static final int ExoStyledControls_Button_Bottom_CC = 2132083206;
+    public static final int ExoStyledControls_Button_Bottom_FullScreen = 2132083207;
+    public static final int ExoStyledControls_Button_Bottom_OverflowHide = 2132083208;
+    public static final int ExoStyledControls_Button_Bottom_OverflowShow = 2132083209;
+    public static final int ExoStyledControls_Button_Bottom_PlaybackSpeed = 2132083210;
+    public static final int ExoStyledControls_Button_Bottom_RepeatToggle = 2132083211;
+    public static final int ExoStyledControls_Button_Bottom_Settings = 2132083212;
+    public static final int ExoStyledControls_Button_Bottom_Shuffle = 2132083213;
+    public static final int ExoStyledControls_Button_Bottom_VR = 2132083214;
+    public static final int ExoStyledControls_Button_Center = 2132083215;
+    public static final int ExoStyledControls_Button_Center_FfwdWithAmount = 2132083216;
+    public static final int ExoStyledControls_Button_Center_Next = 2132083217;
+    public static final int ExoStyledControls_Button_Center_PlayPause = 2132083218;
+    public static final int ExoStyledControls_Button_Center_Previous = 2132083219;
+    public static final int ExoStyledControls_Button_Center_RewWithAmount = 2132083220;
+    public static final int ExoStyledControls_TimeBar = 2132083221;
+    public static final int ExoStyledControls_TimeText = 2132083222;
+    public static final int ExoStyledControls_TimeText_Duration = 2132083223;
+    public static final int ExoStyledControls_TimeText_Position = 2132083224;
+    public static final int ExoStyledControls_TimeText_Separator = 2132083225;
+    public static final int TextAppearance_Compat_Notification = 2132083669;
+    public static final int TextAppearance_Compat_Notification_Info = 2132083670;
+    public static final int TextAppearance_Compat_Notification_Info_Media = 2132083671;
+    public static final int TextAppearance_Compat_Notification_Line2 = 2132083672;
+    public static final int TextAppearance_Compat_Notification_Line2_Media = 2132083673;
+    public static final int TextAppearance_Compat_Notification_Media = 2132083674;
+    public static final int TextAppearance_Compat_Notification_Time = 2132083675;
+    public static final int TextAppearance_Compat_Notification_Time_Media = 2132083676;
+    public static final int TextAppearance_Compat_Notification_Title = 2132083677;
+    public static final int TextAppearance_Compat_Notification_Title_Media = 2132083678;
+    public static final int Widget_Compat_NotificationActionContainer = 2132084237;
+    public static final int Widget_Compat_NotificationActionText = 2132084238;
+}

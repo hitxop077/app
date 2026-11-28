@@ -1,0 +1,9 @@
+package org.chromium.support_lib_boundary;
+
+import java.lang.reflect.InvocationHandler;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes5.dex */
+public interface WebViewStartUpCallbackBoundaryInterface {
+    void onSuccess(InvocationHandler invocationHandler);
+}

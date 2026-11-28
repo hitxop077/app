@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/overflowMenuCard"
+        android:background="?attr/backgroundNeutralInverse"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/anchor_height"
+        android:layout_marginBottom="@dimen/anchor_height"
+        app:cardCornerRadius="@dimen/dimen_08">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/overflowMenuRecyclerView"
+            android:paddingTop="@dimen/dimen_08"
+            android:paddingBottom="@dimen/dimen_08"
+            android:scrollbars="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"/>
+        <include
+            android:visibility="gone"
+            layout="@layout/paytm_popup_view"/>
+    </com.google.android.material.card.MaterialCardView>
+    <net.one97.paytm.design.element.util.OverflowMenuAnchor
+        android:id="@+id/overflowMenuAnchor"
+        android:layout_width="@dimen/anchor_width"
+        android:layout_height="@dimen/anchor_height"
+        app:anchorColor="?attr/backgroundNeutralInverse"/>
+</merge>

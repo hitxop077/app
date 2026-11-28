@@ -1,0 +1,58 @@
+{
+  "experiments": [
+    {
+      "experimentID": "fallback",
+      "targetCount": 8,
+      "queryRules": [
+        {
+          "ruleID": "pinned-chats-0",
+          "verticalID": "chat",
+          "source": "sendmoney_suggestion",
+          "weight": 2000,
+          "limit": 5,
+          "isPinned": true,
+          "shouldFetchLastMessage": false,
+          "customType": [
+            "p2c::self_transfer",
+            "p2c::vpa",
+            "p2bk::bank",
+            "p2p::user",
+            "p2p::merchant",
+            "p2c::vpam",
+            "p2c::store"
+          ]
+        },
+        {
+          "ruleID": "recent-p2p-chats-0",
+          "verticalID": "chat",
+          "source": "sendmoney_suggestion",
+          "weight": 1700,
+          "limit": 12,
+          "customType": [
+            "p2c::self_transfer",
+            "p2c::vpa",
+            "p2bk::bank",
+            "p2p::user",
+            "p2p::merchant"
+          ]
+        },
+        {
+          "ruleID": "fav-contacts-0",
+          "verticalID": "coms",
+          "source": "sendmoney_contacts",
+          "weight": 1500,
+          "limit": 5,
+          "contactQuery": "[{ \"isFavourites\": \"true\", \"comsExpression\": { \"Not\": { \"Col_0\": 1 }, \"And\": { \"Col_0\": 2 }, \"Or\": { \"Col_0\": 0 } }, \"tag\": \"isfav\" }]"
+        },
+        {
+          "ruleID": "hasprofilepicture-contacts-0",
+          "verticalID": "coms",
+          "source": "sendmoney_contacts",
+          "weight": 1300,
+          "limit": 5,
+          "contactQuery": "[{ \"hasProfilePic\": \"true\", \"comsExpression\": { \"Not\": { \"Col_0\": 1 }, \"And\": { \"Col_0\": 2 }, \"Or\": { \"Col_0\": 0 } }, \"tag\": \"isprofilepicpresent\" }]"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:id="@+id/acc_ll_child"
+    android:tag="layout/item_static_combo_nx3_0"
+    android:background="@drawable/sf_smart_button_background"
+    android:paddingLeft="@dimen/dimen_12dp"
+    android:paddingTop="@dimen/dimen_8dp"
+    android:paddingRight="@dimen/dimen_12dp"
+    android:paddingBottom="@dimen/dimen_8dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:foreground="@drawable/sf_item_list_ripple"
+    android:paddingHorizontal="@dimen/dimen_12dp"
+    android:paddingVertical="@dimen/dimen_8dp"
+    android:screenReaderFocusable="true">
+    <net.one97.storefront.sfbaseviews.SFBaseImageView
+        android:id="@+id/ivImg"
+        android:tag="binding_1"
+        android:focusable="false"
+        android:layout_width="@dimen/dimen_30dp"
+        android:layout_height="@dimen/dimen_30dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <net.one97.storefront.customviews.SFRobotoTextView
+        android:textSize="@dimen/dimen_12dp"
+        android:ellipsize="end"
+        android:id="@+id/tv_name"
+        android:tag="binding_2"
+        android:focusable="false"
+        android:layout_width="@dimen/dimen_0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:layout_marginStart="@dimen/dimen_12dp"
+        app:fontFamily="sans-serif-medium"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/ivImg"
+        app:layout_constraintTop_toTopOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

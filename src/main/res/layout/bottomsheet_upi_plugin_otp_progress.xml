@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="start"
+    android:orientation="vertical"
+    android:background="?attr/surface1"
+    android:paddingLeft="@dimen/dimen_10dp"
+    android:paddingTop="@dimen/dimen_25dp"
+    android:paddingBottom="@dimen/dimen_50dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <include
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        layout="@layout/layout_upi_plugin_custom_polling_small_progress"/>
+    <net.one97.paytm.pluginupi.common.widget.UpiPluginRoboTextView
+        android:textSize="@dimen/dimen_18sp"
+        android:textStyle="bold"
+        android:textColor="?attr/textNeutralStrong"
+        android:id="@+id/tv_otp_waiting"
+        android:paddingLeft="15dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_5dp"
+        android:layout_marginBottom="@dimen/dimen_20dp"
+        android:text="@string/your_bank_is_sending_otp"
+        android:fontFamily="sans-serif"/>
+</LinearLayout>

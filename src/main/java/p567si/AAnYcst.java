@@ -1,0 +1,9 @@
+package p567si;
+
+import kotlin.coroutines.Continuation;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes11.dex */
+public interface AAnYcst {
+    Object eszJ2B0a(String str, String str2, Continuation continuation);
+}

@@ -1,0 +1,50 @@
+package S0;
+
+/* JADX INFO: loaded from: classes8.dex */
+public abstract class O5Z56VT6 {
+    public static final int app_picker_list_item_icon = 2131362423;
+    public static final int app_picker_list_item_label = 2131362424;
+    public static final int barcode_image_view = 2131362640;
+    public static final int bookmark_title = 2131362742;
+    public static final int bookmark_url = 2131362743;
+    public static final int contents_supplement_text_view = 2131363730;
+    public static final int contents_text_view = 2131363731;
+    public static final int decode = 2131363983;
+    public static final int decode_failed = 2131363984;
+    public static final int decode_succeeded = 2131363985;
+    public static final int format_text_view = 2131364889;
+    public static final int help_contents = 2131365286;
+    public static final int history_detail = 2131365307;
+    public static final int history_title = 2131365308;
+    public static final int image_view = 2131365538;
+    public static final int launch_product_query = 2131366522;
+    public static final int menu_encode = 2131367325;
+    public static final int menu_help = 2131367326;
+    public static final int menu_history_clear_text = 2131367327;
+    public static final int menu_history_send = 2131367328;
+    public static final int menu_share = 2131367334;
+    public static final int meta_text_view = 2131367374;
+    public static final int meta_text_view_label = 2131367375;
+    public static final int page_number_view = 2131368063;
+    public static final int preview_view = 2131368566;
+    public static final int qr_header_close_menu = 2131368822;
+    public static final int qr_header_flash_icon = 2131368823;
+    public static final int query_button = 2131368839;
+    public static final int query_text_view = 2131368840;
+    public static final int quit = 2131368846;
+    public static final int restart_preview = 2131369188;
+    public static final int result_button_view = 2131369189;
+    public static final int result_list_view = 2131369190;
+    public static final int result_view = 2131369191;
+    public static final int return_scan_result = 2131369206;
+    public static final int share_app_button = 2131369911;
+    public static final int share_bookmark_button = 2131369913;
+    public static final int share_clipboard_button = 2131369914;
+    public static final int share_contact_button = 2131369915;
+    public static final int share_text_view = 2131369918;
+    public static final int snippet_view = 2131370152;
+    public static final int status_view = 2131370271;
+    public static final int time_text_view = 2131370682;
+    public static final int type_text_view = 2131372810;
+    public static final int viewfinder_view = 2131373249;
+}

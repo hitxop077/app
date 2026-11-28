@@ -1,0 +1,603 @@
+{
+  "layoutSchemaVersion": 8,
+  "chrome": {
+    "pageBackground": "token:background.surface4"
+  },
+  "column": {
+    "id": "oauth_login_root",
+    "modifier": {
+      "base": {
+        "fillMaxSize": true,
+        "background": "token:background.surface4"
+      }
+    },
+    "children": [
+      {
+        "column": {
+          "modifier": {
+            "base": {
+              "fillMaxWidth": true,
+              "fillMaxSize": true,
+              "padding": {
+                "horizontal": 16,
+                "top": 16,
+                "bottom": 16
+              }
+            }
+          },
+          "spacing": 0,
+          "children": [
+            {
+              "row": {
+                "id": "oauth_login_chrome",
+                "verticalAlignment": "center",
+                "spacing": 8,
+                "modifier": {
+                  "base": {
+                    "fillMaxWidth": true,
+                    "margin": {
+                      "bottom": 16
+                    }
+                  }
+                },
+                "children": [
+                  {
+                    "image": {
+                      "id": "oauth_login_logo",
+                      "asset": "oauth_login_paytm_logo",
+                      "contentScale": "fit",
+                      "modifier": {
+                        "base": {
+                          "width": 77,
+                          "height": 24
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "oauthLoginH5WarmupHost": {
+                      "id": "oauth_login_h5_warmup_host",
+                      "scope": "local",
+                      "modifier": {
+                        "base": {
+                          "width": 1,
+                          "height": 1
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "box": {
+                      "modifier": {
+                        "base": {
+                          "weight": 1
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "oauthLoginLanguageChip": {
+                      "id": "oauth_login_language_chip",
+                      "scope": "local",
+                      "label": "{{state.languageLabel}}",
+                      "labelColor": "token:text.neutralStrong",
+                      "chipBackground": "token:background.surface1",
+                      "fontFamily": "roboto",
+                      "fontWeight": "semibold",
+                      "fontSize": "12",
+                      "lineHeight": "16",
+                      "eventActions": {
+                        "onClick": [
+                          {
+                            "type": "customSprintAction",
+                            "params": {
+                              "delegate": "oauthLogin",
+                              "delegateScope": "local",
+                              "method": "changeLanguage"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "row": {
+                      "id": "oauth_login_skip_chip",
+                      "verticalAlignment": "center",
+                      "modifier": {
+                        "base": {
+                          "height": 32,
+                          "background": "token:background.surface1",
+                          "cornerRadius": 16,
+                          "padding": {
+                            "horizontal": 16
+                          }
+                        }
+                      },
+                      "eventActions": {
+                        "onClick": [
+                          {
+                            "type": "customSprintAction",
+                            "params": {
+                              "delegate": "oauthLogin",
+                              "delegateScope": "local",
+                              "method": "skip"
+                            }
+                          }
+                        ]
+                      },
+                      "children": [
+                        {
+                          "text": {
+                            "id": "oauth_login_skip",
+                            "content": "{{$.chrome.skipLabel}}",
+                            "font": {
+                              "family": "roboto",
+                              "style": "normal",
+                              "size": 12,
+                              "lineHeight": 16,
+                              "weight": "semibold",
+                              "letterSpacing": 0
+                            },
+                            "color": "token:text.neutralStrong"
+                          }
+                        }
+                      ],
+                      "visibility": {
+                        "condition": "{{state.showSkip}} == 'true'"
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "column": {
+                "id": "oauth_login_card",
+                "spacing": 0,
+                "modifier": {
+                  "base": {
+                    "fillMaxWidth": true,
+                    "weight": 1,
+                    "margin": {
+                      "top": 40
+                    }
+                  }
+                },
+                "children": [
+                  {
+                    "text": {
+                      "id": "oauth_login_title",
+                      "visibility": {
+                        "condition": "{{state.showTitle}} == 'true'"
+                      },
+                      "content": "{{$.card.title}}",
+                      "font": {
+                        "family": "roboto",
+                        "style": "normal",
+                        "size": 20,
+                        "lineHeight": 24,
+                        "weight": "bold",
+                        "letterSpacing": 0
+                      },
+                      "color": "token:text.neutralStrong",
+                      "modifier": {
+                        "base": {
+                          "fillMaxWidth": true,
+                          "padding": {
+                            "top": 10,
+                            "bottom": 15
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "oauthLoginMobileField": {
+                      "id": "oauth_login_mobile",
+                      "scope": "local",
+                      "placeholder": "{{$.card.mobilePlaceholder}}",
+                      "fieldFontFamily": "roboto",
+                      "fieldFontWeight": "medium",
+                      "fieldFontSize": 20,
+                      "fieldLineHeight": 24,
+                      "fieldLetterSpacing": 0.35,
+                      "fieldTextColor": "token:text.neutralStrong",
+                      "fieldPlaceholderColor": "token:text.neutralMedium",
+                      "modifier": {
+                        "base": {
+                          "fillMaxWidth": true,
+                          "margin": {
+                            "bottom": 16
+                          }
+                        }
+                      },
+                      "eventActions": {
+                        "onValueChange": [
+                          {
+                            "type": "customSprintAction",
+                            "params": {
+                              "delegate": "oauthLogin",
+                              "delegateScope": "local",
+                              "method": "mobileChanged"
+                            }
+                          }
+                        ],
+                        "onSubmit": [
+                          {
+                            "type": "customSprintAction",
+                            "params": {
+                              "delegate": "oauthLogin",
+                              "delegateScope": "local",
+                              "method": "proceed"
+                            }
+                          }
+                        ],
+                        "onClick": [
+                          {
+                            "type": "openSprintBottomSheet",
+                            "layoutUrl": "sprint-auth/oauth_login_country_picker.layout.json",
+                            "dataUrl": "sprint-auth/oauth_login_country_picker.data.json",
+                            "layoutType": "localjson",
+                            "dataType": "localjson",
+                            "layoutCacheTag": "ocp_l",
+                            "dataCacheTag": "ocp_d",
+                            "title": "",
+                            "resultKey": "countryPickerResult",
+                            "params": {
+                              "params": {
+                                "screen": "oauth_login_country_picker",
+                                "sheet_corner_radius": "16"
+                              }
+                            },
+                            "condition": "{{state.showCountryPicker}} == 'true'"
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "oauth_login_mobile_error",
+                      "visibility": {
+                        "condition": "{{state.showMobileError}} == 'true'"
+                      },
+                      "content": "{{state.mobileErrorMessage}}",
+                      "font": {
+                        "family": "roboto",
+                        "style": "normal",
+                        "size": 12,
+                        "lineHeight": 20,
+                        "weight": "regular",
+                        "letterSpacing": 0
+                      },
+                      "color": "token:border.negativeStrong",
+                      "modifier": {
+                        "base": {
+                          "fillMaxWidth": true,
+                          "padding": {
+                            "top": 4
+                          }
+                        }
+                      },
+                      "accessibility": {
+                        "liveRegion": "polite",
+                        "contentDescription": "{{state.mobileErrorMessage}}"
+                      }
+                    }
+                  },
+                  {
+                    "row": {
+                      "id": "oauth_login_utility_row",
+                      "modifier": {
+                        "base": {
+                          "fillMaxWidth": true,
+                          "margin": {
+                            "bottom": 10
+                          }
+                        }
+                      },
+                      "verticalAlignment": "top",
+                      "children": [
+                        {
+                          "oauthLoginFigmaText": {
+                            "id": "oauth_login_referral_link",
+                            "scope": "local",
+                            "visibility": {
+                              "condition": "{{state.showReferralCta}} == 'true'"
+                            },
+                            "content": "{{$.card.referralLabel}}",
+                            "fontFamily": "roboto",
+                            "fontSize": "14",
+                            "lineHeight": "20",
+                            "fontWeight": "medium",
+                            "letterSpacing": "0",
+                            "color": "token:text.primaryStrong",
+                            "eventActions": {
+                              "onClick": [
+                                {
+                                  "type": "customSprintAction",
+                                  "params": {
+                                    "delegate": "oauthLogin",
+                                    "delegateScope": "local",
+                                    "method": "addReferralCode"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "box": {
+                            "modifier": {
+                              "base": {
+                                "weight": 1
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "oauthLoginFigmaText": {
+                            "id": "oauth_login_need_help",
+                            "scope": "local",
+                            "content": "{{$.card.needHelpLabel}}",
+                            "fontFamily": "roboto",
+                            "fontSize": "14",
+                            "lineHeight": "16",
+                            "fontWeight": "medium",
+                            "letterSpacing": "0",
+                            "color": "token:text.primaryStrong",
+                            "textAlign": "end",
+                            "eventActions": {
+                              "onClick": [
+                                {
+                                  "type": "customSprintAction",
+                                  "params": {
+                                    "delegate": "oauthLogin",
+                                    "delegateScope": "local",
+                                    "method": "needHelp"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "box": {
+                      "id": "oauth_login_spacer",
+                      "modifier": {
+                        "base": {
+                          "weight": 1
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "column": {
+                      "id": "oauth_login_bottom",
+                      "spacing": 12,
+                      "children": [
+                        {
+                          "column": {
+                            "id": "oauth_login_consent_block",
+                            "spacing": 12,
+                            "children": [
+                              {
+                                "oauthLoginConsentRow": {
+                                  "scope": "local",
+                                  "id": "oauth_login_consent_ups",
+                                  "variant": "ups",
+                                  "copyFontFamily": "roboto",
+                                  "copyFontSize": "10",
+                                  "copyLineHeight": "15",
+                                  "copyFontWeight": "regular",
+                                  "copyBaseColor": "token:text.neutralModerate",
+                                  "copyLinkFontWeight": "regular",
+                                  "copyLinkColor": "token:text.primaryStrong",
+                                  "checkedKey": "ups_consent_checked",
+                                  "expandedKey": "upsConsentExpanded",
+                                  "checkboxA11y": "{{$.card.upsCheckboxA11y}}",
+                                  "shortContent": "{{$.card.upsConsentShort}}",
+                                  "shortA11y": "{{$.card.upsConsentShortA11y}}",
+                                  "expandedContent": "{{$.card.upsConsentExpanded}}",
+                                  "expandedA11y": "{{$.card.upsConsentExpandedA11y}}",
+                                  "visibility": {
+                                    "condition": "{{state.showUpsConsent}} == 'true'"
+                                  }
+                                }
+                              },
+                              {
+                                "oauthLoginConsentRow": {
+                                  "scope": "local",
+                                  "id": "oauth_login_consent_credit",
+                                  "variant": "credit",
+                                  "copyFontFamily": "roboto",
+                                  "copyFontSize": "10",
+                                  "copyLineHeight": "15",
+                                  "copyFontWeight": "regular",
+                                  "copyBaseColor": "token:text.neutralModerate",
+                                  "copyLinkFontWeight": "regular",
+                                  "copyLinkColor": "token:text.primaryStrong",
+                                  "checkedKey": "credit_consent_checked",
+                                  "checkboxA11y": "{{$.card.creditCheckboxA11y}}",
+                                  "content": "{{$.card.creditConsentMarkup}}",
+                                  "contentA11y": "{{$.card.creditConsentA11y}}",
+                                  "visibility": {
+                                    "condition": "{{state.showCreditConsent}} == 'true'"
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "box": {
+                            "id": "oauth_login_cta",
+                            "modifier": {
+                              "base": {
+                                "fillMaxWidth": true,
+                                "height": 52,
+                                "minHeight": 52,
+                                "cornerRadius": 26,
+                                "background": "token:background.primaryStrong"
+                              }
+                            },
+                            "eventActions": {
+                              "onClick": [
+                                {
+                                  "type": "customSprintAction",
+                                  "params": {
+                                    "delegate": "oauthLogin",
+                                    "delegateScope": "local",
+                                    "method": "proceed"
+                                  }
+                                }
+                              ]
+                            },
+                            "children": [
+                              {
+                                "row": {
+                                  "visibility": {
+                                    "condition": "{{state.isProceeding}} != 'true'"
+                                  },
+                                  "verticalAlignment": "center",
+                                  "spacing": 8,
+                                  "modifier": {
+                                    "base": {
+                                      "fillMaxWidth": true,
+                                      "height": 52
+                                    }
+                                  },
+                                  "children": [
+                                    {
+                                      "box": {
+                                        "modifier": {
+                                          "base": {
+                                            "weight": 1
+                                          }
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "image": {
+                                        "asset": "oauth_login_cta_shield",
+                                        "contentScale": "fit",
+                                        "modifier": {
+                                          "base": {
+                                            "width": 17,
+                                            "height": 20
+                                          }
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "text": {
+                                        "content": "{{$.card.ctaLabel}}",
+                                        "font": {
+                                          "family": "roboto",
+                                          "style": "normal",
+                                          "size": 16,
+                                          "lineHeight": 20,
+                                          "weight": "semibold",
+                                          "letterSpacing": 0
+                                        },
+                                        "color": "token:text.universalLight"
+                                      }
+                                    },
+                                    {
+                                      "box": {
+                                        "modifier": {
+                                          "base": {
+                                            "weight": 1
+                                          }
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "row": {
+                                  "visibility": {
+                                    "condition": "{{state.isProceeding}} == 'true'"
+                                  },
+                                  "verticalAlignment": "center",
+                                  "modifier": {
+                                    "base": {
+                                      "fillMaxWidth": true,
+                                      "height": 52
+                                    }
+                                  },
+                                  "children": [
+                                    {
+                                      "box": {
+                                        "modifier": {
+                                          "base": {
+                                            "weight": 1
+                                          }
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "oauthLoginProceedLoader": {
+                                        "id": "oauth_login_cta_loader",
+                                        "scope": "local",
+                                        "modifier": {
+                                          "base": {
+                                            "width": 100,
+                                            "height": 28
+                                          }
+                                        }
+                                      }
+                                    },
+                                    {
+                                      "box": {
+                                        "modifier": {
+                                          "base": {
+                                            "weight": 1
+                                          }
+                                        }
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "oauthLoginRichText": {
+                            "scope": "local",
+                            "markup": "html",
+                            "textAlign": "center",
+                            "baseColor": "token:text.neutralModerate",
+                            "baseFontFamily": "roboto",
+                            "baseFontSize": "10",
+                            "lineHeight": "15",
+                            "baseFontWeight": "regular",
+                            "linkFontWeight": "regular",
+                            "profile": "footer",
+                            "id": "oauth_login_footer",
+                            "content": "{{$.card.footerMarkup}}",
+                            "linkColor": "token:text.primaryStrong",
+                            "a11yDescription": "{{$.card.footerA11y}}",
+                            "visibility": {
+                              "condition": "{{state.showLoginFooter}} == 'true'"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

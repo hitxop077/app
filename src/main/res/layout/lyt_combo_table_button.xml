@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:id="@+id/combo_table_button_parent"
+    android:tag="layout/lyt_combo_table_button_0"
+    android:layout_width="match_parent"
+    android:layout_height="52dp"
+    android:foreground="@drawable/sf_item_list_ripple"
+    android:paddingStart="@dimen/dimen_12dp">
+    <net.one97.storefront.sfbaseviews.SFBaseImageView
+        android:id="@+id/imageView"
+        android:tag="binding_1"
+        android:focusable="false"
+        android:layout_width="@dimen/dimen_36"
+        android:layout_height="@dimen/dimen_36"/>
+    <TextView
+        android:textSize="@dimen/dimen_12"
+        android:ellipsize="end"
+        android:id="@+id/textView"
+        android:tag="binding_2"
+        android:focusable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="2"
+        android:fontFamily="@font/inter_medium"
+        android:layout_marginStart="@dimen/dimen_6dp"
+        android:layout_marginEnd="@dimen/dimen_12dp"/>
+</LinearLayout>

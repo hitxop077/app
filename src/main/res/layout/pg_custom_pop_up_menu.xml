@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:tag="layout/pg_custom_pop_up_menu_0"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <ScrollView
+        android:id="@+id/scroller"
+        android:scrollbars="none"
+        android:fadingEdgeLength="@dimen/dimen_5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_11dp"
+        android:overScrollMode="never"
+        android:layout_marginStart="@dimen/dimen_50dp">
+        <LinearLayout
+            android:orientation="vertical"
+            android:id="@+id/tracks"
+            android:padding="@dimen/dimen_4dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </ScrollView>
+    <View
+        android:id="@+id/arrow_up"
+        android:layout_width="@dimen/dimen_18dp"
+        android:layout_height="@dimen/dimen_12dp"/>
+    <View
+        android:id="@+id/arrow_down"
+        android:layout_width="@dimen/dimen_18dp"
+        android:layout_height="@dimen/dimen_12dp"
+        android:layout_marginTop="-1dp"
+        android:layout_below="@+id/scroller"/>
+</RelativeLayout>

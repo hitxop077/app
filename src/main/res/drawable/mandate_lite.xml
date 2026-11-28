@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="25dp"
+    android:width="57dp"
+    android:viewportWidth="57"
+    android:viewportHeight="25">
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M1,3.25H13M9.5,21.25L1,13.25H4C10.667,13.25 10.667,3.25 4,3.25M1,8.25H13"
+        android:strokeColor="#000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M17,12.25H27.667M27.667,12.25L23.667,16.25M27.667,12.25L23.667,8.25"
+        android:strokeColor="#000000"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+    <path
+        android:fillColor="#068c44"
+        android:pathData="M39.667,0.5L47.667,0.5A8.5,8.5 0,0 1,56.167 9L56.167,15.5A8.5,8.5 0,0 1,47.667 24L39.667,24A8.5,8.5 0,0 1,31.167 15.5L31.167,9A8.5,8.5 0,0 1,39.667 0.5z"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M39.667,0.5L47.667,0.5A8.5,8.5 0,0 1,56.167 9L56.167,15.5A8.5,8.5 0,0 1,47.667 24L39.667,24A8.5,8.5 0,0 1,31.167 15.5L31.167,9A8.5,8.5 0,0 1,39.667 0.5z"
+        android:strokeColor="#8dc6a7"
+        android:strokeWidth="1"/>
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M48.625,9.497V8.167C48.625,7.525 48.1,7 47.458,7H39.292C38.644,7 38.125,7.525 38.125,8.167V16.333C38.125,16.975 38.644,17.5 39.292,17.5H47.458C48.1,17.5 48.625,16.975 48.625,16.333V15.003C48.969,14.799 49.208,14.432 49.208,14V10.5C49.208,10.068 48.969,9.701 48.625,9.497ZM48.042,10.5V14H43.958V10.5H48.042ZM39.292,16.333V8.167H47.458V9.333H43.958C43.317,9.333 42.792,9.858 42.792,10.5V14C42.792,14.642 43.317,15.167 43.958,15.167H47.458V16.333H39.292Z"/>
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M45.708,13.125C46.192,13.125 46.583,12.733 46.583,12.25C46.583,11.767 46.192,11.375 45.708,11.375C45.225,11.375 44.833,11.767 44.833,12.25C44.833,12.733 45.225,13.125 45.708,13.125Z"/>
+</vector>

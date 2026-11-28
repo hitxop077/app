@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.recyclerview.widget.RecyclerView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/acc_rvThinBanner"
+    android:tag="layout/lyt_rv_0"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    android:layout_marginStart="@dimen/dimen_0.5dp"
+    android:layout_marginEnd="@dimen/dimen_0.5dp"
+    android:screenReaderFocusable="true"/>

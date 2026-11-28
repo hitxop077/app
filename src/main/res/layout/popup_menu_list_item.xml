@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:id="@+id/layoutMenu"
+    android:background="@drawable/paytm_listitem_background"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dimen_48"
+    android:paddingStart="@dimen/dimen_16"
+    android:paddingEnd="@dimen/dimen_16">
+    <ImageView
+        android:id="@+id/image_icon"
+        android:visibility="gone"
+        android:layout_width="@dimen/dimen_24"
+        android:layout_height="@dimen/dimen_24"
+        android:layout_marginEnd="@dimen/dimen_08"/>
+    <net.one97.paytm.design.element.PaytmTextView
+        android:textColor="?attr/textNeutralStrong"
+        android:ellipsize="end"
+        android:id="@+id/tv_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="2"
+        style="?attr/paytmTextAppearanceBodyMedium"/>
+</LinearLayout>

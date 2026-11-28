@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="center"
+    android:orientation="vertical"
+    android:background="?attr/surface1"
+    android:padding="@dimen/dimen_28dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include layout="@layout/layout_upi_plugin_custom_polling_progress"/>
+    <net.one97.paytm.pluginupi.common.widget.UpiPluginRoboTextView
+        android:textSize="@dimen/dimen_18sp"
+        android:textColor="?attr/textNeutralStrong"
+        android:gravity="center_horizontal"
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/tv_otp_waiting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_20dp"
+        android:layout_marginBottom="@dimen/dimen_20dp"
+        android:text="@string/upi_waiting_for_otp"/>
+</LinearLayout>

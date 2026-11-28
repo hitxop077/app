@@ -1,0 +1,58 @@
+package net.one97.paytm.recharge;
+
+/* JADX INFO: loaded from: classes3.dex */
+public abstract class HicDZW {
+    public static final int alphabet_array = 2130903049;
+    public static final int automatic_option_list_descriptions = 2130903051;
+    public static final int automatic_option_list_titles = 2130903052;
+    public static final int background_color = 2130903055;
+    public static final int basic_colors = 2130903056;
+    public static final int border_color = 2130903057;
+    public static final int brand_logos = 2130903058;
+    public static final int cast_expanded_controller_default_control_buttons = 2130903061;
+    public static final int cast_mini_controller_default_control_buttons = 2130903062;
+    public static final int country_codes = 2130903076;
+    public static final int exo_controls_playback_speeds = 2130903083;
+    public static final int icon_color = 2130903095;
+    public static final int light_background_color_array = 2130903101;
+    public static final int light_border_color = 2130903102;
+    public static final int light_icon_color_array = 2130903103;
+    public static final int light_text_color_array = 2130903104;
+    public static final int light_vivid_color_array = 2130903105;
+    public static final int months_in_calender = 2130903109;
+    public static final int new_basic_color_pallet = 2130903113;
+    public static final int preferences_front_light_options = 2130903128;
+    public static final int preferences_front_light_values = 2130903129;
+    public static final int recharge_summary_cancel_messages = 2130903131;
+    public static final int recharge_summary_imps_cancel_messages = 2130903132;
+    public static final int recharge_summary_moeny_deducted_messages = 2130903133;
+    public static final int text_color = 2130903140;
+    public static final int text_size = 2130903141;
+    public static final int text_styles = 2130903142;
+    public static final int ultra_background_color_array = 2130903147;
+    public static final int ultra_border_color_array = 2130903148;
+    public static final int ultra_icon_color_array = 2130903149;
+    public static final int ultra_text_color_array = 2130903150;
+    public static final int ultra_text_styles = 2130903151;
+    public static final int ultra_vivid_color_array = 2130903152;
+    public static final int v8_os_money_deducted_messages = 2130903181;
+    public static final int v8_os_money_deducted_messages_emandate = 2130903182;
+    public static final int vivid_color = 2130903184;
+    public static final int wallet_passbook_allowance_generic_wallet_how_it_works_points = 2130903185;
+    public static final int wallet_passbook_allowance_xtrarewards_wallet_how_it_works_points = 2130903186;
+    public static final int wallet_passbook_communication_wallet_how_it_works_points = 2130903187;
+    public static final int wallet_passbook_first_game_wallet_how_it_works_points = 2130903188;
+    public static final int wallet_passbook_food_wallet_how_it_works_points = 2130903189;
+    public static final int wallet_passbook_fuel_wallet_how_it_works_points = 2130903190;
+    public static final int wallet_passbook_gift_wallet_how_it_works_points = 2130903191;
+    public static final int wallet_passbook_loyalty_wallet_generic_how_it_works_points = 2130903192;
+    public static final int wallet_passbook_merchant_tabs = 2130903193;
+    public static final int wallet_passbook_payment_hist_filter_items = 2130903194;
+    public static final int wallet_passbook_paytm_coins_know_more_points = 2130903195;
+    public static final int wallet_passbook_saving_account_tabs = 2130903196;
+    public static final int wallet_passbook_search_tabs = 2130903197;
+    public static final int wallet_passbook_tabs = 2130903198;
+    public static final int wallet_passbook_tabs_gift_voucher = 2130903199;
+    public static final int wallet_passbook_tabs_withoutonhold = 2130903200;
+    public static final int wallet_passbook_toll_wallet_how_it_works_points = 2130903201;
+}

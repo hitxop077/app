@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="@dimen/dimen_16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:textSize="@dimen/dimen_20sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dimen_24dp"
+            android:text="Text Scanner Test Options"/>
+        <TextView
+            android:textSize="@dimen/dimen_16sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dimen_12dp"
+            android:text="Preset Scanner Options"/>
+        <Button
+            android:textColor="@color/white"
+            android:id="@+id/btn_alphabetic_scanner"
+            android:background="@drawable/blue_btn_bg_rounded"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dimen_48dp"
+            android:layout_marginBottom="@dimen/dimen_12dp"
+            android:text="Alphabetic Scanner (10 letters)"
+            android:textAllCaps="false"/>
+        <Button
+            android:textColor="@color/white"
+            android:id="@+id/btn_numeric_scanner"
+            android:background="@drawable/blue_btn_bg_rounded"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dimen_48dp"
+            android:layout_marginBottom="@dimen/dimen_12dp"
+            android:text="Numeric Scanner (16 digits)"
+            android:textAllCaps="false"/>
+        <Button
+            android:textColor="@color/white"
+            android:id="@+id/btn_alphanumeric_scanner"
+            android:background="@drawable/blue_btn_bg_rounded"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dimen_48dp"
+            android:layout_marginBottom="@dimen/dimen_24dp"
+            android:text="Alphanumeric + Regex Pattern"
+            android:textAllCaps="false"/>
+        <View
+            android:background="@color/gray_operator_border"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginBottom="@dimen/dimen_24dp"/>
+        <TextView
+            android:textSize="@dimen/dimen_16sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dimen_16dp"
+            android:text="Custom Scanner Configuration"/>
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dimen_16dp">
+            <TextView
+                android:textSize="@dimen/dimen_14sp"
+                android:textColor="@color/black"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dimen_8dp"
+                android:text="Scanner Type"/>
+            <Spinner
+                android:id="@+id/spinner_scanner_type"
+                android:background="@drawable/white_background_with_border"
+                android:padding="@dimen/dimen_12dp"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dimen_48dp"/>
+        </LinearLayout>
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dimen_16dp">
+            <TextView
+                android:textSize="@dimen/dimen_14sp"
+                android:textColor="@color/black"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dimen_8dp"
+                android:text="Expected Text Length"/>
+            <EditText
+                android:textSize="@dimen/dimen_16sp"
+                android:id="@+id/et_length"
+                android:background="@drawable/white_background_with_border"
+                android:padding="@dimen/dimen_12dp"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dimen_48dp"
+                android:hint="10"
+                android:maxLength="2"
+                android:inputType="number"/>
+        </LinearLayout>
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dimen_16dp">
+            <TextView
+                android:textSize="@dimen/dimen_14sp"
+                android:textColor="@color/black"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dimen_8dp"
+                android:text="Regex Pattern (Optional)"/>
+            <EditText
+                android:textSize="@dimen/dimen_14sp"
+                android:id="@+id/et_regex"
+                android:background="@drawable/white_background_with_border"
+                android:padding="@dimen/dimen_12dp"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dimen_48dp"
+                android:hint="[A-Z]{3}[0-9]{4}"
+                android:inputType="text"
+                android:fontFamily="monospace"/>
+            <TextView
+                android:textSize="@dimen/dimen_12sp"
+                android:textColor="@color/text_gray"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dimen_4dp"
+                android:text="Leave empty for simple length validation"/>
+        </LinearLayout>
+        <Button
+            android:textColor="@color/black"
+            android:id="@+id/btn_open_text_scanner"
+            android:background="@drawable/white_background_with_border"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dimen_48dp"
+            android:layout_marginBottom="@dimen/dimen_12dp"
+            android:text="Open Text Scanner"
+            android:textAllCaps="false"/>
+        <Button
+            android:textColor="@color/white"
+            android:id="@+id/btn_custom_scan"
+            android:background="@drawable/rectangle_blue_filled_round_corner"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dimen_48dp"
+            android:layout_marginBottom="@dimen/dimen_16dp"
+            android:text="Launch Custom Scanner"
+            android:textAllCaps="false"/>
+        <LinearLayout
+            android:orientation="vertical"
+            android:background="@color/gray_normal_android"
+            android:padding="@dimen/dimen_16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_16dp">
+            <TextView
+                android:textSize="@dimen/dimen_14sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/dimen_8dp"
+                android:text="Scanner Types:"/>
+            <TextView
+                android:textSize="@dimen/dimen_12sp"
+                android:textColor="@color/text_gray"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Alphabetic: Only letters (A-Z)\10• Numeric: Only numbers (0-9)\10• Alphanumeric: Letters + numbers\10• Custom: Your own pattern with regex"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <View
+        android:id="@+id/tvNameShimmer"
+        android:background="@drawable/pass_bg_shimmer_uth"
+        android:layout_width="107dp"
+        android:layout_height="@dimen/dimen_18dp"
+        android:layout_marginEnd="@dimen/dimen_12dp"
+        app:layout_constraintBottom_toTopOf="@+id/tvDetailsShimmer"
+        app:layout_constraintEnd_toEndOf="@+id/barrier"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <View
+        android:id="@+id/tvDetailsShimmer"
+        android:background="@drawable/pass_bg_shimmer_uth"
+        android:layout_width="152dp"
+        android:layout_height="@dimen/dimen_18dp"
+        android:layout_marginTop="@dimen/dimen_4dp"
+        android:layout_marginEnd="@dimen/dimen_12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/barrier"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toStartOf="@+id/tvNameShimmer"
+        app:layout_constraintTop_toBottomOf="@+id/tvNameShimmer"/>
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/barrier"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="left"
+        app:constraint_referenced_ids="ivIconBgShimmer"/>
+    <View
+        android:id="@+id/ivIconBgShimmer"
+        android:background="@drawable/pass_circle_gray_border"
+        android:layout_width="@dimen/dimen_45dp"
+        android:layout_height="@dimen/dimen_45dp"
+        android:backgroundTint="?attr/backgroundOffset1Weak"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

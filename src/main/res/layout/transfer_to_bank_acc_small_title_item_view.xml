@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="@dimen/cart_18sp"
+    android:textStyle="bold"
+    android:textColor="@color/color_101010"
+    android:id="@+id/tv_label"
+    android:tag="layout/transfer_to_bank_acc_small_title_item_view_0"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/dimen_16"
+    android:layout_marginTop="@dimen/dimen_42dp"
+    android:layout_marginRight="@dimen/dimen_16"
+    android:layout_marginBottom="@dimen/dimen_10dp"
+    android:lineSpacingExtra="@dimen/dimen_6sp"
+    android:letterSpacing="-0.02"
+    android:layout_marginHorizontal="@dimen/dimen_16"/>

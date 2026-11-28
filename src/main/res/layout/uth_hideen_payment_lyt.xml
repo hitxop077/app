@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootViewCLView"
+    android:background="?attr/surface1"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/img_back"
+        android:focusable="false"
+        android:layout_width="?android:attr/actionBarSize"
+        android:layout_height="?android:attr/actionBarSize"
+        android:layout_marginTop="8dp"
+        android:scaleType="center"
+        android:tint="?attr/iconNeutralStrong"
+        android:contentDescription="@string/passbook_navigate"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/arrow_with_tail_left"/>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textColor="?attr/textNeutralStrong"
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/pb_hidden_payment_history"
+        app:layout_constraintBottom_toBottomOf="@+id/img_back"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toEndOf="@+id/img_back"
+        app:layout_constraintTop_toTopOf="@+id/img_back"
+        style="?attr/paytmTextAppearanceTitle3Bold"/>
+    <androidx.constraintlayout.widget.Guideline
+        android:orientation="vertical"
+        android:id="@+id/guideLineEnd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_percent="0.9611"/>
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/loaderBottom"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:adjustViewBounds="true"
+        app:amount="5"
+        app:animationDirectionbundle="left"
+        app:circleSize="15"
+        app:duration="@android:integer/config_mediumAnimTime"
+        app:endColor="@color/light_blue_A400"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/uth_footer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:startColor="@color/light_blue_A700"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:orientation="vertical"
+        android:id="@+id/transactionsRV"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:visibility="visible"
+        android:clickable="true"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/dimen_16dp"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toTopOf="@+id/loaderBottom"
+        app:layout_constraintTop_toBottomOf="@+id/tvTitle"
+        app:layout_constraintVertical_bias="0"/>
+    <net.one97.paytm.common.views.ShimmerFrameLayout
+        android:id="@+id/paymentHistoryShimmerLayout"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvTitle"
+        app:layout_constraintVertical_bias="0">
+        <LinearLayout
+            android:orientation="vertical"
+            android:background="?attr/surface1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <include layout="@layout/pass_payment_history_shimmer_layout"/>
+            <include layout="@layout/pass_payment_history_shimmer_layout"/>
+            <include layout="@layout/pass_payment_history_shimmer_layout"/>
+            <include layout="@layout/pass_payment_history_shimmer_layout"/>
+            <include layout="@layout/pass_payment_history_shimmer_layout"/>
+            <include layout="@layout/pass_payment_history_shimmer_layout"/>
+            <include layout="@layout/pass_payment_history_shimmer_layout"/>
+            <include layout="@layout/pass_payment_history_shimmer_layout"/>
+            <include layout="@layout/pass_payment_history_shimmer_layout"/>
+            <include layout="@layout/pass_payment_history_shimmer_layout"/>
+            <include layout="@layout/pass_payment_history_shimmer_layout"/>
+            <include layout="@layout/pass_payment_history_shimmer_layout"/>
+        </LinearLayout>
+    </net.one97.paytm.common.views.ShimmerFrameLayout>
+    <androidx.compose.ui.platform.ComposeView
+        android:id="@+id/errorComposeView"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvTitle"/>
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/noDataAnimation"
+        android:paddingLeft="@dimen/dimen_12dp"
+        android:paddingRight="@dimen/dimen_12dp"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_32dp"
+        android:adjustViewBounds="true"
+        android:paddingHorizontal="@dimen/dimen_12dp"
+        app:duration="@android:integer/config_mediumAnimTime"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvTitle"
+        app:lottie_autoPlay="true"/>
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@+id/uth_footer"
+        android:background="?attr/surface1"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/iv_uth_footer"
+            android:layout_width="wrap_content"
+            android:layout_height="14dp"
+            android:adjustViewBounds="true"
+            android:contentDescription="@string/a11y_default_icon"/>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</androidx.constraintlayout.widget.ConstraintLayout>

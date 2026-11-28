@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/dimen_4dp"
+    android:layout_marginRight="@dimen/dimen_4dp">
+    <ImageView
+        android:id="@+id/image_iv"
+        android:layout_width="@dimen/dimen_32dp"
+        android:layout_height="@dimen/dimen_32dp"
+        android:src="@drawable/ic_ptr_sms"/>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/dimen_13sp"
+        android:textColor="@color/text_color_pointer"
+        android:ellipsize="end"
+        android:id="@+id/label_tv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxLines="3"
+        android:importantForAccessibility="no"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginStart="@dimen/dimen_10dp"/>
+</LinearLayout>

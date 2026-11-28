@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@+id/item_image"
+        android:background="@drawable/pass_solid_circle_surface_four"
+        android:layout_width="@dimen/dimen_48dp"
+        android:layout_height="@dimen/dimen_48dp"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"
+        android:backgroundTint="?attr/surface4"/>
+    <com.paytm.utility.RoboTextView
+        android:textColor="?attr/textNeutralStrong"
+        android:gravity="center_horizontal"
+        android:id="@+id/item_title"
+        android:paddingTop="12dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="\10"
+        android:lineSpacingExtra="4sp"
+        android:letterSpacing="0.02"
+        style="?attr/paytmTextAppearanceSubTextMedium"/>
+</LinearLayout>

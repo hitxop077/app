@@ -1,0 +1,208 @@
+{
+  "page_id": 56953,
+  "page_name": "Logout_Flyout",
+  "context": {
+    "user": {
+      "user_id": 16817902,
+      "user_stage": "ALL_UPSELL",
+      "i_user": false
+    },
+    "request_id": "70c03c16-6891-44ab-b884-19ad753751da-31071207",
+    "serv_by": "j21"
+  },
+  "paytm_logo_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/paytm_logo.png",
+  "page": [
+    {
+      "id": 354151,
+      "views": [
+        {
+          "id": 354151,
+          "type": "heading-v2",
+          "title": "heading",
+          "items": [
+            {
+              "id": 3248206,
+              "name": "Paytm logo",
+              "url": "javascript://",
+              "url_type": "nolink",
+              "item_type": "icon",
+              "source": "storefrontFallback",
+              "seourl": "javascript://",
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3138580/20838710524669579.png",
+              "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3138580/20838710524950045.png",
+              "item_id": 0,
+              "priority": 0,
+              "reason": "SF|ws-fallback|MS|lifecycle-disabled"
+            }
+          ],
+          "datasources": [
+            {
+              "manage_by_ct": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 348867,
+      "views": [
+        {
+          "id": 348867,
+          "type": "sticky-text-header",
+          "title": "Flyout Paytm Logo",
+          "image_url": "https://assetscdn1.paytm.com/images/catalog/view/348786/1753268224136.png",
+          "items": [
+            {
+              "id": 3138905,
+              "name": "Paytm logo",
+              "url": "javascript://",
+              "url_type": "nolink",
+              "item_type": "icon",
+              "source": "storefrontFallback",
+              "seourl": "javascript://",
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3138905/27931390778101186.png",
+              "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3138905/27931390778370125.png",
+              "item_id": 0,
+              "priority": 0,
+              "reason": "SF|ws-fallback|MS|lifecycle-disabled"
+            }
+          ],
+          "datasources": [
+            {
+              "manage_by_ct": 1
+            }
+          ],
+          "properties": {
+            "show_reminder": "true",
+            "storefront_ui_type": "v1",
+            "theme": "light"
+          },
+          "meta_layout": {
+            "bg_gradient": [
+              "#AADCFC",
+              "#C2E6FF",
+              "#EBF2F7",
+              "#EDF2F6",
+              "#F0F3F5"
+            ],
+            "is_peakin": false
+          }
+        }
+      ]
+    },
+    {
+      "id": 316426,
+      "views": [
+        {
+          "id": 316426,
+          "type": "custom",
+          "title": "logout-card",
+          "seourl": "https://logout",
+          "items": [],
+          "properties": {
+            "custom_type": "logout_card"
+          },
+          "meta_layout": {
+            "is_peakin": false
+          }
+        }
+      ]
+    },
+    {
+      "id": 351813,
+      "views": [
+        {
+          "id": 351813,
+          "type": "list-small-ti",
+          "image_url": "https://assetscdn1.paytm.com/images/catalog/view/316076/1641366858188.png",
+          "seourl": "https://logout",
+          "items": [
+            {
+              "id": 3207649,
+              "name": "Help",
+              "url": "paytmmp://mini-app?aId=cce79c95d1544eca9f20a2ba0f7a27db&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2UsImxvYWRlcl9vcGFxdWVuZXNzIjowLCJwaG9lbml4UG9wdXAiOnRydWV9LCJwYXRoIjoiL2g1L2xvZ2luLyMvaGVscCJ9",
+              "url_type": "embed",
+              "source": "storefront",
+              "seourl": "paytmmp://mini-app?aId=cce79c95d1544eca9f20a2ba0f7a27db&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2UsImxvYWRlcl9vcGFxdWVuZXNzIjowLCJwaG9lbml4UG9wdXAiOnRydWV9LCJwYXRoIjoiL2g1L2xvZ2luLyMvaGVscCJ9",
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/849117/1626887449841.jpg",
+              "subtitle": "Customer Support, Your Queries, Frequently Asked Questions",
+              "item_id": 0,
+              "priority": 2,
+              "ga_category": "/"
+            },
+            {
+              "id": 3207651,
+              "name": "Preferred Language",
+              "url": "paytmmp://mini-app?aId=940542f833d04ec0a712172bb1ca6ea2&data=eyJwYXJhbXMiOiI/bGFuZGluZz10cnVlJnByZXZpb3VzUGFnZT1wcm9maWxlX3NldHRpbmdzIiwicGF0aCI6Ii9oNXNldHRpbmdzL3YxL2luZGV4Lmh0bWwjL3NldHRpbmdzL3ByZWZlcnJlZC1sYW5ndWFnZSJ9",
+              "url_type": "embed",
+              "source": "storefront",
+              "seourl": "paytmmp://mini-app?aId=940542f833d04ec0a712172bb1ca6ea2&data=eyJwYXJhbXMiOiI/bGFuZGluZz10cnVlJnByZXZpb3VzUGFnZT1wcm9maWxlX3NldHRpbmdzIiwicGF0aCI6Ii9oNXNldHRpbmdzL3YxL2luZGV4Lmh0bWwjL3NldHRpbmdzL3ByZWZlcnJlZC1sYW5ndWFnZSJ9",
+              "layout": {},
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/849118/1626887602189.png",
+              "subtitle": "Use Paytm in your preferred language",
+              "item_id": 0,
+              "priority": 4,
+              "cta": {
+                "bg_color": "",
+                "url_type": "",
+                "label": "",
+                "aligned": "",
+                "tag": "",
+                "label_text_color": "",
+                "url": ""
+              },
+              "ga_category": "Others"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 351197,
+      "views": [
+        {
+          "id": 351197,
+          "type": "custom",
+          "title": "Flyout footer",
+          "items": [
+            {
+              "id": 3195634,
+              "name": "Policies",
+              "url": "paytmmp://external?url=https://paytm.com/company/terms-and-conditions?company=one97&tab=privacy",
+              "url_type": "embed",
+              "source": "storefront",
+              "seourl": "paytmmp://external?url=https://paytm.com/company/terms-and-conditions?company=one97&tab=privacy",
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3195634/3629821193257167.png",
+              "alt_image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3137731/27920728643858128.png",
+              "item_id": 0,
+              "priority": 1,
+              "cta": {
+                "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1764921267410.png"
+              },
+              "ga_category": "/",
+              "custom_properties": {
+                "top_image_ratio": "2.06"
+              }
+            }
+          ],
+          "properties": {
+            "custom_type": "flyout_footer"
+          },
+          "meta_layout": {
+            "bg_color": "#ffffff",
+            "is_peakin": false
+          }
+        }
+      ]
+    }
+  ],
+  "footer_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/footer1.png",
+  "placeholder_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/placeholder.png",
+  "ga_key": "/h/logout_flyout-clpid-56953",
+  "entity_type": "category",
+  "entity_associated_with": 66704,
+  "ga_category": "Others",
+  "vertical_name": "/",
+  "layout": {},
+  "metadata": {}
+}

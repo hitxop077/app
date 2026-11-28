@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_enabled="true"
+        android:state_selected="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="?attr/radiusL"/>
+            <solid android:color="?attr/backgroundOffset2Medium"/>
+            <stroke
+                android:width="@dimen/dimen_01"
+                android:color="?attr/borderPrimaryMedium"
+                android:dashWidth="@dimen/dimen_04"
+                android:dashGap="@dimen/dimen_04"/>
+        </shape>
+    </item>
+    <item
+        android:state_enabled="true"
+        android:state_selected="false">
+        <shape android:shape="rectangle">
+            <corners android:radius="?attr/radiusL"/>
+            <solid android:color="?attr/chipsBackgroundOffsetWeak"/>
+            <stroke
+                android:width="@dimen/dimen_01"
+                android:color="?attr/chipStrokeOffsetWeak"
+                android:dashWidth="@dimen/dimen_04"
+                android:dashGap="@dimen/dimen_04"/>
+        </shape>
+    </item>
+    <item android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <corners android:radius="?attr/radiusL"/>
+            <solid android:color="?attr/backgroundNeutralInverse"/>
+            <stroke
+                android:width="@dimen/dimen_01"
+                android:color="?attr/borderNeutralWeak"
+                android:dashWidth="@dimen/dimen_04"
+                android:dashGap="@dimen/dimen_04"/>
+        </shape>
+    </item>
+</selector>

@@ -1,0 +1,408 @@
+{
+  "data": [
+    {
+      "build_variant": "debug",
+      "app_data": [
+        {
+          "app_name": "Paytmmall",
+          "app_package_name": "com.paytmmall",
+          "app_client_id": "mall-app",
+          "sha1_signature": "96:E9:D2:C5:8B:6E:01:61:74:25:AD:1B:57:72:E2:2C:0B:F2:DE:F2",
+          "sha256_signature": "85:A8:E0:A3:EC:86:A3:B5:A8:BD:C3:D8:9E:CD:6C:EF:59:11:F5:5D:4C:7A:3F:94:31:65:B5:20:F0:27:30:14"
+        },
+        {
+          "app_name": "Paytmmoney",
+          "app_package_name": "com.paytmmoney.dev",
+          "app_client_id": "paytm-money-staging",
+          "sha1_signature": "BD:E3:BF:20:73:99:19:1B:55:E1:98:BB:B1:94:FB:3A:BE:E1:60:9E",
+          "sha256_signature": "40:25:C8:54:58:56:36:06:69:88:F9:84:B5:41:D2:3C:69:33:31:CA:5A:83:DE:FC:F0:F6:86:3C:7A:FD:F8:99"
+        },
+        {
+          "app_name": "Paytm First Games",
+          "app_package_name": "com.paytm.paytmplay",
+          "app_client_id": "gp-pro-android-prod",
+          "sha1_signature": "FC:63:AD:07:E4:A9:27:BD:4A:12:7C:33:DE:FE:5E:D4:CB:6A:4A:2B",
+          "sha256_signature": "12:94:13:07:D8:BD:56:4D:4C:B5:6F:E6:6E:44:23:B0:8B:47:CB:F3:E2:16:21:F2:A5:71:66:20:CE:53:43:7B"
+        },
+        {
+          "app_name": "Paytm First Games Lite",
+          "app_package_name": "com.paytmfirstgames",
+          "app_client_id": "gp-google-android-prod",
+          "sha1_signature": "FC:63:AD:07:E4:A9:27:BD:4A:12:7C:33:DE:FE:5E:D4:CB:6A:4A:2B",
+          "sha256_signature": "12:94:13:07:D8:BD:56:4D:4C:B5:6F:E6:6E:44:23:B0:8B:47:CB:F3:E2:16:21:F2:A5:71:66:20:CE:53:43:7B"
+        },
+        {
+          "app_name": "Paytm Sports",
+          "app_package_name": "com.paytm.sports",
+          "app_client_id": "gp-google-android-prod",
+          "sha1_signature": "FC:63:AD:07:E4:A9:27:BD:4A:12:7C:33:DE:FE:5E:D4:CB:6A:4A:2B",
+          "sha256_signature": "12:94:13:07:D8:BD:56:4D:4C:B5:6F:E6:6E:44:23:B0:8B:47:CB:F3:E2:16:21:F2:A5:71:66:20:CE:53:43:7B"
+        },
+        {
+          "app_name": "PG Token SDK",
+          "app_package_name": "net.one97.paytm.nativesdk",
+          "app_client_id": "",
+          "sha1_signature": ""
+        },
+        {
+          "app_name": "Paytm for Business",
+          "app_package_name": "com.paytm.business",
+          "app_client_id": "Paytm-Secure-Business-app",
+          "sha1_signature": "F6:BF:13:16:EC:1C:2A:4A:C5:DA:B2:19:DD:C6:40:18:C2:62:34:05",
+          "sha256_signature": "80:9C:60:3E:20:03:9F:78:E6:A0:4E:4D:97:97:3E:F8:00:D0:54:EC:F3:03:60:26:7A:3E:3C:AC:F5:C3:94:4B"
+        },
+        {
+          "app_name": "Paytm Loves EMI",
+          "app_package_name": "com.paytm.store_attendant",
+          "app_client_id": "paytm-loves-emi-prod",
+          "sha1_signature": "6F:FB:29:1F:46:50:DC:87:D8:23:93:87:1D:29:D8:A8:ED:E2:BE:BE",
+          "sha256_signature": "8F:9C:C4:1D:CF:C1:ED:BD:68:49:92:79:0B:A0:8B:2F:3D:CA:C8:87:E8:43:33:C3:10:81:C0:3C:A9:34:78:FE"
+        },
+        {
+          "app_name": "Staging First Games",
+          "app_package_name": "rummy.fantasy.firstgames.staging",
+          "app_client_id": "gp-pro-android-staging",
+          "sha1_signature": "0A:29:20:9A:54:24:F3:02:27:D8:BE:F9:9F:4D:07:A8:C4:E8:6D:6D",
+          "sha256_signature": "11:9F:DD:79:8A:D5:97:C6:C5:F6:B2:6B:A5:1E:80:9B:3F:63:6A:BB:98:E4:8A:56:06:6E:59:70:D1:03:FB:7D"
+        },
+        {
+          "app_name": "Paytm Insider",
+          "app_package_name": "in.insider.consumer.debug",
+          "app_client_id": "paytm-insider-android-auth-stag",
+          "sha1_signature": "B4:95:A7:36:DD:3D:48:4A:59:02:5D:DB:38:EA:5C:C4:5D:C3:1D:1E",
+          "sha256_signature": "CF:DA:E2:C3:EC:FA:95:31:85:14:13:B1:73:A9:EF:A0:49:B8:00:96:27:44:79:3C:1D:CF:40:73:3C:77:FC:3E"
+        },
+        {
+          "app_name": "Upi Plugin Lite",
+          "app_package_name": "net.one97.paytm.upiplugin",
+          "app_client_id": "",
+          "sha1_signature": "",
+          "sha256_signature": ""
+        },
+        {
+          "app_name": "Paytm Dev Force App",
+          "app_package_name": "com.paytm.agent.connect.debug",
+          "app_client_id": "staging-paytm-partner-connect",
+          "sha1_signature": "24:B1:37:4F:F0:54:E8:99:EA:C5:A4:FC:8D:A0:4B:DB:69:C4:84:D2",
+          "sha256_signature": "E9:65:BA:04:73:A2:A1:3D:7C:35:D6:D0:8D:5E:D3:95:2D:51:ED:C0:E5:22:BB:B6:34:BF:D8:1E:64:99:BE:50"
+        },
+        {
+          "app_name": "CheckIn",
+          "app_package_name": "net.one97.travel",
+          "app_client_id": "travel-android-app-prod",
+          "sha1_signature": "DB:9A:F2:1B:19:95:42:3C:AB:B3:13:23:FE:56:7E:4F:ED:B1:7A:68",
+          "sha256_signature": "3E:F2:DE:56:BD:23:B2:7A:E7:D7:68:59:B2:1B:83:D3:90:8D:49:3C:DB:DC:93:92:B8:DB:C2:1E:28:D4:63:56"
+        }
+      ]
+    },
+    {
+      "build_variant": "release",
+      "app_data": [
+        {
+          "app_name": "Paytmmall",
+          "app_package_name": "com.paytmmall",
+          "app_client_id": "mall-app",
+          "sha1_signature": "2A:1E:03:7E:DD:07:96:12:4F:81:6D:8B:84:48:9E:75:81:84:51:C0",
+          "sha256_signature": "D1:2D:E9:CF:BD:0A:7B:9F:3B:24:23:2F:16:BC:F1:BB:F9:9B:64:5A:78:37:BE:E5:B0:EA:F1:29:B4:87:08:E7"
+        },
+        {
+          "app_name": "Paytmmoney",
+          "app_package_name": "com.paytmmoney",
+          "app_client_id": "paytm-money",
+          "sha1_signature": "BC:E5:8D:54:44:D5:38:5A:DC:59:26:37:2C:81:3B:9B:30:84:A6:4A",
+          "sha256_signature": "28:AA:AC:F1:90:47:F9:C4:58:A5:0C:96:A0:C4:03:91:F5:26:AD:A0:C4:AC:22:A9:17:1E:2C:A8:BA:98:7D:DE"
+        },
+        {
+          "app_name": "Paytm Loves EMI",
+          "app_package_name": "com.paytm.store_attendant",
+          "app_client_id": "paytm-loves-emi-prod",
+          "sha1_signature": "7C:EC:6C:68:1F:BF:15:70:E1:4A:21:DA:87:00:A8:B2:75:35:43:30",
+          "sha256_signature": "64:C0:40:46:71:55:68:19:A9:1B:55:FE:A9:62:C9:DC:DE:63:52:C7:05:A1:8D:DA:0C:BC:3F:AE:E1:57:AD:01"
+        },
+        {
+          "app_name": "Paytm First Games",
+          "app_package_name": "com.paytm.paytmplay",
+          "app_client_id": "gp-pro-android-prod",
+          "sha1_signature": "01:2C:2E:1F:C4:9E:AB:D5:5E:F3:01:11:11:93:6D:6B:A6:1D:FB:7B",
+          "sha256_signature": "88:84:30:5E:3F:51:30:25:9C:F6:52:01:A1:C6:59:06:67:A5:1E:36:33:B3:66:F1:76:FF:FF:BF:2D:26:E6:3C"
+        },
+        {
+          "app_name": "Paytm First Games Lite",
+          "app_package_name": "com.paytmfirstgames",
+          "app_client_id": "gp-google-android-prod",
+          "sha1_signature": "66:41:B5:E5:08:2E:FC:C9:E0:0C:A0:F2:93:10:5B:25:60:77:22:3A",
+          "sha256_signature": "C0:3A:D4:F3:43:85:39:D8:1B:84:3E:BD:51:26:30:BB:37:9A:89:DF:E0:18:6E:86:12:7C:85:E6:A7:D8:4A:39"
+        },
+        {
+          "app_name": "Paytm Sports",
+          "app_package_name": "com.paytm.sports",
+          "app_client_id": "gp-google-android-prod",
+          "sha1_signature": "01:2C:2E:1F:C4:9E:AB:D5:5E:F3:01:11:11:93:6D:6B:A6:1D:FB:7B",
+          "sha256_signature": "88:84:30:5E:3F:51:30:25:9C:F6:52:01:A1:C6:59:06:67:A5:1E:36:33:B3:66:F1:76:FF:FF:BF:2D:26:E6:3C"
+        },
+        {
+          "app_name": "PG Token SDK",
+          "app_package_name": "net.one97.paytm.nativesdk",
+          "app_client_id": "",
+          "sha1_signature": "",
+          "sha256_signature": ""
+        },
+        {
+          "app_name": "Paytm for Business",
+          "app_package_name": "com.paytm.business",
+          "app_client_id": "Paytm-Secure-Business-app",
+          "sha1_signature": "23:42:90:4A:DE:1B:0D:8A:7F:0F:E1:67:A8:B5:A1:58:F6:65:B9:B7",
+          "sha256_signature": "7B:F1:D9:61:49:A9:72:75:E2:CE:38:6B:BB:F2:49:26:FE:75:C3:50:50:41:25:2D:D4:E1:A6:34:5B:44:F0:52"
+        },
+        {
+          "app_name": "First Games",
+          "app_package_name": "rummy.fantasy.firstgames",
+          "app_client_id": "gp-pro-android-prod",
+          "sha1_signature": "0A:29:20:9A:54:24:F3:02:27:D8:BE:F9:9F:4D:07:A8:C4:E8:6D:6D",
+          "sha256_signature": "11:9F:DD:79:8A:D5:97:C6:C5:F6:B2:6B:A5:1E:80:9B:3F:63:6A:BB:98:E4:8A:56:06:6E:59:70:D1:03:FB:7D"
+        },
+        {
+          "app_name": "Paytm Insider",
+          "app_package_name": "in.insider.consumer",
+          "app_client_id": "paytm-insider-android-auth-prod",
+          "sha1_signature": "EC:BA:C2:44:23:3E:66:8F:80:DA:39:A4:E9:99:40:E9:D7:4F:6A:FE",
+          "sha256_signature": "1E:EA:62:46:F4:E2:53:FC:8D:5B:E3:71:E1:D3:60:70:76:34:B6:CD:45:20:F5:71:02:CE:BB:A9:D8:9F:2C:E0"
+        },
+        {
+          "app_name": "Upi Plugin Lite",
+          "app_package_name": "net.one97.paytm.upiplugin",
+          "app_client_id": "",
+          "sha1_signature": "",
+          "sha256_signature": ""
+        },
+        {
+          "app_name": "Paytm Force App",
+          "app_package_name": "com.paytm.agent.connect",
+          "app_client_id": "paytm-partner-connect-prod",
+          "sha1_signature": "CE:E9:81:62:C5:C0:69:EB:76:5A:0A:07:A1:68:5D:1C:D8:71:A2:13",
+          "sha256_signature": "35:4D:82:69:8C:18:B2:75:5F:8A:1D:DF:64:AB:CE:C1:0C:11:B4:11:9D:29:B3:28:A2:FD:AA:1F:3F:A4:3D:CA"
+        },
+        {
+          "app_name": "Paytm Field App",
+          "app_package_name": "com.paytm.agent.app",
+          "app_client_id": "paytm-agent-app",
+          "sha1_signature": "C2:51:C5:D7:E7:BD:3A:A6:A6:B3:08:F6:32:DF:3C:BB:33:BC:E3:2C",
+          "sha256_signature": "9D:23:72:B2:87:96:11:78:14:0C:EC:03:36:34:73:D1:B9:79:AE:5B:4A:EE:6F:07:7C:66:8B:AD:CB:B2:F2:CF"
+        },
+        {
+          "app_name": "CheckIn",
+          "app_package_name": "net.one97.travel",
+          "app_client_id": "travel-android-app-prod",
+          "sha1_signature": "DB:9A:F2:1B:19:95:42:3C:AB:B3:13:23:FE:56:7E:4F:ED:B1:7A:68",
+          "sha256_signature": "3E:F2:DE:56:BD:23:B2:7A:E7:D7:68:59:B2:1B:83:D3:90:8D:49:3C:DB:DC:93:92:B8:DB:C2:1E:28:D4:63:56"
+        },
+        {
+          "app_name": "Paytm Agent App",
+          "app_package_name": "com.paytm.goldengate.app",
+          "app_client_id": "merchant-golden-gate-app-v2",
+          "sha1_signature": "C2:51:C5:D7:E7:BD:3A:A6:A6:B3:08:F6:32:DF:3C:BB:33:BC:E3:2C",
+          "sha256_signature": "9D:23:72:B2:87:96:11:78:14:0C:EC:03:36:34:73:D1:B9:79:AE:5B:4A:EE:6F:07:7C:66:8B:AD:CB:B2:F2:CF"
+        }
+      ]
+    },
+    {
+      "build_variant": "staging",
+      "app_data": [
+        {
+          "app_name": "Paytmmall",
+          "app_package_name": "com.paytmmall",
+          "app_client_id": "paytm-mall-app-staging",
+          "sha1_signature": "96:E9:D2:C5:8B:6E:01:61:74:25:AD:1B:57:72:E2:2C:0B:F2:DE:F2",
+          "sha256_signature": "85:A8:E0:A3:EC:86:A3:B5:A8:BD:C3:D8:9E:CD:6C:EF:59:11:F5:5D:4C:7A:3F:94:31:65:B5:20:F0:27:30:14"
+        },
+        {
+          "app_name": "Paytmmoney",
+          "app_package_name": "com.paytmmoney.stage",
+          "app_client_id": "paytm-money-staging",
+          "sha1_signature": "BD:E3:BF:20:73:99:19:1B:55:E1:98:BB:B1:94:FB:3A:BE:E1:60:9E",
+          "sha256_signature": "40:25:C8:54:58:56:36:06:69:88:F9:84:B5:41:D2:3C:69:33:31:CA:5A:83:DE:FC:F0:F6:86:3C:7A:FD:F8:99"
+        },
+        {
+          "app_name": "PFG-Staging",
+          "app_package_name": "com.paytm.paytmplay.staging",
+          "app_client_id": "gp-pro-android-staging",
+          "sha1_signature": "FC:63:AD:07:E4:A9:27:BD:4A:12:7C:33:DE:FE:5E:D4:CB:6A:4A:2B",
+          "sha256_signature": "12:94:13:07:D8:BD:56:4D:4C:B5:6F:E6:6E:44:23:B0:8B:47:CB:F3:E2:16:21:F2:A5:71:66:20:CE:53:43:7B"
+        },
+        {
+          "app_name": "PFG-Lite-Staging",
+          "app_package_name": "com.paytmfirstgames.staging",
+          "app_client_id": "gamepind_stg",
+          "sha1_signature": "FC:63:AD:07:E4:A9:27:BD:4A:12:7C:33:DE:FE:5E:D4:CB:6A:4A:2B",
+          "sha256_signature": "12:94:13:07:D8:BD:56:4D:4C:B5:6F:E6:6E:44:23:B0:8B:47:CB:F3:E2:16:21:F2:A5:71:66:20:CE:53:43:7B"
+        },
+        {
+          "app_name": "Paytm-Sports-Staging",
+          "app_package_name": "com.paytm.sports.staging",
+          "app_client_id": "gamepind_stg",
+          "sha1_signature": "FC:63:AD:07:E4:A9:27:BD:4A:12:7C:33:DE:FE:5E:D4:CB:6A:4A:2B",
+          "sha256_signature": "12:94:13:07:D8:BD:56:4D:4C:B5:6F:E6:6E:44:23:B0:8B:47:CB:F3:E2:16:21:F2:A5:71:66:20:CE:53:43:7B"
+        },
+        {
+          "app_name": "PG Token SDK",
+          "app_package_name": "net.one97.paytm.nativesdk",
+          "app_client_id": "",
+          "sha1_signature": "",
+          "sha256_signature": ""
+        },
+        {
+          "app_name": "Paytm for Business",
+          "app_package_name": "com.paytm.business",
+          "app_client_id": "ump-staging",
+          "sha1_signature": "F6:BF:13:16:EC:1C:2A:4A:C5:DA:B2:19:DD:C6:40:18:C2:62:34:05",
+          "sha256_signature": "80:9C:60:3E:20:03:9F:78:E6:A0:4E:4D:97:97:3E:F8:00:D0:54:EC:F3:03:60:26:7A:3E:3C:AC:F5:C3:94:4B"
+        },
+        {
+          "app_name": "Staging First Games",
+          "app_package_name": "rummy.fantasy.firstgames.staging",
+          "app_client_id": "gp-pro-android-staging",
+          "sha1_signature": "0A:29:20:9A:54:24:F3:02:27:D8:BE:F9:9F:4D:07:A8:C4:E8:6D:6D",
+          "sha256_signature": "11:9F:DD:79:8A:D5:97:C6:C5:F6:B2:6B:A5:1E:80:9B:3F:63:6A:BB:98:E4:8A:56:06:6E:59:70:D1:03:FB:7D"
+        },
+        {
+          "app_name": "Paytm Insider",
+          "app_package_name": "in.insider.consumer.staging.debug",
+          "app_client_id": "paytm-insider-android-auth-stag",
+          "sha1_signature": "B4:95:A7:36:DD:3D:48:4A:59:02:5D:DB:38:EA:5C:C4:5D:C3:1D:1E",
+          "sha256_signature": "CF:DA:E2:C3:EC:FA:95:31:85:14:13:B1:73:A9:EF:A0:49:B8:00:96:27:44:79:3C:1D:CF:40:73:3C:77:FC:3E"
+        },
+        {
+          "app_name": "Paytm Insider",
+          "app_package_name": "in.insider.consumer.staging",
+          "app_client_id": "paytm-insider-android-auth-stag",
+          "sha1_signature": "EC:BA:C2:44:23:3E:66:8F:80:DA:39:A4:E9:99:40:E9:D7:4F:6A:FE",
+          "sha256_signature": "1E:EA:62:46:F4:E2:53:FC:8D:5B:E3:71:E1:D3:60:70:76:34:B6:CD:45:20:F5:71:02:CE:BB:A9:D8:9F:2C:E0"
+        },
+        {
+          "app_name": "Upi Plugin Lite",
+          "app_package_name": "net.one97.paytm.upiplugin",
+          "app_client_id": "",
+          "sha1_signature": "",
+          "sha256_signature": ""
+        },
+        {
+          "app_name": "Paytm Dev Force App",
+          "app_package_name": "com.paytm.agent.connect.debug",
+          "app_client_id": "staging-paytm-partner-connect",
+          "sha1_signature": "24:B1:37:4F:F0:54:E8:99:EA:C5:A4:FC:8D:A0:4B:DB:69:C4:84:D2",
+          "sha256_signature": "E9:65:BA:04:73:A2:A1:3D:7C:35:D6:D0:8D:5E:D3:95:2D:51:ED:C0:E5:22:BB:B6:34:BF:D8:1E:64:99:BE:50"
+        },
+        {
+
+          "app_name": "CheckIn",
+          "app_package_name": "net.one97.travel",
+          "app_client_id": "travel-android-app-staging",
+          "sha1_signature": "FE:01:EC:39:B9:A7:95:87:94:EE:D7:2E:A3:D6:C3:92:3C:62:35:A6",
+          "sha256_signature": "24:97:B0:DF:D1:D9:99:8F:55:34:52:A4:67:57:76:BC:51:15:73:C4:D0:92:83:AF:69:62:FD:AE:A0:FF:03:D4"
+        },
+        {
+          "app_name": "Paytm Debug Agent App",
+          "app_package_name": "com.paytm.goldengate.app.debug",
+          "app_client_id": "staging-golden-gate-v2",
+          "sha1_signature": "C2:51:C5:D7:E7:BD:3A:A6:A6:B3:08:F6:32:DF:3C:BB:33:BC:E3:2C",
+          "sha256_signature": "9D:23:72:B2:87:96:11:78:14:0C:EC:03:36:34:73:D1:B9:79:AE:5B:4A:EE:6F:07:7C:66:8B:AD:CB:B2:F2:CF"
+        }
+      ]
+    },{
+      "build_variant": "launchtime",
+      "app_data": [
+        {
+          "app_name": "Paytmmall",
+          "app_package_name": "com.paytmmall",
+          "app_client_id": "mall-app",
+          "sha1_signature": "2A:1E:03:7E:DD:07:96:12:4F:81:6D:8B:84:48:9E:75:81:84:51:C0",
+          "sha256_signature": "D1:2D:E9:CF:BD:0A:7B:9F:3B:24:23:2F:16:BC:F1:BB:F9:9B:64:5A:78:37:BE:E5:B0:EA:F1:29:B4:87:08:E7"
+        },
+        {
+          "app_name": "Paytmmoney",
+          "app_package_name": "com.paytmmoney",
+          "app_client_id": "paytm-money",
+          "sha1_signature": "BC:E5:8D:54:44:D5:38:5A:DC:59:26:37:2C:81:3B:9B:30:84:A6:4A",
+          "sha256_signature": "28:AA:AC:F1:90:47:F9:C4:58:A5:0C:96:A0:C4:03:91:F5:26:AD:A0:C4:AC:22:A9:17:1E:2C:A8:BA:98:7D:DE"
+        },
+        {
+          "app_name": "Paytm First Games",
+          "app_package_name": "com.paytm.paytmplay",
+          "app_client_id": "gp-pro-android-prod",
+          "sha1_signature": "01:2C:2E:1F:C4:9E:AB:D5:5E:F3:01:11:11:93:6D:6B:A6:1D:FB:7B",
+          "sha256_signature": "88:84:30:5E:3F:51:30:25:9C:F6:52:01:A1:C6:59:06:67:A5:1E:36:33:B3:66:F1:76:FF:FF:BF:2D:26:E6:3C"
+        },
+        {
+          "app_name": "Paytm First Games Lite",
+          "app_package_name": "com.paytmfirstgames",
+          "app_client_id": "gp-google-android-prod",
+          "sha1_signature": "66:41:B5:E5:08:2E:FC:C9:E0:0C:A0:F2:93:10:5B:25:60:77:22:3A",
+          "sha256_signature": "C0:3A:D4:F3:43:85:39:D8:1B:84:3E:BD:51:26:30:BB:37:9A:89:DF:E0:18:6E:86:12:7C:85:E6:A7:D8:4A:39"
+        },
+        {
+          "app_name": "Paytm Sports",
+          "app_package_name": "com.paytm.sports",
+          "app_client_id": "gp-google-android-prod",
+          "sha1_signature": "01:2C:2E:1F:C4:9E:AB:D5:5E:F3:01:11:11:93:6D:6B:A6:1D:FB:7B",
+          "sha256_signature": "88:84:30:5E:3F:51:30:25:9C:F6:52:01:A1:C6:59:06:67:A5:1E:36:33:B3:66:F1:76:FF:FF:BF:2D:26:E6:3C"
+        },
+        {
+          "app_name": "PG Token SDK",
+          "app_package_name": "net.one97.paytm.nativesdk",
+          "app_client_id": "",
+          "sha1_signature": "",
+          "sha256_signature": ""
+        },
+        {
+          "app_name": "Paytm for Business",
+          "app_package_name": "com.paytm.business",
+          "app_client_id": "Paytm-Secure-Business-app",
+          "sha1_signature": "23:42:90:4A:DE:1B:0D:8A:7F:0F:E1:67:A8:B5:A1:58:F6:65:B9:B7",
+          "sha256_signature": "7B:F1:D9:61:49:A9:72:75:E2:CE:38:6B:BB:F2:49:26:FE:75:C3:50:50:41:25:2D:D4:E1:A6:34:5B:44:F0:52"
+        },
+        {
+          "app_name": "First Games",
+          "app_package_name": "rummy.fantasy.firstgames",
+          "app_client_id": "gp-pro-android-prod",
+          "sha1_signature": "0A:29:20:9A:54:24:F3:02:27:D8:BE:F9:9F:4D:07:A8:C4:E8:6D:6D",
+          "sha256_signature": "11:9F:DD:79:8A:D5:97:C6:C5:F6:B2:6B:A5:1E:80:9B:3F:63:6A:BB:98:E4:8A:56:06:6E:59:70:D1:03:FB:7D"
+        },
+        {
+          "app_name": "Paytm Insider",
+          "app_package_name": "in.insider.consumer",
+          "app_client_id": "paytm-insider-android-auth-prod",
+          "sha1_signature": "EC:BA:C2:44:23:3E:66:8F:80:DA:39:A4:E9:99:40:E9:D7:4F:6A:FE",
+          "sha256_signature": "1E:EA:62:46:F4:E2:53:FC:8D:5B:E3:71:E1:D3:60:70:76:34:B6:CD:45:20:F5:71:02:CE:BB:A9:D8:9F:2C:E0"
+        },
+        {
+          "app_name": "Upi Plugin Lite",
+          "app_package_name": "net.one97.paytm.upiplugin",
+          "app_client_id": "",
+          "sha1_signature": "",
+          "sha256_signature": ""
+        },
+        {
+          "app_name": "Paytm Force App",
+          "app_package_name": "com.paytm.agent.connect",
+          "app_client_id": "paytm-partner-connect-prod",
+          "sha1_signature": "24:B1:37:4F:F0:54:E8:99:EA:C5:A4:FC:8D:A0:4B:DB:69:C4:84:D2",
+          "sha256_signature": "E9:65:BA:04:73:A2:A1:3D:7C:35:D6:D0:8D:5E:D3:95:2D:51:ED:C0:E5:22:BB:B6:34:BF:D8:1E:64:99:BE:50"
+        },
+        {
+          "app_name": "Paytm Field App",
+          "app_package_name": "com.paytm.agent.app",
+          "app_client_id": "paytm-agent-app",
+          "sha1_signature": "C2:51:C5:D7:E7:BD:3A:A6:A6:B3:08:F6:32:DF:3C:BB:33:BC:E3:2C",
+          "sha256_signature": "9D:23:72:B2:87:96:11:78:14:0C:EC:03:36:34:73:D1:B9:79:AE:5B:4A:EE:6F:07:7C:66:8B:AD:CB:B2:F2:CF"
+        },
+        {
+          "app_name": "CheckIn",
+          "app_package_name": "net.one97.travel",
+          "app_client_id": "travel-android-app-prod",
+          "sha1_signature": "DB:9A:F2:1B:19:95:42:3C:AB:B3:13:23:FE:56:7E:4F:ED:B1:7A:68",
+          "sha256_signature": "3E:F2:DE:56:BD:23:B2:7A:E7:D7:68:59:B2:1B:83:D3:90:8D:49:3C:DB:DC:93:92:B8:DB:C2:1E:28:D4:63:56"
+        }
+      ]
+    }
+  ]
+}

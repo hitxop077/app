@@ -1,0 +1,325 @@
+package p269io.netty.util.internal.logging;
+
+import java.util.logging.Level;
+import java.util.logging.LogRecord;
+import java.util.logging.Logger;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes11.dex */
+public class XbU7b extends MY3jR {
+    static final String SELF = "io.netty.util.internal.logging.XbU7b";
+    static final String SUPER = MY3jR.class.getName();
+    private static final long serialVersionUID = -1767272577989225979L;
+    private final transient Logger logger;
+
+    public XbU7b(Logger logger) {
+        super(logger.getName());
+        this.logger = logger;
+    }
+
+    private static void fillCallerData(String str, LogRecord logRecord) {
+        StackTraceElement[] stackTrace = new Throwable().getStackTrace();
+        int i10 = 0;
+        while (true) {
+            if (i10 >= stackTrace.length) {
+                i10 = -1;
+                break;
+            }
+            String className = stackTrace[i10].getClassName();
+            if (className.equals(str) || className.equals(SUPER)) {
+                break;
+            } else {
+                i10++;
+            }
+        }
+        while (true) {
+            i10++;
+            if (i10 >= stackTrace.length) {
+                i10 = -1;
+                break;
+            }
+            String className2 = stackTrace[i10].getClassName();
+            if (!className2.equals(str) && !className2.equals(SUPER)) {
+                break;
+            }
+        }
+        if (i10 != -1) {
+            StackTraceElement stackTraceElement = stackTrace[i10];
+            logRecord.setSourceClassName(stackTraceElement.getClassName());
+            logRecord.setSourceMethodName(stackTraceElement.getMethodName());
+        }
+    }
+
+    private void log(String str, Level level, String str2, Throwable th2) {
+        LogRecord logRecord = new LogRecord(level, str2);
+        logRecord.setLoggerName(name());
+        logRecord.setThrown(th2);
+        fillCallerData(str, logRecord);
+        this.logger.log(logRecord);
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void debug(String str) {
+        Logger logger = this.logger;
+        Level level = Level.FINE;
+        if (logger.isLoggable(level)) {
+            log(SELF, level, str, (Throwable) null);
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void error(String str) {
+        Logger logger = this.logger;
+        Level level = Level.SEVERE;
+        if (logger.isLoggable(level)) {
+            log(SELF, level, str, (Throwable) null);
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void info(String str) {
+        Logger logger = this.logger;
+        Level level = Level.INFO;
+        if (logger.isLoggable(level)) {
+            log(SELF, level, str, (Throwable) null);
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public boolean isDebugEnabled() {
+        return this.logger.isLoggable(Level.FINE);
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public boolean isErrorEnabled() {
+        return this.logger.isLoggable(Level.SEVERE);
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public boolean isInfoEnabled() {
+        return this.logger.isLoggable(Level.INFO);
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public boolean isTraceEnabled() {
+        return this.logger.isLoggable(Level.FINEST);
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public boolean isWarnEnabled() {
+        return this.logger.isLoggable(Level.WARNING);
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR
+    public void trace(String str) {
+        Logger logger = this.logger;
+        Level level = Level.FINEST;
+        if (logger.isLoggable(level)) {
+            log(SELF, level, str, (Throwable) null);
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void warn(String str) {
+        Logger logger = this.logger;
+        Level level = Level.WARNING;
+        if (logger.isLoggable(level)) {
+            log(SELF, level, str, (Throwable) null);
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void debug(String str, Object obj) {
+        Logger logger = this.logger;
+        Level level = Level.FINE;
+        if (logger.isLoggable(level)) {
+            AAnYcst aAnYcstOZ7qYn = Bv3FS.oZ7qYn(str, obj);
+            log(SELF, level, aAnYcstOZ7qYn.eszJ2B0a(), aAnYcstOZ7qYn.aXYSYCVY());
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void error(String str, Object obj) {
+        Logger logger = this.logger;
+        Level level = Level.SEVERE;
+        if (logger.isLoggable(level)) {
+            AAnYcst aAnYcstOZ7qYn = Bv3FS.oZ7qYn(str, obj);
+            log(SELF, level, aAnYcstOZ7qYn.eszJ2B0a(), aAnYcstOZ7qYn.aXYSYCVY());
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR
+    public void info(String str, Object obj) {
+        Logger logger = this.logger;
+        Level level = Level.INFO;
+        if (logger.isLoggable(level)) {
+            AAnYcst aAnYcstOZ7qYn = Bv3FS.oZ7qYn(str, obj);
+            log(SELF, level, aAnYcstOZ7qYn.eszJ2B0a(), aAnYcstOZ7qYn.aXYSYCVY());
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void trace(String str, Object obj) {
+        Logger logger = this.logger;
+        Level level = Level.FINEST;
+        if (logger.isLoggable(level)) {
+            AAnYcst aAnYcstOZ7qYn = Bv3FS.oZ7qYn(str, obj);
+            log(SELF, level, aAnYcstOZ7qYn.eszJ2B0a(), aAnYcstOZ7qYn.aXYSYCVY());
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void warn(String str, Object obj) {
+        Logger logger = this.logger;
+        Level level = Level.WARNING;
+        if (logger.isLoggable(level)) {
+            AAnYcst aAnYcstOZ7qYn = Bv3FS.oZ7qYn(str, obj);
+            log(SELF, level, aAnYcstOZ7qYn.eszJ2B0a(), aAnYcstOZ7qYn.aXYSYCVY());
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void debug(String str, Object obj, Object obj2) {
+        Logger logger = this.logger;
+        Level level = Level.FINE;
+        if (logger.isLoggable(level)) {
+            AAnYcst aAnYcstRjljd6i = Bv3FS.rjljd6i(str, obj, obj2);
+            log(SELF, level, aAnYcstRjljd6i.eszJ2B0a(), aAnYcstRjljd6i.aXYSYCVY());
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void error(String str, Object obj, Object obj2) {
+        Logger logger = this.logger;
+        Level level = Level.SEVERE;
+        if (logger.isLoggable(level)) {
+            AAnYcst aAnYcstRjljd6i = Bv3FS.rjljd6i(str, obj, obj2);
+            log(SELF, level, aAnYcstRjljd6i.eszJ2B0a(), aAnYcstRjljd6i.aXYSYCVY());
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void info(String str, Object obj, Object obj2) {
+        Logger logger = this.logger;
+        Level level = Level.INFO;
+        if (logger.isLoggable(level)) {
+            AAnYcst aAnYcstRjljd6i = Bv3FS.rjljd6i(str, obj, obj2);
+            log(SELF, level, aAnYcstRjljd6i.eszJ2B0a(), aAnYcstRjljd6i.aXYSYCVY());
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void trace(String str, Object obj, Object obj2) {
+        Logger logger = this.logger;
+        Level level = Level.FINEST;
+        if (logger.isLoggable(level)) {
+            AAnYcst aAnYcstRjljd6i = Bv3FS.rjljd6i(str, obj, obj2);
+            log(SELF, level, aAnYcstRjljd6i.eszJ2B0a(), aAnYcstRjljd6i.aXYSYCVY());
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void warn(String str, Object obj, Object obj2) {
+        Logger logger = this.logger;
+        Level level = Level.WARNING;
+        if (logger.isLoggable(level)) {
+            AAnYcst aAnYcstRjljd6i = Bv3FS.rjljd6i(str, obj, obj2);
+            log(SELF, level, aAnYcstRjljd6i.eszJ2B0a(), aAnYcstRjljd6i.aXYSYCVY());
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void debug(String str, Object... objArr) {
+        Logger logger = this.logger;
+        Level level = Level.FINE;
+        if (logger.isLoggable(level)) {
+            AAnYcst aAnYcstEszJ2B0a = Bv3FS.eszJ2B0a(str, objArr);
+            log(SELF, level, aAnYcstEszJ2B0a.eszJ2B0a(), aAnYcstEszJ2B0a.aXYSYCVY());
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void error(String str, Object... objArr) {
+        Logger logger = this.logger;
+        Level level = Level.SEVERE;
+        if (logger.isLoggable(level)) {
+            AAnYcst aAnYcstEszJ2B0a = Bv3FS.eszJ2B0a(str, objArr);
+            log(SELF, level, aAnYcstEszJ2B0a.eszJ2B0a(), aAnYcstEszJ2B0a.aXYSYCVY());
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void info(String str, Object... objArr) {
+        Logger logger = this.logger;
+        Level level = Level.INFO;
+        if (logger.isLoggable(level)) {
+            AAnYcst aAnYcstEszJ2B0a = Bv3FS.eszJ2B0a(str, objArr);
+            log(SELF, level, aAnYcstEszJ2B0a.eszJ2B0a(), aAnYcstEszJ2B0a.aXYSYCVY());
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR
+    public void trace(String str, Object... objArr) {
+        Logger logger = this.logger;
+        Level level = Level.FINEST;
+        if (logger.isLoggable(level)) {
+            AAnYcst aAnYcstEszJ2B0a = Bv3FS.eszJ2B0a(str, objArr);
+            log(SELF, level, aAnYcstEszJ2B0a.eszJ2B0a(), aAnYcstEszJ2B0a.aXYSYCVY());
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void warn(String str, Object... objArr) {
+        Logger logger = this.logger;
+        Level level = Level.WARNING;
+        if (logger.isLoggable(level)) {
+            AAnYcst aAnYcstEszJ2B0a = Bv3FS.eszJ2B0a(str, objArr);
+            log(SELF, level, aAnYcstEszJ2B0a.eszJ2B0a(), aAnYcstEszJ2B0a.aXYSYCVY());
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void debug(String str, Throwable th2) {
+        Logger logger = this.logger;
+        Level level = Level.FINE;
+        if (logger.isLoggable(level)) {
+            log(SELF, level, str, th2);
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void error(String str, Throwable th2) {
+        Logger logger = this.logger;
+        Level level = Level.SEVERE;
+        if (logger.isLoggable(level)) {
+            log(SELF, level, str, th2);
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void info(String str, Throwable th2) {
+        Logger logger = this.logger;
+        Level level = Level.INFO;
+        if (logger.isLoggable(level)) {
+            log(SELF, level, str, th2);
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void trace(String str, Throwable th2) {
+        Logger logger = this.logger;
+        Level level = Level.FINEST;
+        if (logger.isLoggable(level)) {
+            log(SELF, level, str, th2);
+        }
+    }
+
+    @Override // p269io.netty.util.internal.logging.MY3jR, p269io.netty.util.internal.logging.LNd998w
+    public void warn(String str, Throwable th2) {
+        Logger logger = this.logger;
+        Level level = Level.WARNING;
+        if (logger.isLoggable(level)) {
+            log(SELF, level, str, th2);
+        }
+    }
+}

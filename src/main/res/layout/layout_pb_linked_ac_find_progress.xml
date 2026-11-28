@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="?attr/surface1"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/group_progress_bank_find"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:constraint_referenced_ids="iv_close_bank_progress, bank_progress_title, progress_bank_find"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="end"
+        android:id="@+id/iv_close_bank_progress"
+        android:layout_width="@dimen/dimen_32dp"
+        android:layout_height="@dimen/dimen_32dp"
+        android:layout_marginTop="@dimen/dimen_24dp"
+        android:layout_marginRight="@dimen/dimen_16dp"
+        android:contentDescription="@string/passbook_talkback_close_init_loader"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/ic_dismiss"/>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textColor="?attr/textNeutralStrong"
+        android:id="@+id/bank_progress_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dimen_16dp"
+        android:layout_marginTop="@dimen/dimen_32dp"
+        android:layout_marginRight="@dimen/dimen_16dp"
+        android:text="@string/passbook_initiating_check_balance"
+        android:lineSpacingExtra="8sp"
+        android:letterSpacing="0.01"
+        android:layout_marginHorizontal="@dimen/dimen_16dp"
+        app:layout_constraintEnd_toStartOf="@+id/iv_close_bank_progress"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="?attr/paytmTextAppearanceTitle1Bold"/>
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/progress_bank_find"
+        android:layout_width="wrap_content"
+        android:layout_height="30dp"
+        android:layout_marginTop="@dimen/dimen_10dp"
+        android:layout_marginBottom="@dimen/dimen_30dp"
+        android:adjustViewBounds="true"
+        android:layout_marginStart="@dimen/dimen_16dp"
+        app:amount="5"
+        app:animationDirectionbundle="left"
+        app:circleSize="15"
+        app:duration="@android:integer/config_mediumAnimTime"
+        app:endColor="@color/light_blue_A400"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/bank_progress_title"
+        app:lottie_fileName="Payments-Loader.json"
+        app:startColor="@color/light_blue_A700"/>
+</merge>

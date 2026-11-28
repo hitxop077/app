@@ -1,0 +1,57 @@
+{
+  "page_id": 59969,
+  "page_name": "mt-to-mobile-tab",
+  "context": {
+    "user": {
+      "user_stage": "ALL_UPSELL",
+      "i_user": false
+    },
+    "request_id": "47503462-6494-453d-ba14-dc04f41d11a1-16041638",
+    "serv_by": "j21"
+  },
+  "paytm_logo_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/paytm_logo.png",
+  "page": [
+    {
+      "id": 345969,
+      "views": [
+        {
+          "id": 345969,
+          "type": "custom",
+          "title": "Suggestions",
+          "items": [],
+          "properties": {
+            "custom_type": "suggestion",
+            "vertical_properties": {
+              "limit": 12
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 345970,
+      "views": [
+        {
+          "id": 345970,
+          "type": "custom",
+          "title": "Contacts",
+          "items": [],
+          "properties": {
+            "custom_type": "contact",
+            "vertical_properties": {
+              "limit": 20
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "footer_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/footer1.png",
+  "placeholder_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/placeholder.png",
+  "ga_key": "/h/mt-to-mobile-tab-clpid-59969",
+  "entity_type": "category",
+  "ga_category": "UPI",
+  "vertical_name": "UPI",
+  "layout": {},
+  "metadata": {}
+}

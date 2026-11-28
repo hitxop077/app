@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/rectangle_grey_stroke_rounded_corner"
+    android:padding="@dimen/dimen_8dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/dimen_4dp"
+    android:layout_marginBottom="@dimen/dimen_4dp"
+    android:layout_marginStart="@dimen/dimen_8dp"
+    android:layout_marginEnd="@dimen/dimen_8dp">
+    <Switch
+        android:id="@+id/switch_setting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="@+id/tv_setting_name"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/tv_setting_name"/>
+    <TextView
+        android:theme="@style/Theme.Paytm.Light.NoActionBar"
+        android:textSize="@dimen/dimen_16sp"
+        android:gravity="center_vertical"
+        android:id="@+id/tv_setting_name"
+        android:padding="12dp"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Setting Name"
+        app:layout_constraintEnd_toStartOf="@+id/switch_setting"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <TextView
+        android:id="@+id/tv_description"
+        android:visibility="gone"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:paddingEnd="@dimen/dimen_4dp"
+        app:layout_constraintEnd_toEndOf="@+id/tv_setting_name"
+        app:layout_constraintStart_toStartOf="@+id/tv_setting_name"
+        app:layout_constraintTop_toBottomOf="@+id/tv_setting_name"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

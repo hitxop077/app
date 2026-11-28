@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/popular_bank_lap_root"
+    android:background="?attr/surface1"
+    android:paddingTop="@dimen/dimen_8dp"
+    android:paddingBottom="@dimen/dimen_8dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/bankImage"
+        android:background="@drawable/bg_white_circular_stroke_lap"
+        android:padding="@dimen/dimen_10dp"
+        android:visibility="visible"
+        android:layout_width="@dimen/dimen_64dp"
+        android:layout_height="@dimen/dimen_64dp"
+        android:src="@drawable/ic_mt_default_bank"
+        android:contentDescription="@null"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <TextView
+        android:textSize="@dimen/dimen_14sp"
+        android:textColor="?attr/textNeutralStrong"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/bankName"
+        android:layout_width="@dimen/dimen_80dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_4dp"
+        android:maxLines="2"
+        android:fontFamily="sans-serif-medium"/>
+</LinearLayout>

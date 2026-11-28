@@ -1,0 +1,18 @@
+package com.google.android.material.transformation;
+
+import android.content.Context;
+import android.util.AttributeSet;
+import com.google.android.material.circularreveal.CircularRevealFrameLayout;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes8.dex */
+@Deprecated
+public class TransformationChildLayout extends CircularRevealFrameLayout {
+    public TransformationChildLayout(Context context) {
+        this(context, null);
+    }
+
+    public TransformationChildLayout(Context context, AttributeSet attributeSet) {
+        super(context, attributeSet);
+    }
+}

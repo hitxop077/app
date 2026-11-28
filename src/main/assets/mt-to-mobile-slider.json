@@ -1,0 +1,123 @@
+{
+  "page_id": 57196,
+  "page_name": "mt-to-mobile-slider",
+  "paytm_logo_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/paytm_logo.png",
+  "page": [
+    {
+      "id": 341364,
+      "views": [
+        {
+          "id": 341364,
+          "type": "sticky-text-header",
+          "title": "sticky header",
+          "image_url": "https://assetscdn1.paytm.com/images/catalog/view/341364/1720684885625.png",
+          "items": [
+            {
+              "id": 2755119,
+              "name": "UPI Money Transfer",
+              "url": "javascript://",
+              "url_type": "nolink",
+              "source": "storefront",
+              "seourl": "javascript://",
+              "layout": {},
+              "subtitle": "Send Money to Any UPI App",
+              "item_id": 0,
+              "priority": 0,
+              "cta": {
+                "bg_color": "",
+                "url_type": "",
+                "label": "",
+                "aligned": "",
+                "tag": "",
+                "text_color": "",
+                "label_text_color": "",
+                "url": ""
+              },
+              "ga_category": "Others",
+              "acsblty": {}
+            }
+          ],
+          "properties": {
+            "cross_flag": "True"
+          },
+          "meta_layout": {}
+        }
+      ]
+    },
+    {
+      "id": 342244,
+      "views": [
+        {
+          "id": 342244,
+          "type": "custom",
+          "title": "Pay Again",
+          "items": [],
+          "properties": {
+            "custom_type": "recent_beneficiary",
+            "alternate_type": "{\"supportedCustomType\":[\"p2p::user\",\"p2p::merchant\",\"p2c::store\",\"p2bk::bank\",\"p2c::vpa\",\"p2c::vpam\",\"p2c::self_transfer\"],\"specialHandling\":[{\"customType\":\"p2p::miniapp\",\"weight\":\"100\",\"recentGrid\":{\"whenToShowReminder\":\"ReminderDay\",\"durationFromLastMessage\":12,\"seeAllListing\":{\"whenToShowReminder\":\"ReminderDay\",\"reminderStartDay\":1,\"durationFromStartDay\":1},\"search\":{\"enable\":true}}},{\"customType\":\"p2p::groups\",\"weight\":\"10\"}],\"grid_count\":{\"initial\":\"16\",\"max\":\"16\"}}"
+          },
+          "meta_layout": {}
+        }
+      ]
+    },
+    {
+      "id": 319050,
+      "views": [
+        {
+          "id": 319050,
+          "type": "custom",
+          "title": "Contacts",
+          "items": [],
+          "properties": {
+            "custom_type": "contact_list"
+          },
+          "meta_layout": {}
+        }
+      ]
+    },
+    {
+      "id": 338365,
+      "views": [
+        {
+          "id": 338365,
+          "type": "thin-small",
+          "title": "Powered by UPI",
+          "items": [
+            {
+              "id": 2563644,
+              "name": "Image_202",
+              "url": "https://paytmfirstchat-animation.paytm.com/chat/prod/images/2024/3/upi_banner_3.png",
+              "url_type": "nolink",
+              "source": "storefront",
+              "seourl": "https://paytmfirstchat-animation.paytm.com/chat/prod/images/2024/3/upi_banner_3.png",
+              "layout": {},
+              "image_url": "https://paytmfirstchat-animation.paytm.com/chat/prod/images/2024/3/upi_banner_3.png",
+              "item_id": 0,
+              "priority": 2,
+              "cta": {
+                "bg_color": "",
+                "url_type": "",
+                "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/1715243285632.png",
+                "label": "",
+                "aligned": "",
+                "tag": "",
+                "text_color": "",
+                "label_text_color": "",
+                "url": ""
+              },
+              "ga_category": "Mobile Prepaid"
+            }
+          ],
+          "meta_layout": {}
+        }
+      ]
+    }
+  ],
+  "footer_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/footer1.png",
+  "placeholder_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/placeholder.png",
+  "ga_key": "/h/mt-to-mobile-slider-clpid-57196",
+  "entity_type": "category",
+  "ga_category": "Others",
+  "vertical_name": "UPI",
+  "metadata": {}
+}

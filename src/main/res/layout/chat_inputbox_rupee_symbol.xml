@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:layout_gravity="center"
+    android:tag="AmountEdittext"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.paytm.utility.RoboTextView
+        android:textSize="@dimen/dimen_42sp"
+        android:textColor="@color/chat_color_101010"
+        android:id="@+id/tvRupeeSymbol"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/chat_rupee_symbol"/>
+    <com.paytm.android.chat.utils.CustomAmountTextInputEditText
+        android:textSize="@dimen/dimen_42sp"
+        android:textColor="@color/chat_color_101010"
+        android:textColorHint="@color/chat_color_8A101010"
+        android:gravity="start"
+        android:id="@+id/etAmount"
+        android:background="@null"
+        android:duplicateParentState="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="0"
+        android:inputType="numberDecimal"
+        android:imeOptions="actionNext"
+        android:textCursorDrawable="@drawable/chat_amount_cursor_drawable"
+        android:fontFamily="@string/font_family_roboto_medium"
+        android:paddingStart="@dimen/dimen_2dp"/>
+</LinearLayout>

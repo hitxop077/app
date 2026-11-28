@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/ll_postpaid_visibility"
+    android:tag="layout/postpaid_visibility_layout_0"
+    android:background="@drawable/ic_postpaid_visibility_drawable"
+    android:padding="@dimen/dimen_15dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:layout_constraintBottom_toTopOf="@+id/ll_pg_instruments"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintHorizontal_chainStyle="spread_inside"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toBottomOf="@+id/cl_bank_offers">
+    <TextView
+        android:textSize="@dimen/dimen_16sp"
+        android:textStyle="bold"
+        android:textColor="?attr/textNeutralStrong"
+        android:id="@+id/postpaidTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/postpaidSignupTitleNew"/>
+    <TextView
+        android:textSize="@dimen/dimen_14sp"
+        android:id="@+id/postpaidMessage"
+        android:paddingBottom="@dimen/dimen_10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_5dp"
+        android:text="@string/postpaidOnBoardingInfoNew"/>
+    <TextView
+        android:textStyle="bold"
+        android:textColor="?attr/textPrimaryMedium"
+        android:id="@+id/activateAndPayBtn"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/pg_activate_and_pay"/>
+</LinearLayout>

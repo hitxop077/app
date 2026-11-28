@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="?attr/surface1"/>
+    <stroke
+        android:width="@dimen/dimen_1dp"
+        android:color="?attr/overlayWeak"/>
+    <corners
+        android:topLeftRadius="@dimen/dimen_15dp"
+        android:topRightRadius="@dimen/dimen_15dp"
+        android:bottomLeftRadius="@dimen/dimen_15dp"
+        android:bottomRightRadius="@dimen/dimen_15dp"/>
+</shape>

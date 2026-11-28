@@ -1,0 +1,182 @@
+{
+  "column": {
+    "modifier": {
+      "base": {
+        "background": "#202020",
+        "fillMaxWidth": true,
+        "padding": {
+          "start": 16,
+          "end": 16,
+          "top": 16,
+          "bottom": 34
+        }
+      }
+    },
+    "verticalArrangement": "top",
+    "horizontalAlignment": "start",
+    "children": [
+      {
+        "row": {
+          "modifier": {
+            "base": {
+              "fillMaxWidth": true
+            }
+          },
+          "horizontalArrangement": "spaceBetween",
+          "verticalAlignment": "center",
+          "children": [
+            {
+              "text": {
+                "content": "Are you sure you want to logout?",
+                "fontSize": 20,
+                "fontWeight": "bold",
+                "lineHeight": 24,
+                "letterSpacing": 0,
+                "color": "#FFFFFF",
+                "maxLines": 2,
+                "overflow": "ellipsis",
+                "modifier": {
+                  "base": {
+                    "weight": 1,
+                    "padding": {
+                      "bottom": 8
+                    },
+                    "margin": {
+                      "end": 8
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "box": {
+                "modifier": {
+                  "base": {
+                    "width": 24,
+                    "height": 24
+                  }
+                },
+                "contentAlignment": "center",
+                "eventActions": {
+                  "onClick": [
+                    {
+                      "type": "goBack"
+                    }
+                  ]
+                },
+                "children": [
+                  {
+                    "image": {
+                      "url": "https://webappsstatic.paytm.com/growth/sprint/assets/cross_dark.png",
+                      "contentScale": "fit",
+                      "contentDescription": "Close",
+                      "modifier": {
+                        "base": {
+                          "width": 24,
+                          "height": 24
+                        }
+                      },
+                      "eventActions": {
+                        "onClick": [
+                          {
+                            "type": "goBack"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "text": {
+          "content": "If you logout, we will not be able to show you customised offers and bill reminders",
+          "fontSize": 14,
+          "fontWeight": "normal",
+          "lineHeight": 20,
+          "letterSpacing": 0,
+          "color": "#FFFFFF",
+          "modifier": {
+            "base": {
+              "margin": {
+                "top": 8
+              }
+            }
+          }
+        }
+      },
+      {
+        "button": {
+          "content": "Yes",
+          "modifier": {
+            "base": {
+              "fillMaxWidth": true,
+              "margin": {
+                "top": 16
+              },
+              "height": 52
+            }
+          },
+          "containerColor": "#006FBF",
+          "contentColor": "#FFFFFF",
+          "shapeRadius": 40,
+          "eventActions": {
+            "onClick": [
+              {
+                "type": "customSprintAction",
+                "params": {
+                  "delegate": "auth",
+                  "method": "logout",
+                  "onSuccess": [
+                    {
+                      "type": "showToast",
+                      "params": {
+                        "message": "Logged out successfully"
+                      }
+                    }
+                  ],
+                  "onFailure": [
+                    {
+                      "type": "showToast",
+                      "params": {
+                        "message": "Logout failed"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "button": {
+          "content": "No",
+          "variant": "outlined",
+          "modifier": {
+            "base": {
+              "fillMaxWidth": true,
+              "margin": {
+                "top": 8
+              },
+              "height": 52
+            }
+          },
+          "borderColor": "#006FBF",
+          "contentColor": "#006FBF",
+          "shapeRadius": 40,
+          "eventActions": {
+            "onClick": [
+              {
+                "type": "goBack"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

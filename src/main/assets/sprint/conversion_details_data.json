@@ -1,0 +1,44 @@
+{
+  "body": {
+    "title": "Conversion details",
+    "dismissDeeplink": "paytmpps://conversion_details/dismiss",
+    "closeIcon": {
+      "url": "localDrawable://ic_pps_bottm_sheet_cancel",
+      "contentDescription": "Close"
+    },
+    "divider": {
+      "url": "localDrawable://pps_sprint_divider_dotted",
+      "contentDescription": ""
+    },
+    "cta": {
+      "label": "Okay, Got it"
+    },
+    "pay1": {
+      "label": "",
+      "value": "",
+      "visible": false
+    },
+    "pay2": {
+      "label": "",
+      "value": "",
+      "visible": false
+    },
+    "pay3": {
+      "label": "",
+      "value": "",
+      "visible": false
+    },
+    "converted": {
+      "label": "",
+      "value": "",
+      "subtitle": "",
+      "subtitleVisible": false,
+      "visible": false
+    },
+    "fee": {
+      "label": "",
+      "value": "",
+      "visible": false
+    }
+  }
+}

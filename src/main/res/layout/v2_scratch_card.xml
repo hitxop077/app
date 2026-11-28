@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/isccRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.google.android.material.card.MaterialCardView
+        android:theme="@style/Theme.MaterialComponents.DayNight"
+        android:id="@+id/card_view_scratch_card_carousel"
+        android:focusable="true"
+        android:layout_width="310dp"
+        android:layout_height="545dp"
+        android:layout_margin="@dimen/dimen_8dp"
+        app:cardBackgroundColor="#122c47"
+        app:cardCornerRadius="@dimen/dimen_10dp"
+        app:cardElevation="@dimen/dimen_0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <include layout="@layout/scratch_after_view"/>
+        <net.one97.paytm.vipcashback.view.CustomScratchableRelativeLayout
+            android:id="@+id/scratch_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no">
+            <include layout="@layout/scratch_before_view"/>
+        </net.one97.paytm.vipcashback.view.CustomScratchableRelativeLayout>
+        <include
+            android:id="@+id/scTimerContainer"
+            android:visibility="gone"
+            layout="@layout/scratch_before_view"/>
+        <View
+            android:id="@+id/dummy_view"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"/>
+        <FrameLayout
+            android:id="@+id/v2_hide_scratch"
+            android:visibility="visible"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"/>
+    </com.google.android.material.card.MaterialCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/layoutNoSearchResults"
+    android:visibility="gone"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/ivNoSearch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/chat_no_search_results"
+        android:importantForAccessibility="no"/>
+    <com.paytm.utility.RoboTextView
+        android:textColor="?attr/textNeutralStrong"
+        android:gravity="center"
+        android:id="@+id/tvNoResultsFound"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_24dp"
+        android:text="@string/chat_no_results_found"
+        style="?attr/paytmTextAppearanceTitle2Bold"/>
+    <com.paytm.utility.RoboTextView
+        android:textSize="@dimen/dimen_14sp"
+        android:textColor="?attr/textNeutralMedium"
+        android:gravity="center"
+        android:id="@+id/tvNoResultsDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_4dp"
+        android:text="@string/chat_this_contact_does_not_exist_in_your_phonebook"
+        android:layout_alignBottom="@+id/tvNoResultsFound"
+        style="?attr/paytmTextAppearanceBody"/>
+</LinearLayout>

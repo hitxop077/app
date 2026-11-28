@@ -1,0 +1,13 @@
+package androidx.compose.ui.node;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes7.dex */
+public interface VI3TfJlk {
+    boolean aXYSYCVY(int i10, int i11);
+
+    void eLbhX59K(int i10);
+
+    void eszJ2B0a(int i10, int i11);
+
+    void zDWsfFRp(int i10, int i11);
+}

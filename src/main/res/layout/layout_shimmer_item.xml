@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white"
+    android:paddingLeft="@dimen/dimen_20dp"
+    android:paddingTop="@dimen/dimen_10dp"
+    android:paddingRight="@dimen/dimen_20dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/dimen_20dp">
+    <View
+        android:id="@+id/circle"
+        android:background="@drawable/pb_drawable_shimmer_icon"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <View
+        android:id="@+id/view_1"
+        android:background="@color/bank_contact_shimmer_grey"
+        android:layout_width="160dp"
+        android:layout_height="14dp"
+        android:layout_marginStart="@dimen/dimen_15dp"
+        app:layout_constraintStart_toEndOf="@+id/circle"
+        app:layout_constraintTop_toTopOf="@+id/circle"/>
+    <View
+        android:id="@+id/view_2"
+        android:background="@color/bank_contact_shimmer_grey"
+        android:layout_width="250dp"
+        android:layout_height="14dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginStart="@dimen/dimen_15dp"
+        app:layout_constraintBottom_toBottomOf="@+id/circle"
+        app:layout_constraintStart_toEndOf="@+id/circle"/>
+    <View
+        android:background="@color/bank_contact_shimmer_grey"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginTop="@dimen/dimen_16dp"
+        android:layout_marginStart="@dimen/dimen_15dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/circle"
+        app:layout_constraintTop_toBottomOf="@+id/view_2"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

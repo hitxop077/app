@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/native_instrument_loading_sheet_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:id="@+id/rl_loading"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <TextView
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:textColor="?attr/textNeutralStrong"
+            android:id="@+id/tv_please_wait"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="27dp"
+            android:layout_centerHorizontal="true"
+            android:fontFamily="sans-serif"/>
+        <TextView
+            android:textSize="17sp"
+            android:textColor="?attr/textNeutralStrong"
+            android:id="@+id/tv_fetch_payment_methods"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="11.5dp"
+            android:layout_below="@+id/tv_please_wait"
+            android:layout_centerHorizontal="true"
+            android:fontFamily="sans-serif-medium"/>
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/dot_progress_bar"
+            android:layout_width="100dp"
+            android:layout_height="25dp"
+            android:layout_centerInParent="true"/>
+    </RelativeLayout>
+</FrameLayout>

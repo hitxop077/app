@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="200dp"
+    android:width="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <group>
+        <clip-path android:pathData="M0,0h200v200h-200z"/>
+        <path
+            android:fillColor="@drawable/_bank_pps_frame_rays__0_res_0x7f08001e"
+            android:pathData="M101.31,-5L148.21,6.48L101.15,97.39L101.31,-5Z"
+            android:strokeAlpha="0.5"
+            android:fillAlpha="0.25"/>
+        <path
+            android:fillColor="@drawable/_bank_pps_frame_rays__1_res_0x7f08001f"
+            android:pathData="M205.61,101.7L194.15,148.64L103.29,101.54L205.61,101.7Z"
+            android:strokeAlpha="0.5"
+            android:fillAlpha="0.25"/>
+        <path
+            android:fillColor="@drawable/_bank_pps_frame_rays__2_res_0x7f080020"
+            android:pathData="M174.5,175.6L101.92,103.43L133.35,200.87L174.5,175.6Z"
+            android:strokeAlpha="0.5"
+            android:fillAlpha="0.25"/>
+        <path
+            android:fillColor="@drawable/_bank_pps_frame_rays__3_res_0x7f080021"
+            android:pathData="M-0,132.9L24.86,174.32L97.67,102.39L-0,132.9Z"
+            android:strokeAlpha="0.5"
+            android:fillAlpha="0.25"/>
+        <path
+            android:fillColor="@drawable/_bank_pps_frame_rays__4_res_0x7f080022"
+            android:pathData="M52.62,194.28L99.69,103.37L99.52,205.75L52.62,194.28Z"
+            android:strokeAlpha="0.5"
+            android:fillAlpha="0.25"/>
+        <path
+            android:fillColor="@drawable/_bank_pps_frame_rays__5_res_0x7f080023"
+            android:pathData="M6.47,52.98L-5,99.91L97.32,100.08L6.47,52.98Z"
+            android:strokeAlpha="0.5"
+            android:fillAlpha="0.25"/>
+        <path
+            android:fillColor="@drawable/_bank_pps_frame_rays__6_res_0x7f080024"
+            android:pathData="M67.27,0.75L98.7,98.19L26.12,26.02L67.27,0.75Z"
+            android:strokeAlpha="0.5"
+            android:fillAlpha="0.25"/>
+        <path
+            android:fillColor="@drawable/_bank_pps_frame_rays__7_res_0x7f080025"
+            android:pathData="M175.76,27.3L200.62,68.72L102.94,99.23L175.76,27.3Z"
+            android:strokeAlpha="0.5"
+            android:fillAlpha="0.25"/>
+    </group>
+</vector>

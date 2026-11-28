@@ -1,0 +1,23 @@
+package com.google.android.play.core.integrity;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class IntegrityTokenRequest {
+
+    /* JADX INFO: compiled from: Obfuscated */
+    public static abstract class Builder {
+        public abstract IntegrityTokenRequest build();
+
+        public abstract Builder setCloudProjectNumber(long j10);
+
+        public abstract Builder setNonce(String str);
+    }
+
+    public static Builder builder() {
+        return new B7egvu();
+    }
+
+    public abstract String aXYSYCVY();
+
+    public abstract Long eszJ2B0a();
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingBottom="@dimen/dimen_12dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/dimen_4dp">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/iv_back"
+        android:visibility="visible"
+        android:layout_width="@dimen/dimen_24dp"
+        android:layout_height="@dimen/dimen_24dp"
+        android:layout_marginTop="@dimen/dimen_4dp"
+        android:foreground="@drawable/sf_item_list_ripple"
+        android:layout_alignParentTop="true"
+        android:contentDescription="@string/home_back_desc"
+        android:importantForAccessibility="yes"
+        android:layout_marginStart="@dimen/dimen_8dp"
+        app:srcCompat="@drawable/home_arrow_back"/>
+    <net.one97.paytm.widget.HomeImageView
+        android:id="@+id/logo_iv"
+        android:layout_width="90dp"
+        android:layout_height="44dp"
+        android:src="@drawable/paytm_accepted_here"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:contentDescription="@string/description_home_paytm_logo"/>
+</RelativeLayout>

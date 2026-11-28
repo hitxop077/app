@@ -1,0 +1,54 @@
+package net.one97.paytm.common.widgets;
+
+/* JADX INFO: loaded from: classes12.dex */
+public abstract class Bv3FS {
+    public static final int abc_fade_in = 2130771968;
+    public static final int abc_fade_out = 2130771969;
+    public static final int abc_grow_fade_in_from_bottom = 2130771970;
+    public static final int abc_popup_enter = 2130771971;
+    public static final int abc_popup_exit = 2130771972;
+    public static final int abc_shrink_fade_out_from_bottom = 2130771973;
+    public static final int abc_slide_in_bottom = 2130771974;
+    public static final int abc_slide_in_top = 2130771975;
+    public static final int abc_slide_out_bottom = 2130771976;
+    public static final int abc_slide_out_top = 2130771977;
+    public static final int abc_tooltip_enter = 2130771978;
+    public static final int abc_tooltip_exit = 2130771979;
+    public static final int btn_checkbox_to_checked_box_inner_merged_animation = 2130772009;
+    public static final int btn_checkbox_to_checked_box_outer_merged_animation = 2130772010;
+    public static final int btn_checkbox_to_checked_icon_null_animation = 2130772011;
+    public static final int btn_checkbox_to_unchecked_box_inner_merged_animation = 2130772012;
+    public static final int btn_checkbox_to_unchecked_check_path_merged_animation = 2130772013;
+    public static final int btn_checkbox_to_unchecked_icon_null_animation = 2130772014;
+    public static final int btn_radio_to_off_mtrl_dot_group_animation = 2130772015;
+    public static final int btn_radio_to_off_mtrl_ring_outer_animation = 2130772016;
+    public static final int btn_radio_to_off_mtrl_ring_outer_path_animation = 2130772017;
+    public static final int btn_radio_to_on_mtrl_dot_group_animation = 2130772018;
+    public static final int btn_radio_to_on_mtrl_ring_outer_animation = 2130772019;
+    public static final int btn_radio_to_on_mtrl_ring_outer_path_animation = 2130772020;
+    public static final int design_bottom_sheet_slide_in = 2130772028;
+    public static final int design_bottom_sheet_slide_out = 2130772029;
+    public static final int design_snackbar_in = 2130772030;
+    public static final int design_snackbar_out = 2130772031;
+    public static final int fade_in = 2130772040;
+    public static final int fade_out = 2130772041;
+    public static final int fragment_fast_out_extra_slow_in = 2130772047;
+    public static final int linear_indeterminate_line1_head_interpolator = 2130772053;
+    public static final int linear_indeterminate_line1_tail_interpolator = 2130772054;
+    public static final int linear_indeterminate_line2_head_interpolator = 2130772055;
+    public static final int linear_indeterminate_line2_tail_interpolator = 2130772056;
+    public static final int m3_bottom_sheet_slide_in = 2130772057;
+    public static final int m3_bottom_sheet_slide_out = 2130772058;
+    public static final int m3_motion_fade_enter = 2130772059;
+    public static final int m3_motion_fade_exit = 2130772060;
+    public static final int m3_side_sheet_enter_from_left = 2130772061;
+    public static final int m3_side_sheet_enter_from_right = 2130772062;
+    public static final int m3_side_sheet_exit_to_left = 2130772063;
+    public static final int m3_side_sheet_exit_to_right = 2130772064;
+    public static final int mtrl_bottom_sheet_slide_in = 2130772072;
+    public static final int mtrl_bottom_sheet_slide_out = 2130772073;
+    public static final int mtrl_card_lowers_interpolator = 2130772074;
+    public static final int slide_in_right = 2130772137;
+    public static final int slide_in_top = 2130772138;
+    public static final int slide_out_top = 2130772143;
+}

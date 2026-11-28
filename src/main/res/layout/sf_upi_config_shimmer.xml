@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.one97.paytm.common.views.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/shimmer_parent2"
+    android:background="@drawable/sf_rounded_oval_shape_dark"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dimen_32dp">
+    <View
+        android:id="@+id/shimmer_imageview"
+        android:background="@drawable/sf_upi_shimmer"
+        android:visibility="visible"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dimen_32dp"/>
+</net.one97.paytm.common.views.ShimmerFrameLayout>

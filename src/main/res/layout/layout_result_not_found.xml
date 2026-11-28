@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:tag="layout/layout_result_not_found_0"
+    android:visibility="gone"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:layout_width="@dimen/dimen_70dp"
+        android:layout_height="@dimen/dimen_60dp"
+        app:srcCompat="0x7f080cf6"/>
+    <net.one97.paytm.nativesdk.widget.RoboTextView
+        android:textSize="@dimen/dimen_16sp"
+        android:textStyle="normal"
+        android:textColor="?attr/textNeutralMedium"
+        android:gravity="center_horizontal"
+        android:id="@+id/txvMsg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_4dp"
+        android:text="@string/pg_native_no_result_found"
+        android:fontFamily="sans-serif-medium"/>
+</LinearLayout>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/actionModelContainer"
+    android:tag="layout/item_action_model_text_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:foreground="@drawable/sf_action_list_ripple">
+    <net.one97.storefront.sfbaseviews.SFBaseImageView
+        android:id="@+id/imageView2"
+        android:tag="binding_1"
+        android:layout_width="@dimen/dimen_24dp"
+        android:layout_height="@dimen/dimen_24dp"
+        android:layout_marginStart="@dimen/dimen_16dp"
+        app:layout_constraintBottom_toBottomOf="@+id/tvRecoDismiss"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/tvRecoDismiss"/>
+    <TextView
+        android:textSize="@dimen/dimen_16sp"
+        android:textColor="@color/title_color_regular"
+        android:ellipsize="end"
+        android:gravity="start"
+        android:id="@+id/tvRecoDismiss"
+        android:tag="binding_2"
+        android:layout_width="@dimen/dimen_0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_16dp"
+        android:layout_marginBottom="@dimen/dimen_16dp"
+        android:maxLines="2"
+        android:layout_marginStart="@dimen/dimen_24dp"
+        android:layout_marginEnd="@dimen/dimen_16dp"
+        android:layout_marginVertical="@dimen/dimen_16dp"
+        app:fontFamily="@font/inter_regular"
+        app:layout_constraintBottom_toTopOf="@+id/vDivider"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/imageView2"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <View
+        android:id="@+id/vDivider"
+        android:background="@color/color_EBEBEB"
+        android:layout_width="@dimen/dimen_0dp"
+        android:layout_height="@dimen/dimen_1dp"
+        android:layout_marginStart="@dimen/dimen_16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/imageView2"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

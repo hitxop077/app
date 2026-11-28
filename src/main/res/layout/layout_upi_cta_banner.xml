@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:background="?attr/surface1"
+    android:paddingTop="@dimen/dimen_24dp"
+    android:paddingBottom="@dimen/dimen_24dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="@dimen/dimen_24dp">
+    <include
+        android:id="@+id/upi_banner_item_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        layout="@layout/item_upi_banner"/>
+    <include
+        android:id="@+id/upi_banner_item_2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        layout="@layout/item_upi_banner"/>
+    <include
+        android:id="@+id/upi_banner_item_3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        layout="@layout/item_upi_banner"/>
+</LinearLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/parent_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:animateLayoutChanges="true">
+    <net.one97.paytm.common.utils.CustomSwipeRelativeLayout
+        android:id="@+id/lyt_scan_main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <FrameLayout
+            android:orientation="vertical"
+            android:id="@+id/scan_only_frag_container_ll"
+            android:background="#000000"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_above="@+id/lyt_content"/>
+    </net.one97.paytm.common.utils.CustomSwipeRelativeLayout>
+</RelativeLayout>

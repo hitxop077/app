@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="32dp"
+    android:width="52dp"
+    android:viewportWidth="52"
+    android:viewportHeight="32">
+    <path
+        android:fillColor="@drawable/_bank_pps_blue_blur_svg_1__0_res_0x7f080015"
+        android:pathData="M52,16C52,30.359 40.359,42 26,42C11.641,42 0,30.359 0,16C0,1.641 11.641,-10 26,-10C40.359,-10 52,1.641 52,16Z"/>
+</vector>

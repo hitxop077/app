@@ -1,0 +1,728 @@
+{
+  "schemaVersion": 1,
+  "nodes": {
+    "stepInit": {
+      "box": {
+        "id": "bioauth_step_init",
+        "modifier": {
+          "base": {
+            "height": 0
+          }
+        },
+        "eventActions": {
+          "onLoad": [
+            {
+              "type": "setState",
+              "key": "step",
+              "value": "{$.step}"
+            },
+            {
+              "type": "setState",
+              "key": "ctaLoading",
+              "value": "{$.ctaLoading}"
+            }
+          ]
+        }
+      }
+    },
+    "errorStep": {
+      "column": {
+        "id": "bioauth_step_error",
+        "visibility": {
+          "condition": "{{state.step == 'error'}}",
+          "hideMode": "gone"
+        },
+        "horizontalAlignment": "center",
+        "verticalArrangement": "top",
+        "spacing": 0,
+        "modifier": {
+          "base": {
+            "fillMaxWidth": true,
+            "wrapContentHeight": true,
+            "padding": {
+              "horizontal": 32,
+              "top": 8,
+              "bottom": 24
+            }
+          }
+        },
+        "children": [
+          {
+            "box": {
+              "contentAlignment": "center",
+              "modifier": {
+                "base": {
+                  "fillMaxWidth": true,
+                  "wrapContentHeight": true,
+                  "padding": {
+                    "top": 16
+                  }
+                }
+              },
+              "children": [
+                {
+                  "image": {
+                    "id": "bioauth_error_hero",
+                    "url": "{$.errorHeroUrl}",
+                    "placeholderAsset": "{$.errorHeroAsset}",
+                    "errorAsset": "{$.errorHeroAsset}",
+                    "contentScale": "fit",
+                    "contentDescription": "{$.errorHeroContentDescription}",
+                    "modifier": {
+                      "base": {
+                        "width": 116,
+                        "height": 84
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "text": {
+              "id": "bioauth_error_title",
+              "content": "{$.errorTitle}",
+              "font": {
+                "token": "title.title3Bold"
+              },
+              "color": "token:text.neutralStrong",
+              "textAlign": "center",
+              "modifier": {
+                "base": {
+                  "fillMaxWidth": false,
+                  "margin": {
+                    "top": 40
+                  }
+                }
+              }
+            }
+          },
+          {
+            "text": {
+              "id": "bioauth_error_message",
+              "content": "{$.errorMessage}",
+              "font": {
+                "token": "body.bodyMedium"
+              },
+              "color": "token:text.neutralMedium",
+              "textAlign": "center",
+              "modifier": {
+                "base": {
+                  "fillMaxWidth": false,
+                  "margin": {
+                    "top": 16
+                  },
+                  "padding": {
+                    "horizontal": 4
+                  }
+                }
+              }
+            }
+          },
+          {
+            "box": {
+              "id": "bioauth_error_try_again_cta",
+              "modifier": {
+                "base": {
+                  "fillMaxWidth": true,
+                  "height": 52,
+                  "margin": {
+                    "top": 24
+                  },
+                  "background": "token:background.primaryWeak",
+                  "cornerRadius": 26
+                }
+              },
+              "contentAlignment": "center",
+              "eventActions": {
+                "onClick": [
+                  {
+                    "type": "customSprintAction",
+                    "params": {
+                      "delegate": "mt_bioauth",
+                      "delegateScope": "local",
+                      "method": "tryAgain"
+                    }
+                  }
+                ]
+              },
+              "children": [
+                {
+                  "text": {
+                    "content": "{$.tryAgainLabel}",
+                    "font": {
+                      "token": "title.title4SemiBold"
+                    },
+                    "color": "token:text.primaryMedium"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "button": {
+              "id": "bioauth_error_continue_payment",
+              "content": "{$.continueWithPaymentLabel}",
+              "variant": "text",
+              "contentColor": "token:text.primaryMedium",
+              "font": {
+                "token": "body.bodySemiBold"
+              },
+              "modifier": {
+                "base": {
+                  "fillMaxWidth": true,
+                  "margin": {
+                    "top": 8
+                  }
+                }
+              },
+              "eventActions": {
+                "onClick": [
+                  {
+                    "type": "customSprintAction",
+                    "params": {
+                      "delegate": "mt_bioauth",
+                      "delegateScope": "local",
+                      "method": "continueWithPayment"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "activationStage": {
+      "box": {
+        "id": "bioauth_step_activation",
+        "visibility": {
+          "condition": "{{state.step == 'processing'}} || {{state.step == 'success'}}",
+          "hideMode": "gone"
+        },
+        "modifier": {
+          "base": {
+            "fillMaxWidth": true,
+            "wrapContentHeight": true,
+            "padding": {
+              "vertical": 24
+            }
+          }
+        },
+        "children": [
+          {
+            "column": {
+              "id": "bioauth_activation_stage",
+              "contentAlignment": "topCenter",
+              "modifier": {
+                "base": {
+                  "fillMaxWidth": true,
+                  "wrapContentHeight": true
+                }
+              },
+              "children": [
+                {
+                  "box": {
+                    "id": "bioauth_activation_illustration",
+                    "contentAlignment": "center",
+                    "modifier": {
+                      "base": {
+                        "fillMaxWidth": true,
+                        "height": 252
+                      }
+                    },
+                    "children": [
+                      {
+                        "lottie": {
+                          "id": "bioauth_processing_media_lottie",
+                          "src": "{$.processingLottieSrc}",
+                          "autoplay": true,
+                          "loop": true,
+                          "speed": 1,
+                          "fit": "cover",
+                          "visibility": {
+                            "condition": "{{state.step == 'processing'}}",
+                            "hideMode": "invisible"
+                          },
+                          "modifier": {
+                            "base": {
+                              "fillMaxWidth": true,
+                              "height": 252
+                            }
+                          },
+                          "fallback": {
+                            "image": {
+                              "url": "{$.processingImageUrl}",
+                              "placeholderAsset": "{$.processingAsset}",
+                              "errorAsset": "{$.processingAsset}",
+                              "contentScale": "fill",
+                              "contentDescription": "{$.processingContentDescription}",
+                              "modifier": {
+                                "base": {
+                                  "fillMaxWidth": true,
+                                  "height": 252
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "image": {
+                          "id": "bioauth_processing_media_image",
+                          "url": "{$.processingImageUrl}",
+                          "placeholderAsset": "{$.processingAsset}",
+                          "errorAsset": "{$.processingAsset}",
+                          "contentScale": "fill",
+                          "contentDescription": "{$.processingContentDescription}",
+                          "visibility": {
+                            "condition": "{{state.step == 'processing'}} && ISEMPTY({{$.processingLottieSrc}})",
+                            "hideMode": "gone"
+                          },
+                          "modifier": {
+                            "base": {
+                              "fillMaxWidth": true,
+                              "height": 252
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "lottie": {
+                          "id": "bioauth_success_media_lottie",
+                          "src": "{$.successLottieSrc}",
+                          "autoplay": true,
+                          "loop": true,
+                          "speed": 1,
+                          "fit": "cover",
+                          "visibility": {
+                            "condition": "{{state.step == 'success'}}",
+                            "hideMode": "invisible"
+                          },
+                          "modifier": {
+                            "base": {
+                              "fillMaxWidth": true,
+                              "height": 252
+                            }
+                          },
+                          "fallback": {
+                            "image": {
+                              "url": "{$.successImageUrl}",
+                              "placeholderAsset": "{$.successAsset}",
+                              "errorAsset": "{$.successAsset}",
+                              "contentScale": "fill",
+                              "contentDescription": "{$.successContentDescription}",
+                              "modifier": {
+                                "base": {
+                                  "fillMaxWidth": true,
+                                  "height": 252
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "image": {
+                          "id": "bioauth_success_media_image",
+                          "url": "{$.successImageUrl}",
+                          "placeholderAsset": "{$.successAsset}",
+                          "errorAsset": "{$.successAsset}",
+                          "contentScale": "fill",
+                          "contentDescription": "{$.successContentDescription}",
+                          "visibility": {
+                            "condition": "{{state.step == 'success'}} && ISEMPTY({{$.successLottieSrc}})",
+                            "hideMode": "gone"
+                          },
+                          "modifier": {
+                            "base": {
+                              "fillMaxWidth": true,
+                              "height": 252
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "box": {
+                    "id": "bioauth_activation_copy_region",
+                    "contentAlignment": "topCenter",
+                    "modifier": {
+                      "base": {
+                        "fillMaxWidth": true,
+                        "wrapContentHeight": true
+                      }
+                    },
+                    "children": [
+                      {
+                        "column": {
+                          "id": "bioauth_processing_copy",
+                          "horizontalAlignment": "center",
+                          "verticalArrangement": "top",
+                          "spacing": 8,
+                          "visibility": {
+                            "condition": "{{state.step == 'processing'}}",
+                            "hideMode": "invisible"
+                          },
+                          "modifier": {
+                            "base": {
+                              "fillMaxWidth": true,
+                              "wrapContentHeight": true,
+                              "padding": {
+                                "horizontal": 24,
+                                "top": 8,
+                                "bottom": 8
+                              }
+                            }
+                          },
+                          "children": [
+                            {
+                              "text": {
+                                "id": "bioauth_activation_title",
+                                "content": "{$.processingTitle}",
+                                "font": {
+                                  "token": "title.title1Bold"
+                                },
+                                "color": "token:text.neutralStrong",
+                                "textAlign": "center",
+                                "modifier": {
+                                  "base": {
+                                    "fillMaxWidth": true,
+                                    "wrapContentWidth": true
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "text": {
+                                "id": "bioauth_activation_subtitle",
+                                "content": "{$.processingSubTitle}",
+                                "font": {
+                                  "token": "body.bodyMedium"
+                                },
+                                "color": "token:text.neutralStrong",
+                                "textAlign": "center",
+                                "modifier": {
+                                  "base": {
+                                    "fillMaxWidth": true,
+                                    "wrapContentWidth": true
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "column": {
+                          "id": "bioauth_success_copy",
+                          "horizontalAlignment": "center",
+                          "verticalArrangement": "top",
+                          "spacing": 8,
+                          "visibility": {
+                            "condition": "{{state.step == 'success'}}",
+                            "hideMode": "invisible"
+                          },
+                          "modifier": {
+                            "base": {
+                              "fillMaxWidth": true,
+                              "wrapContentHeight": true,
+                              "padding": {
+                                "horizontal": 24,
+                                "top": 8,
+                                "bottom": 8
+                              }
+                            }
+                          },
+                          "children": [
+                            {
+                              "text": {
+                                "id": "bioauth_success_title",
+                                "content": "{$.successTitle}",
+                                "font": {
+                                  "token": "body.bodyMedium"
+                                },
+                                "color": "token:text.neutralStrong",
+                                "textAlign": "center",
+                                "modifier": {
+                                  "base": {
+                                    "fillMaxWidth": true,
+                                    "wrapContentWidth": true
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "row": {
+                                "id": "bioauth_success_bank_row",
+                                "horizontalArrangement": "center",
+                                "verticalAlignment": "center",
+                                "spacing": 8,
+                                "modifier": {
+                                  "base": {
+                                    "wrapContentWidth": true
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "box": {
+                                      "modifier": {
+                                        "base": {
+                                          "size": 24,
+                                          "background": "token:background.surface1",
+                                          "cornerRadius": 12,
+                                          "border": {
+                                            "width": 1,
+                                            "color": "token:background.offset2Strong"
+                                          }
+                                        }
+                                      },
+                                      "contentAlignment": "center",
+                                      "children": [
+                                        {
+                                          "image": {
+                                            "url": "{$.hostUi.bankLogoUrl}",
+                                            "contentScale": "crop",
+                                            "modifier": {
+                                              "base": {
+                                                "size": 20,
+                                                "cornerRadius": 10
+                                              }
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "text": {
+                                      "id": "bioauth_success_bank_name",
+                                      "content": "{$.hostUi.bankName}",
+                                      "font": {
+                                        "token": "title.title3Bold"
+                                      },
+                                      "color": "token:text.neutralStrong",
+                                      "textAlign": "center",
+                                      "modifier": {
+                                        "base": {
+                                          "wrapContentWidth": true
+                                        }
+                                      }
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "sheetClose": {
+      "box": {
+        "id": "bioauth_sheet_close",
+        "contentAlignment": "topEnd",
+        "modifier": {
+          "base": {
+            "fillMaxWidth": true,
+            "wrapContentHeight": true,
+            "padding": {
+              "top": 12,
+              "end": 12
+            }
+          }
+        },
+        "children": [
+          {
+            "image": {
+              "id": "bioauth_sheet_close_icon",
+              "url": "{$.closeCircleUrl}",
+              "placeholderAsset": "{$.closeCircle}",
+              "errorAsset": "{$.closeCircle}",
+              "contentDescription": "{$.closeContentDescription}",
+              "modifier": {
+                "base": {
+                  "size": 30
+                }
+              },
+              "eventActions": {
+                "onClick": [
+                  {
+                    "type": "customSprintAction",
+                    "params": {
+                      "delegate": "mt_bioauth",
+                      "delegateScope": "local",
+                      "method": "cancel"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "upiPinLink": {
+      "box": {
+        "id": "bioauth_default_upi_pin_link",
+        "contentAlignment": "center",
+        "modifier": {
+          "base": {
+            "wrapContentWidth": true,
+            "margin": {
+              "top": 16,
+              "bottom": 16
+            }
+          }
+        },
+        "eventActions": {
+          "onClick": [
+            {
+              "type": "customSprintAction",
+              "params": {
+                "delegate": "mt_bioauth",
+                "delegateScope": "local",
+                "method": "continueWithUpiPin"
+              }
+            }
+          ]
+        },
+        "children": [
+          {
+            "text": {
+              "content": "{$.upiPinLinkLabel}",
+              "font": {
+                "token": "body.bodySemiBold"
+              },
+              "color": "token:text.primaryMedium"
+            }
+          }
+        ]
+      }
+    },
+    "termsRow": {
+      "row": {
+        "modifier": {
+          "base": {
+            "fillMaxWidth": true,
+            "padding": {
+              "top": 8,
+              "bottom": 12
+            }
+          }
+        },
+        "horizontalArrangement": "center",
+        "verticalAlignment": "center",
+        "children": [
+          {
+            "text": {
+              "content": "{$.termsPrefix}",
+              "font": {
+                "token": "caption.captionRegular"
+              },
+              "color": "token:text.neutralMedium"
+            }
+          },
+          {
+            "text": {
+              "content": " ",
+              "font": {
+                "token": "caption.captionRegular"
+              },
+              "color": "token:text.neutralMedium"
+            }
+          },
+          {
+            "text": {
+              "content": "{$.paytmTcText}",
+              "font": {
+                "token": "caption.captionRegular"
+              },
+              "color": "token:text.neutralMedium",
+              "textDecoration": "underline",
+              "eventActions": {
+                "onClick": [
+                  {
+                    "type": "deeplink",
+                    "url": "{$.paytmTcUrl}"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "text": {
+              "content": " ",
+              "font": {
+                "token": "caption.captionRegular"
+              },
+              "color": "token:text.neutralMedium",
+              "visibility": {
+                "condition": "!ISEMPTY({{$.hostUi.bankTcUrl}})",
+                "hideMode": "gone"
+              }
+            }
+          },
+          {
+            "text": {
+              "content": "{$.termsMiddle}",
+              "font": {
+                "token": "caption.captionRegular"
+              },
+              "color": "token:text.neutralMedium",
+              "visibility": {
+                "condition": "!ISEMPTY({{$.hostUi.bankTcUrl}})",
+                "hideMode": "gone"
+              }
+            }
+          },
+          {
+            "text": {
+              "content": " ",
+              "font": {
+                "token": "caption.captionRegular"
+              },
+              "color": "token:text.neutralMedium",
+              "visibility": {
+                "condition": "!ISEMPTY({{$.hostUi.bankTcUrl}})",
+                "hideMode": "gone"
+              }
+            }
+          },
+          {
+            "text": {
+              "content": "{$.bankTcText}",
+              "font": {
+                "token": "caption.captionRegular"
+              },
+              "color": "token:text.neutralMedium",
+              "textDecoration": "underline",
+              "visibility": {
+                "condition": "!ISEMPTY({{$.hostUi.bankTcUrl}})",
+                "hideMode": "gone"
+              },
+              "eventActions": {
+                "onClick": [
+                  {
+                    "type": "deeplink",
+                    "url": "{$.hostUi.bankTcUrl}"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

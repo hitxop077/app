@@ -1,0 +1,50 @@
+package p708x9;
+
+import android.text.SpannableStringBuilder;
+import android.text.style.StyleSpan;
+import java.util.Date;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes11.dex */
+public class XbU7b {
+    public final int aXYSYCVY;
+    public final Date eLbhX59K;
+    public final int eszJ2B0a;
+    public String ivfTYNl;
+    public final SpannableStringBuilder zDWsfFRp;
+
+    public XbU7b(int i10, int i11, Date date, String str) {
+        this.eszJ2B0a = i10;
+        this.aXYSYCVY = i11;
+        this.eLbhX59K = date;
+        this.ivfTYNl = str;
+        String strSubstring = str.substring(0, str.indexOf(" "));
+        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder(strSubstring + str.substring(str.indexOf(" "), str.length()));
+        this.zDWsfFRp = spannableStringBuilder;
+        spannableStringBuilder.setSpan(new StyleSpan(1), 0, strSubstring.length(), 33);
+    }
+
+    public SpannableStringBuilder aXYSYCVY() {
+        return this.zDWsfFRp;
+    }
+
+    public int eLbhX59K() {
+        return this.eszJ2B0a;
+    }
+
+    public Date eszJ2B0a() {
+        return this.eLbhX59K;
+    }
+
+    public void ivfTYNl(String str) {
+        this.ivfTYNl = str;
+    }
+
+    public String toString() {
+        return "MonthDescriptor{label='" + this.ivfTYNl + "', month=" + this.eszJ2B0a + ", year=" + this.aXYSYCVY + '}';
+    }
+
+    public int zDWsfFRp() {
+        return this.aXYSYCVY;
+    }
+}

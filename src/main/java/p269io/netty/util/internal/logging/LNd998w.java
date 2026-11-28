@@ -1,0 +1,65 @@
+package p269io.netty.util.internal.logging;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes11.dex */
+public interface LNd998w {
+    void debug(String str);
+
+    void debug(String str, Object obj);
+
+    void debug(String str, Object obj, Object obj2);
+
+    void debug(String str, Throwable th2);
+
+    void debug(String str, Object... objArr);
+
+    void error(String str);
+
+    void error(String str, Object obj);
+
+    void error(String str, Object obj, Object obj2);
+
+    void error(String str, Throwable th2);
+
+    void error(String str, Object... objArr);
+
+    void info(String str);
+
+    void info(String str, Object obj, Object obj2);
+
+    void info(String str, Throwable th2);
+
+    void info(String str, Object... objArr);
+
+    boolean isDebugEnabled();
+
+    boolean isErrorEnabled();
+
+    boolean isInfoEnabled();
+
+    boolean isTraceEnabled();
+
+    boolean isWarnEnabled();
+
+    void log(RFQ3AA8 rfq3aa8, String str, Object obj, Object obj2);
+
+    void log(RFQ3AA8 rfq3aa8, String str, Object... objArr);
+
+    void trace(String str, Object obj);
+
+    void trace(String str, Object obj, Object obj2);
+
+    void trace(String str, Throwable th2);
+
+    void warn(String str);
+
+    void warn(String str, Object obj);
+
+    void warn(String str, Object obj, Object obj2);
+
+    void warn(String str, Throwable th2);
+
+    void warn(String str, Object... objArr);
+
+    void warn(Throwable th2);
+}

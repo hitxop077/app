@@ -1,0 +1,57 @@
+package com.paytm.sprint.sdk.sdui.engine;
+
+import kotlin.Metadata;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.Boxing;
+import kotlin.coroutines.jvm.internal.DebugMetadata;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function2;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes10.dex */
+@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lkotlinx/coroutines/QLaNltKD;", "", "<anonymous>", "(Lkotlinx/coroutines/QLaNltKD;)V"}, k = 3, mv = {2, 1, 0})
+@DebugMetadata(c = "com.paytm.sprint.sdk.sdui.engine.DynamicLayoutKt$RenderTextField$2$1", f = "DynamicLayout.kt", i = {}, l = {}, m = "invokeSuspend", n = {}, s = {})
+public final class DynamicLayoutKt$RenderTextField$2$1 extends SuspendLambda implements Function2<kotlinx.coroutines.QLaNltKD, Continuation<? super Unit>, Object> {
+    final /* synthetic */ LayoutComponent.TextField $component;
+    final /* synthetic */ androidx.compose.runtime.FjjWA4N $fieldValue$delegate;
+    final /* synthetic */ String $resolvedValue;
+    int label;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public DynamicLayoutKt$RenderTextField$2$1(LayoutComponent.TextField textField, String str, androidx.compose.runtime.FjjWA4N fjjWA4N, Continuation<? super DynamicLayoutKt$RenderTextField$2$1> continuation) {
+        super(2, continuation);
+        this.$component = textField;
+        this.$resolvedValue = str;
+        this.$fieldValue$delegate = fjjWA4N;
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Continuation<Unit> create(Object obj, Continuation<?> continuation) {
+        return new DynamicLayoutKt$RenderTextField$2$1(this.$component, this.$resolvedValue, this.$fieldValue$delegate, continuation);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        if (this.label != 0) {
+            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+        }
+        ResultKt.throwOnFailure(obj);
+        if (Intrinsics.areEqual(this.$component.getReadOnly(), Boxing.boxBoolean(true)) && this.$component.getValue() != null && !Intrinsics.areEqual(this.$resolvedValue, DynamicLayoutKt.RenderTextField$lambda$496(this.$fieldValue$delegate).oZ7qYn())) {
+            androidx.compose.runtime.FjjWA4N fjjWA4N = this.$fieldValue$delegate;
+            String str = this.$resolvedValue;
+            fjjWA4N.setValue(new androidx.compose.ui.text.input.CWlPQz9u(str, androidx.compose.ui.text.ECK8f.eszJ2B0a(str.length()), (androidx.compose.ui.text.Kuh1mAB7) null, 4, (DefaultConstructorMarker) null));
+        }
+        return Unit.INSTANCE;
+    }
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(kotlinx.coroutines.QLaNltKD qLaNltKD, Continuation<? super Unit> continuation) {
+        return ((DynamicLayoutKt$RenderTextField$2$1) create(qLaNltKD, continuation)).invokeSuspend(Unit.INSTANCE);
+    }
+}

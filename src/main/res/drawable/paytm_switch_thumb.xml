@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:startColor="@color/bg_dark_medium_emphasis"
+                android:endColor="@color/switch_thumb_shadow_end_color"
+                android:angle="cw_0"
+                android:type="radial"
+                android:gradientRadius="@dimen/switch_thumb_shadow_radius"/>
+        </shape>
+    </item>
+    <item
+        android:left="@dimen/switch_thumb_shadow_padding"
+        android:top="@dimen/switch_thumb_shadow_padding"
+        android:right="@dimen/switch_thumb_shadow_padding"
+        android:bottom="@dimen/switch_thumb_shadow_padding">
+        <shape android:shape="oval">
+            <size
+                android:height="@dimen/switch_thumb_height"
+                android:width="@dimen/switch_thumb_width"/>
+            <solid android:color="@android:color/white"/>
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/acc_view_all_bottom_container"
+    android:tag="layout/lyt_view_all_bottom_0"
+    android:paddingTop="@dimen/dimen_10dp"
+    android:paddingBottom="@dimen/dimen_10dp"
+    android:focusable="true"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:screenReaderFocusable="true">
+    <TextView
+        android:textSize="@dimen/dimen_14dp"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:id="@+id/view_all_bottom_text"
+        android:focusable="false"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:fontFamily="@font/inter_semi_bold"
+        app:fontFamily="@font/inter_semi_bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/view_all_bottom_icon"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_default="wrap"/>
+    <net.one97.storefront.sfbaseviews.SFBaseImageView
+        android:id="@+id/view_all_bottom_icon"
+        android:focusable="false"
+        android:layout_width="@dimen/dimen_16dp"
+        android:layout_height="@dimen/dimen_16dp"
+        android:layout_marginStart="@dimen/dimen_4dp"
+        app:layout_constraintBottom_toBottomOf="@+id/view_all_bottom_text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/view_all_bottom_text"
+        app:layout_constraintTop_toTopOf="@+id/view_all_bottom_text"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

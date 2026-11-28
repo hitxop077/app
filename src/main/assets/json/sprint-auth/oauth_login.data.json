@@ -1,0 +1,29 @@
+{
+  "dataSchemaVersion": 1,
+  "chrome": {
+    "languageLabel": "English",
+    "skipLabel": "i18n:oauth_auth_login_skip||Skip"
+  },
+  "card": {
+    "title": "i18n:lbl_enter_mobile_number||Enter Mobile Number",
+    "countryPrefix": "+91",
+    "mobilePlaceholder": "i18n:oauth_mobile_number||Mobile Number",
+    "ctaLabel": "i18n:oauth_proceed_securely||Proceed Securely",
+    "referralLabel": "i18n:lbl_referral_code_cta||Have a Referral Code?",
+    "needHelpLabel": "i18n:lbl_need_help||Need Help?",
+    "footerMarkup": "i18n:oauth_sprint_login_footer_markup||By proceeding, you agree to our <a href=\"terms\">Terms & Conditions</a> and <a href=\"privacy\">Privacy Policy</a>.",
+    "upsConsentShort": "Get reminders and improve Paytm experience by giving... <a href=\"more\">More</a>",
+    "upsConsentExpanded": "i18n:lbl_ups_consent_checkbox_text_android||Enable secure UPI registration, verify OTP, receive bill reminders and financial product recommendations by allowing paytm to read and collect relevant SMS. Also receive updates on WhatsApp.",
+    "creditConsentMarkup": "i18n:lbl_tnc_credit_consent_checkbox_text||I agree to the <a href=\"tnc\">T&Cs</a> & authorize One97 to access my credit report from any or all of the credit information companies.",
+    "upsConsentShortA11y": "Get reminders and improve Paytm experience by giving... More, Double tap to activate link",
+    "upsConsentExpandedA11y": "Enable secure UPI registration, verify OTP, receive bill reminders and financial product recommendations by allowing paytm to read and collect relevant SMS. Also receive updates on WhatsApp.",
+    "creditConsentA11y": "I agree to the T&Cs and authorize One97 to access my credit report from any or all of the credit information companies., Double tap to activate link",
+    "footerA11y": "By proceeding, you agree to our Terms and Conditions and Privacy Policy., Double tap to activate links",
+    "upsCheckboxA11y": "UPS consent, Double tap to toggle",
+    "creditCheckboxA11y": "Credit consent, Double tap to toggle"
+  },
+  "consent": {
+    "upsChecked": true,
+    "creditChecked": true
+  }
+}

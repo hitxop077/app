@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_enabled="true"
+        android:state_checked="true">
+        <shape
+            android:dither="true"
+            android:visible="true"
+            android:shape="rectangle">
+            <solid android:color="?attr/colorControlActivated"/>
+            <corners android:radius="@dimen/switch_track_radius"/>
+            <size
+                android:height="@dimen/switch_track_height"
+                android:width="@dimen/switch_track_width"/>
+        </shape>
+    </item>
+    <item
+        android:state_enabled="false"
+        android:state_checked="true">
+        <shape
+            android:dither="true"
+            android:visible="true"
+            android:shape="rectangle">
+            <solid android:color="?attr/backgroundPrimaryWeak"/>
+            <corners android:radius="@dimen/switch_track_radius"/>
+            <size
+                android:height="@dimen/switch_track_height"
+                android:width="@dimen/switch_track_width"/>
+        </shape>
+    </item>
+    <item
+        android:state_enabled="true"
+        android:state_checked="false">
+        <shape
+            android:dither="true"
+            android:visible="true"
+            android:shape="rectangle">
+            <solid android:color="?attr/backgroundNeutralWeak"/>
+            <corners android:radius="@dimen/switch_track_radius"/>
+            <size
+                android:height="@dimen/switch_track_height"
+                android:width="@dimen/switch_track_width"/>
+        </shape>
+    </item>
+    <item
+        android:state_enabled="false"
+        android:state_checked="false">
+        <shape
+            android:dither="true"
+            android:visible="true"
+            android:shape="rectangle">
+            <solid android:color="?attr/overlayWeak"/>
+            <corners android:radius="@dimen/switch_track_radius"/>
+            <size
+                android:height="@dimen/switch_track_height"
+                android:width="@dimen/switch_track_width"/>
+        </shape>
+    </item>
+</selector>

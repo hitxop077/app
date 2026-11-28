@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layoutPrimaryCardRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <net.one97.paytm.postpaymentsdk.view.custom.PrimaryCardView
+        android:id="@+id/primaryCv"
+        android:background="@drawable/pps_grey_rounded_bg_stroked"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dimen_16dp"
+        android:layout_marginTop="@dimen/dimen_8dp"
+        android:layout_marginRight="@dimen/dimen_16dp"
+        android:layout_marginBottom="@dimen/dimen_16dp"
+        android:layout_marginHorizontal="@dimen/dimen_16dp"
+        app:cardCornerRadius="@dimen/dimen_12dp"
+        app:cardElevation="@dimen/dimen_0dp"
+        app:layout_constraintEnd_toEndOf="@+id/endGl"
+        app:layout_constraintStart_toStartOf="@+id/startGl"
+        app:layout_constraintTop_toTopOf="parent"/>
+</FrameLayout>

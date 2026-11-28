@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.one97.storefront.sfbaseviews.SFBaseImageView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="end"
+    android:id="@+id/crossIcon"
+    android:layout_width="@dimen/dimen_34dp"
+    android:layout_height="@dimen/dimen_34dp"
+    android:layout_marginTop="@dimen/dimen_20dp"
+    android:src="@drawable/sf_mall_ic_close"
+    android:contentDescription="@string/dismiss"
+    android:layout_marginEnd="@dimen/dimen_20dp"/>

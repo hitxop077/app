@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:id="@+id/acc_ll_parent"
+    android:tag="layout/lyt_scroll_4xn_item_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginTop="@dimen/smart_4xn_item_vertical_margin"
+    android:layout_marginBottom="@dimen/smart_4xn_item_vertical_margin"
+    android:baselineAligned="false"
+    android:weightSum="4"
+    android:screenReaderFocusable="true">
+    <include
+        android:id="@+id/acc_item1"
+        android:focusable="false"
+        android:layout_width="@dimen/dimen_0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginEnd="@dimen/smart_4xn_item_horizontal_margin"
+        layout="@layout/item_smart_grp_grid"/>
+    <include
+        android:id="@+id/acc_item2"
+        android:layout_width="@dimen/dimen_0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="@dimen/smart_4xn_item_horizontal_margin"
+        android:layout_marginEnd="@dimen/smart_4xn_item_horizontal_margin"
+        layout="@layout/item_smart_grp_grid"/>
+    <include
+        android:id="@+id/acc_item3"
+        android:layout_width="@dimen/dimen_0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="@dimen/smart_4xn_item_horizontal_margin"
+        android:layout_marginEnd="@dimen/smart_4xn_item_horizontal_margin"
+        layout="@layout/item_smart_grp_grid"/>
+    <include
+        android:id="@+id/acc_item4"
+        android:layout_width="@dimen/dimen_0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="@dimen/smart_4xn_item_horizontal_margin"
+        layout="@layout/item_smart_grp_grid"/>
+</LinearLayout>

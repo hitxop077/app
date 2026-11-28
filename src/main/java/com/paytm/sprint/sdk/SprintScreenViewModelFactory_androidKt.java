@@ -1,0 +1,37 @@
+package com.paytm.sprint.sdk;
+
+import com.paytm.sprint.sdk.monitoring.SprintScreenMonitor;
+import com.paytm.sprint.sdk.sdui.dependencies.SprintScreenDependencies;
+import kotlin.Metadata;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.reflect.KClass;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes10.dex */
+@Metadata(d1 = {"\u0000\u0014\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\u001a!\u0010\u0005\u001a\u0004\u0018\u00010\u00042\u0006\u0010\u0001\u001a\u00020\u00002\u0006\u0010\u0003\u001a\u00020\u0002H\u0000¢\u0006\u0004\b\u0005\u0010\u0006¨\u0006\u0007"}, d2 = {"Lcom/paytm/sprint/sdk/sdui/dependencies/SprintScreenDependencies;", "dependencies", "Lcom/paytm/sprint/sdk/monitoring/SprintScreenMonitor;", "monitor", "Landroidx/lifecycle/KpPYc30$RFQ3AA8;", "createSprintScreenViewModelFactory", "(Lcom/paytm/sprint/sdk/sdui/dependencies/SprintScreenDependencies;Lcom/paytm/sprint/sdk/monitoring/SprintScreenMonitor;)Landroidx/lifecycle/KpPYc30$RFQ3AA8;", "sprint-sdk_release"}, k = 2, mv = {2, 1, 0}, xi = 48)
+public final class SprintScreenViewModelFactory_androidKt {
+    public static final androidx.lifecycle.KpPYc30.RFQ3AA8 createSprintScreenViewModelFactory(final SprintScreenDependencies dependencies, final SprintScreenMonitor monitor) {
+        Intrinsics.checkNotNullParameter(dependencies, "dependencies");
+        Intrinsics.checkNotNullParameter(monitor, "monitor");
+        return new androidx.lifecycle.KpPYc30.RFQ3AA8() { // from class: com.paytm.sprint.sdk.SprintScreenViewModelFactory_androidKt.createSprintScreenViewModelFactory.1
+            @Override // androidx.lifecycle.KpPYc30.RFQ3AA8
+            public /* bridge */ /* synthetic */ androidx.lifecycle.Q5YIo create(Class cls, giothpj5.MY3jR mY3jR) {
+                return super.create(cls, mY3jR);
+            }
+
+            @Override // androidx.lifecycle.KpPYc30.RFQ3AA8
+            public /* bridge */ /* synthetic */ androidx.lifecycle.Q5YIo create(KClass kClass, giothpj5.MY3jR mY3jR) {
+                return super.create(kClass, mY3jR);
+            }
+
+            @Override // androidx.lifecycle.KpPYc30.RFQ3AA8
+            public <T extends androidx.lifecycle.Q5YIo> T create(Class<T> modelClass) {
+                Intrinsics.checkNotNullParameter(modelClass, "modelClass");
+                if (modelClass.isAssignableFrom(SprintScreenViewModel.class)) {
+                    return new SprintScreenViewModel(dependencies, monitor);
+                }
+                throw new IllegalArgumentException("Unknown ViewModel: " + modelClass);
+            }
+        };
+    }
+}

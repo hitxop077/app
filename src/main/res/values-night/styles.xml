@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="OauthSprintLoginTheme" parent="@style/Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/oauth_login_surface4</item>
+        <item name="android:statusBarColor">@color/oauth_login_surface4</item>
+        <item name="android:navigationBarColor">@color/oauth_login_surface4</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="oauthSprintBackgroundNeutralInverse">@color/oauth_sprint_background_neutral_inverse</item>
+        <item name="oauthSprintBackgroundPrimaryStrong">@color/oauth_sprint_background_primary_strong</item>
+        <item name="oauthSprintBackgroundPrimaryWeak">@color/oauth_sprint_background_primary_weak</item>
+        <item name="oauthSprintBackgroundSurface1">@color/oauth_sprint_background_surface1</item>
+        <item name="oauthSprintBackgroundSurface2">@color/oauth_sprint_background_surface2</item>
+        <item name="oauthSprintBackgroundSurface3">@color/oauth_sprint_background_surface3</item>
+        <item name="oauthSprintBackgroundSurface4">@color/oauth_sprint_background_surface4</item>
+        <item name="oauthSprintBorderError">@color/oauth_sprint_border_error</item>
+        <item name="oauthSprintBorderNeutralWeak">@color/oauth_sprint_border_neutral_weak</item>
+        <item name="oauthSprintBorderPrimaryStrong">@color/oauth_sprint_border_primary_strong</item>
+        <item name="oauthSprintTextNeutralMedium">@color/oauth_sprint_text_neutral_medium</item>
+        <item name="oauthSprintTextNeutralModerate">@color/oauth_sprint_text_neutral_moderate</item>
+        <item name="oauthSprintTextNeutralStrong">@color/oauth_sprint_text_neutral_strong</item>
+        <item name="oauthSprintTextNeutralWeak">@color/oauth_sprint_text_neutral_weak</item>
+        <item name="oauthSprintTextOnPrimary">@color/oauth_sprint_text_on_primary</item>
+        <item name="oauthSprintTextPrimaryMedium">@color/oauth_sprint_text_primary_medium</item>
+        <item name="oauthSprintTextPrimaryStrong">@color/oauth_sprint_text_primary_strong</item>
+        <item name="oauthSprintTextUniversalStrong">@color/oauth_sprint_text_universal_strong</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="Theme.AppCompat.DayNight.Dialog.Alert" parent="@style/Theme.AppCompat.Dialog.Alert">
+    </style>
+    <style name="Theme.AppCompat.DayNight.NoActionBar" parent="@style/Theme.AppCompat.NoActionBar">
+    </style>
+    <style name="Theme.Material3.DayNight.NoActionBar" parent="@style/Theme.Material3.Dark.NoActionBar">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight" parent="@style/Theme.MaterialComponents">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight.Dialog.Alert" parent="@style/Theme.MaterialComponents.Dialog.Alert">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight.NoActionBar" parent="@style/Theme.MaterialComponents.NoActionBar">
+    </style>
+</resources>

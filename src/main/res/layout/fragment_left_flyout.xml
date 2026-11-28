@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/acc_parentLayoutFlyout"
+    android:tag="layout/fragment_left_flyout_0"
+    android:background="@color/color_F4F5F7"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:screenReaderFocusable="true">
+    <FrameLayout
+        android:id="@+id/acc_flyout_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentTop="true"
+        android:screenReaderFocusable="true"/>
+</RelativeLayout>

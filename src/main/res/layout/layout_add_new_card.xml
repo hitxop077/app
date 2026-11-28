@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:tag="layout/layout_add_new_card_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/dimen_12dp"
+    android:layout_marginBottom="@dimen/dimen_12dp">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/ivAdd"
+        android:layout_width="@dimen/dimen_28dp"
+        android:layout_height="@dimen/dimen_28dp"
+        android:src="@drawable/add"
+        android:layout_marginEnd="@dimen/dimen_12dp"
+        app:tint="?attr/iconPrimaryMedium"/>
+    <TextView
+        android:textSize="@dimen/dimen_16sp"
+        android:textColor="?attr/textPrimaryMedium"
+        android:id="@+id/cardNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/saved_payment_add_card"/>
+</LinearLayout>

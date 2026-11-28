@@ -1,0 +1,98 @@
+package org.bouncycastle.jcajce.provider.symmetric;
+
+import Gr.Bv3FS;
+import Gr.VVpVRy;
+import Kr.AAnYcst;
+import Kr.Lx1jI;
+import org.bouncycastle.crypto.HicDZW;
+import org.bouncycastle.jcajce.provider.config.ConfigurableProvider;
+import org.bouncycastle.jcajce.provider.symmetric.util.BaseBlockCipher;
+import org.bouncycastle.jcajce.provider.symmetric.util.BaseKeyGenerator;
+import org.bouncycastle.jcajce.provider.symmetric.util.BaseStreamCipher;
+import org.bouncycastle.jcajce.provider.symmetric.util.IvAlgorithmParameters;
+import org.bouncycastle.jcajce.provider.util.AlgorithmProvider;
+import p211gr.JmXmcSi;
+import p486pr.SFMiYa;
+
+/* JADX INFO: loaded from: classes5.dex */
+public final class ChaCha {
+
+    public static class AlgParams extends IvAlgorithmParameters {
+        @Override // org.bouncycastle.jcajce.provider.symmetric.util.IvAlgorithmParameters, java.security.AlgorithmParametersSpi
+        public String engineToString() {
+            return "ChaCha7539 IV";
+        }
+    }
+
+    public static class AlgParamsCC1305 extends IvAlgorithmParameters {
+        @Override // org.bouncycastle.jcajce.provider.symmetric.util.IvAlgorithmParameters, java.security.AlgorithmParametersSpi
+        public String engineToString() {
+            return "ChaCha20-Poly1305 IV";
+        }
+    }
+
+    public static class Base extends BaseStreamCipher {
+        public Base() {
+            super(new VVpVRy(), 8);
+        }
+    }
+
+    public static class Base7539 extends BaseStreamCipher {
+        public Base7539() {
+            super(new Bv3FS(), 12);
+        }
+    }
+
+    public static class BaseCC20P1305 extends BaseBlockCipher {
+        public BaseCC20P1305() {
+            super((AAnYcst) new Lx1jI(), true, 12);
+        }
+    }
+
+    public static class KeyGen extends BaseKeyGenerator {
+        public KeyGen() {
+            super("ChaCha", 128, new HicDZW());
+        }
+    }
+
+    public static class KeyGen7539 extends BaseKeyGenerator {
+        public KeyGen7539() {
+            super("ChaCha7539", 256, new HicDZW());
+        }
+    }
+
+    public static class Mappings extends AlgorithmProvider {
+        private static final String PREFIX = ChaCha.class.getName();
+
+        @Override // org.bouncycastle.jcajce.provider.util.AlgorithmProvider
+        public void configure(ConfigurableProvider configurableProvider) {
+            StringBuilder sb2 = new StringBuilder();
+            String str = PREFIX;
+            sb2.append(str);
+            sb2.append("$Base");
+            configurableProvider.addAlgorithm("Cipher.CHACHA", sb2.toString());
+            configurableProvider.addAlgorithm("KeyGenerator.CHACHA", str + "$KeyGen");
+            configurableProvider.addAlgorithm("Cipher.CHACHA7539", str + "$Base7539");
+            configurableProvider.addAlgorithm("KeyGenerator.CHACHA7539", str + "$KeyGen7539");
+            configurableProvider.addAlgorithm("AlgorithmParameters.CHACHA7539", str + "$AlgParams");
+            configurableProvider.addAlgorithm("Alg.Alias.Cipher.CHACHA20", "CHACHA7539");
+            configurableProvider.addAlgorithm("Alg.Alias.KeyGenerator.CHACHA20", "CHACHA7539");
+            configurableProvider.addAlgorithm("Alg.Alias.AlgorithmParameters.CHACHA20", "CHACHA7539");
+            configurableProvider.addAlgorithm("Alg.Alias.KeyGenerator.CHACHA20-POLY1305", "CHACHA7539");
+            StringBuilder sb3 = new StringBuilder();
+            sb3.append("Alg.Alias.KeyGenerator.");
+            JmXmcSi jmXmcSi = SFMiYa.qTUhfZ;
+            sb3.append(jmXmcSi);
+            configurableProvider.addAlgorithm(sb3.toString(), "CHACHA7539");
+            configurableProvider.addAlgorithm("Cipher.CHACHA20-POLY1305", str + "$BaseCC20P1305");
+            configurableProvider.addAlgorithm("AlgorithmParameters.CHACHA20-POLY1305", str + "$AlgParamsCC1305");
+            configurableProvider.addAlgorithm("Alg.Alias.Cipher." + jmXmcSi, "CHACHA20-POLY1305");
+            configurableProvider.addAlgorithm("Alg.Alias.AlgorithmParameters." + jmXmcSi, "CHACHA20-POLY1305");
+            configurableProvider.addAlgorithm("Alg.Alias.Cipher.OID." + jmXmcSi, "CHACHA20-POLY1305");
+            configurableProvider.addAlgorithm("Alg.Alias.AlgorithmParameters.OID." + jmXmcSi, "CHACHA20-POLY1305");
+        }
+    }
+
+    private ChaCha() {
+    }
+}

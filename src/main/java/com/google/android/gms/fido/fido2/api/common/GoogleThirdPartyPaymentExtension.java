@@ -1,0 +1,36 @@
+package com.google.android.gms.fido.fido2.api.common;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
+import f5zilcb.Lx1jI;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes8.dex */
+public class GoogleThirdPartyPaymentExtension extends AbstractSafeParcelable {
+    public static final Parcelable.Creator<GoogleThirdPartyPaymentExtension> CREATOR = new yyn8q.XbU7b();
+    public final boolean njNibPNp;
+
+    public GoogleThirdPartyPaymentExtension(boolean z10) {
+        this.njNibPNp = z10;
+    }
+
+    public boolean equals(Object obj) {
+        return (obj instanceof GoogleThirdPartyPaymentExtension) && this.njNibPNp == ((GoogleThirdPartyPaymentExtension) obj).qLLw0g();
+    }
+
+    public int hashCode() {
+        return Lx1jI.aXYSYCVY(Boolean.valueOf(this.njNibPNp));
+    }
+
+    public boolean qLLw0g() {
+        return this.njNibPNp;
+    }
+
+    @Override // android.os.Parcelable
+    public void writeToParcel(Parcel parcel, int i10) {
+        int iEszJ2B0a = yp21t1.AAnYcst.eszJ2B0a(parcel);
+        yp21t1.AAnYcst.eLbhX59K(parcel, 1, qLLw0g());
+        yp21t1.AAnYcst.aXYSYCVY(parcel, iEszJ2B0a);
+    }
+}

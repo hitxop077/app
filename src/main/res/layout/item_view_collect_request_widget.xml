@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:tag="layout/item_view_collect_request_widget_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/dimen_16dp"
+    android:layout_marginRight="@dimen/dimen_16dp"
+    android:layout_marginBottom="@dimen/dimen_8dp">
+    <TextView
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dimen_16dp"
+        android:text="@string/mt_collect_requests"
+        style="@style/MTHomeSubHeadingNoBgTextStyle"/>
+    <net.one97.paytm.collect.view.PaymentReqNestedScrollableHost
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/pendingRequestsVp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_16dp"/>
+    </net.one97.paytm.collect.view.PaymentReqNestedScrollableHost>
+    <com.google.android.material.tabs.TabLayout
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/indicatorTl"
+        android:tag="binding_1"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/dimen_8dp"
+        android:layout_marginTop="@dimen/dimen_16dp"
+        app:tabBackground="@drawable/selector_mt_collect_request_indicator"
+        app:tabIndicatorFullWidth="false"
+        app:tabIndicatorHeight="0dp"/>
+</LinearLayout>

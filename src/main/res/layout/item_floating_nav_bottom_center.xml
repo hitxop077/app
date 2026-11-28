@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:tag="layout/item_floating_nav_bottom_center_0"
+    android:paddingTop="@dimen/dimen_2dp"
+    android:paddingBottom="@dimen/dimen_2dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:id="@+id/centerItemParent"
+        android:tag="binding_1"
+        android:background="@drawable/floating_nav_bottom_center_bg"
+        android:focusable="true"
+        android:clickable="true"
+        android:layout_width="@dimen/dimen_112dp"
+        android:layout_height="@dimen/dimen_60dp"
+        android:screenReaderFocusable="true">
+        <net.one97.storefront.sfbaseviews.SFBaseImageView
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/groupImageView"
+            android:tag="binding_2"
+            android:focusable="false"
+            android:layout_width="@dimen/dimen_24dp"
+            android:layout_height="@dimen/dimen_24dp"
+            android:layout_marginTop="@dimen/dimen_2dp"/>
+        <net.one97.storefront.customviews.SFRobotoTextView
+            android:textSize="@dimen/dimen_12dp"
+            android:textColor="@android:color/white"
+            android:ellipsize="end"
+            android:gravity="start|center_vertical"
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/categoryTitle"
+            android:tag="binding_3"
+            android:focusable="false"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dimen_6dp"
+            android:maxLines="1"
+            android:textAlignment="viewStart"
+            android:paddingStart="@dimen/dimen_14dp"
+            android:paddingEnd="@dimen/dimen_14dp"
+            android:letterSpacing="0.04"/>
+    </LinearLayout>
+</FrameLayout>

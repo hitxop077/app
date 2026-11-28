@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardFriendSuggestions"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/dimen_12dp"
+    android:layout_marginBottom="@dimen/dimen_12dp"
+    android:layout_marginStart="@dimen/dimen_16dp"
+    android:layout_marginEnd="@dimen/dimen_16dp"
+    app:cardBackgroundColor="@color/color_2F81ED"
+    app:cardCornerRadius="@dimen/dimen_14dp"
+    app:cardElevation="@dimen/dimen_0dp">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/text_size_12sp"
+        android:textColor="@color/white"
+        android:layout_gravity="center"
+        android:id="@+id/friendSuggestionTextView"
+        android:padding="@dimen/dimen_8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/referral_confused_item_text"
+        android:singleLine="true"
+        android:fontFamily="sans-serif-medium"
+        android:textFontWeight="600"/>
+</androidx.cardview.widget.CardView>

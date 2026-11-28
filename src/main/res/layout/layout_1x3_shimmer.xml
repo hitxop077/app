@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.one97.paytm.common.views.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/shimmer_layout"
+    android:visibility="visible"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dimen_96dp">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dimen_96dp"
+        android:layout_weight="3">
+        <View
+            android:id="@+id/shimmer_view1"
+            android:background="@drawable/sf_1x3_shimmer"
+            android:layout_width="@dimen/dimen_0dp"
+            android:layout_height="@dimen/dimen_96dp"
+            android:layout_weight="1"/>
+        <View
+            android:id="@+id/shimmer_view2"
+            android:background="@drawable/sf_1x3_shimmer"
+            android:layout_width="@dimen/dimen_0dp"
+            android:layout_height="@dimen/dimen_96dp"
+            android:layout_marginLeft="@dimen/dimen_8dp"
+            android:layout_marginRight="@dimen/dimen_8dp"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="@dimen/dimen_8dp"/>
+        <View
+            android:id="@+id/shimmer_view3"
+            android:background="@drawable/sf_1x3_shimmer"
+            android:layout_width="@dimen/dimen_0dp"
+            android:layout_height="@dimen/dimen_96dp"
+            android:layout_weight="1"/>
+    </LinearLayout>
+</net.one97.paytm.common.views.ShimmerFrameLayout>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/lyt_jw_active_item_0"
+    android:layout_width="@dimen/dimen_60dp"
+    android:layout_height="@dimen/dimen_52"
+    android:importantForAccessibility="no">
+    <View
+        android:id="@+id/v_left"
+        android:tag="binding_1"
+        android:layout_width="@dimen/dimen_12"
+        android:layout_height="@dimen/dimen_3dp"
+        android:importantForAccessibility="no"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <View
+        android:id="@+id/v_right"
+        android:tag="binding_2"
+        android:layout_width="@dimen/dimen_12"
+        android:layout_height="@dimen/dimen_3dp"
+        android:importantForAccessibility="no"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <net.one97.storefront.sfbaseviews.SFBaseImageView
+        android:id="@+id/img_ripple"
+        android:tag="binding_3"
+        android:background="@color/transparent"
+        android:layout_width="@dimen/dimen_52"
+        android:layout_height="@dimen/dimen_52"
+        android:importantForAccessibility="no"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <net.one97.storefront.sfbaseviews.SFBaseImageView
+        android:id="@+id/img_icon"
+        android:tag="binding_4"
+        android:layout_width="@dimen/dimen_34dp"
+        android:layout_height="@dimen/dimen_34dp"
+        android:importantForAccessibility="no"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/v_right"
+        app:layout_constraintStart_toEndOf="@+id/v_left"
+        app:layout_constraintTop_toTopOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

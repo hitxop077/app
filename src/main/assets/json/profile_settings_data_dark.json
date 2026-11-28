@@ -1,0 +1,229 @@
+{
+  "page_id": 56457,
+  "page_name": "Profile Settings",
+  "context": {
+    "user": {
+      "user_id": 147095960,
+      "aaid": "",
+      "user_stage": "ALL_UPSELL",
+      "i_user": false
+    },
+    "request_id": "27b0fd89-f7cb-4889-a0e3-7ba22c4b5741-30031356",
+    "serv_by": "j21"
+  },
+  "paytm_logo_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/paytm_logo.png",
+  "page": [
+    {
+      "id": 352067,
+      "views": [
+        {
+          "id": 352067,
+          "type": "list-small-ti",
+          "title": "Profile Settings",
+          "items": [
+            {
+              "id": 3193200,
+              "name": "Profile",
+              "url": "paytmmp://mini-app?aId=940542f833d04ec0a712172bb1ca6ea2&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXRoIjoiL2g1c2V0dGluZ3MvdjEvaW5kZXguaHRtbCMvcHJvZmlsZSJ9",
+              "url_type": "embed",
+              "source": "widgetServe",
+              "seourl": "paytmmp://mini-app?aId=940542f833d04ec0a712172bb1ca6ea2&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXRoIjoiL2g1c2V0dGluZ3MvdjEvaW5kZXguaHRtbCMvcHJvZmlsZSJ9",
+              "bannerId": "3193200",
+              "subContext": "list-small-ti",
+              "ct_campaign_id": "1774858624_20260330",
+              "j": "496924978",
+              "slotId": "1",
+              "ct_variant_id": "Variant A",
+              "image_url": "https://assetscdn1.paytm.com/images/wap/production/20251201/1764584210663.png",
+              "subtitle": "Add or update your personal details and preferences for personalised experience",
+              "item_id": 0,
+              "priority": 100,
+              "reason": "OVERRIDE",
+              "cmp_src": "cust-ocl"
+            },
+            {
+              "id": 3211367,
+              "name": "Active Paytm Services",
+              "url": "paytmmp://mini-app?aId=cce79c95d1544eca9f20a2ba0f7a27db&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXRoIjoiL2g1L2xvZ2luLyMvcGF5dG1TZXJ2aWNlcyJ9",
+              "url_type": "embed",
+              "source": "widgetServe",
+              "seourl": "paytmmp://mini-app?aId=cce79c95d1544eca9f20a2ba0f7a27db&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXRoIjoiL2g1L2xvZ2luLyMvcGF5dG1TZXJ2aWNlcyJ9",
+              "bannerId": "3211367",
+              "subContext": "list-small-ti",
+              "ct_campaign_id": "1774858624_20260330",
+              "j": "496924978",
+              "slotId": "3",
+              "ct_variant_id": "Variant D",
+              "image_url": "https://assetscdn1.paytm.com/images/wap/production/20251201/1764584934934.png",
+              "subtitle": "View all your services",
+              "item_id": 0,
+              "priority": 100,
+              "reason": "OVERRIDE",
+              "cmp_src": "cust-ocl"
+            },
+            {
+              "id": 3211365,
+              "name": "Saved Addresses",
+              "url": "paytmmp://mini-app?aId=940542f833d04ec0a712172bb1ca6ea2&data=eyJwYXJhbXMiOiI/bGFuZGluZz10cnVlIiwicGF0aCI6Ii9oNS1zZXR0aW5nc3Z1ZS92Mi9pbmRleC5odG1sIy9oNS1zZXR0aW5ncy9zYXZlZC1hZGRyZXNzZXMifQ==",
+              "url_type": "embed",
+              "source": "widgetServe",
+              "seourl": "paytmmp://mini-app?aId=940542f833d04ec0a712172bb1ca6ea2&data=eyJwYXJhbXMiOiI/bGFuZGluZz10cnVlIiwicGF0aCI6Ii9oNS1zZXR0aW5nc3Z1ZS92Mi9pbmRleC5odG1sIy9oNS1zZXR0aW5ncy9zYXZlZC1hZGRyZXNzZXMifQ==",
+              "bannerId": "3211365",
+              "subContext": "list-small-ti",
+              "ct_campaign_id": "1774858624_20260330",
+              "j": "496924978",
+              "slotId": "5",
+              "ct_variant_id": "Variant B",
+              "image_url": "https://assetscdn1.paytm.com/images/wap/production/20251201/1764584462889.png",
+              "subtitle": "Add or modify addresses where you want your shopped products to be delivered",
+              "item_id": 0,
+              "priority": 100,
+              "reason": "OVERRIDE",
+              "cmp_src": "cust-ocl"
+            },
+            {
+              "id": 3211366,
+              "name": "Security & Privacy",
+              "url": "paytmmp://mini-app?aId=940542f833d04ec0a712172bb1ca6ea2&data=eyJwYXRoIjoiL2g1LXNldHRpbmdzdnVlL3YyL2luZGV4Lmh0bWwjL2g1LXNldHRpbmdzL2NvbnRyb2wtc2NyZWVuLXJlY29yZGluZyJ9",
+              "url_type": "embed",
+              "source": "widgetServe",
+              "seourl": "paytmmp://mini-app?aId=940542f833d04ec0a712172bb1ca6ea2&data=eyJwYXRoIjoiL2g1LXNldHRpbmdzdnVlL3YyL2luZGV4Lmh0bWwjL2g1LXNldHRpbmdzL2NvbnRyb2wtc2NyZWVuLXJlY29yZGluZyJ9",
+              "bannerId": "3211366",
+              "subContext": "list-small-ti",
+              "ct_campaign_id": "1774858624_20260330",
+              "j": "496924978",
+              "slotId": "6",
+              "ct_variant_id": "Variant C",
+              "image_url": "https://assetscdn1.paytm.com/images/wap/production/20251201/1764584730174.png",
+              "subtitle": "Manage Security Shield, Account Security Tips, Manage Logged-in Accounts",
+              "item_id": 0,
+              "priority": 100,
+              "reason": "OVERRIDE",
+              "cmp_src": "cust-ocl"
+            },
+            {
+              "id": 3193227,
+              "name": "Manage Notifications",
+              "url": "paytmmp://mini-app?aId=940542f833d04ec0a712172bb1ca6ea2&data=eyJzcGFyYW1zIjp7ImlzRGFya01vZGUiOnRydWV9LCJwYXRoIjoiL2g1c2V0dGluZ3MvdjEvaW5kZXguaHRtbCMvbm90aWZpY2F0aW9ucyJ9",
+              "url_type": "embed",
+              "source": "widgetServe",
+              "seourl": "paytmmp://mini-app?aId=940542f833d04ec0a712172bb1ca6ea2&data=eyJzcGFyYW1zIjp7ImlzRGFya01vZGUiOnRydWV9LCJwYXRoIjoiL2g1c2V0dGluZ3MvdjEvaW5kZXguaHRtbCMvbm90aWZpY2F0aW9ucyJ9",
+              "bannerId": "3193227",
+              "subContext": "list-small-ti",
+              "ct_campaign_id": "1774858624_20260330",
+              "j": "496924978",
+              "slotId": "8",
+              "ct_variant_id": "Variant E",
+              "image_url": "https://assetscdn1.paytm.com/images/wap/production/20251201/1764585535415.png",
+              "subtitle": "Manage how you want to receive important updates",
+              "item_id": 0,
+              "priority": 100,
+              "reason": "OVERRIDE",
+              "cmp_src": "cust-ocl"
+            },
+            {
+              "id": 3211386,
+              "name": "Change Language",
+              "url": "paytmmp://mini-app?aId=940542f833d04ec0a712172bb1ca6ea2&data=eyJwYXJhbXMiOiI/bGFuZGluZz10cnVlJnByZXZpb3VzUGFnZT1wcm9maWxlX3NldHRpbmdzIiwicGF0aCI6Ii9oNXNldHRpbmdzL3YxL2luZGV4Lmh0bWwjL3NldHRpbmdzL3ByZWZlcnJlZC1sYW5ndWFnZSJ9",
+              "url_type": "embed",
+              "source": "widgetServe",
+              "seourl": "paytmmp://mini-app?aId=940542f833d04ec0a712172bb1ca6ea2&data=eyJwYXJhbXMiOiI/bGFuZGluZz10cnVlJnByZXZpb3VzUGFnZT1wcm9maWxlX3NldHRpbmdzIiwicGF0aCI6Ii9oNXNldHRpbmdzL3YxL2luZGV4Lmh0bWwjL3NldHRpbmdzL3ByZWZlcnJlZC1sYW5ndWFnZSJ9",
+              "bannerId": "3211386",
+              "subContext": "list-small-ti",
+              "ct_campaign_id": "1774858624_20260330",
+              "j": "496924978",
+              "slotId": "10",
+              "ct_variant_id": "Variant F",
+              "image_url": "https://assetscdn1.paytm.com/images/wap/production/20251201/1764586207719.png",
+              "subtitle": "Change the language you use the Paytm app in",
+              "item_id": 0,
+              "priority": 100,
+              "reason": "OVERRIDE",
+              "cmp_src": "cust-ocl"
+            },
+            {
+              "id": 3211387,
+              "name": "Logout",
+              "url": "paytmmp://sprint?data=ewogICJsIjogewogICAgInUiOiAiaHR0cHM6Ly93ZWJhcHBzc3RhdGljLnBheXRtLmNvbS9ncm93dGgvc3ByaW50L3Byb2ZpbGUvbG9nb3V0X3BvcHVwX2xheW91dC5qc29uIiwKICAgICJ0IjogIm5ldHdvcmsiLAogICAgImMiOiAicHNwX2wiCiAgfSwKICAidCI6ICJMb2dvdXQiLAogICJwIjogewogICAgInNoZWV0X2hlaWdodCI6ICIwLjM1IiwKICAgICJzaGVldF9jb3JuZXJfcmFkaXVzIjogIjIwIiwKICAgICJzaGVldF9kcmFnZ2FibGUiOiAidHJ1ZSIKICB9Cn0=&mode=bs",
+              "url_type": "embed",
+              "source": "widgetServe",
+              "tag": "logout",
+              "seourl": "paytmmp://sprint?data=ewogICJsIjogewogICAgInUiOiAiaHR0cHM6Ly93ZWJhcHBzc3RhdGljLnBheXRtLmNvbS9ncm93dGgvc3ByaW50L3Byb2ZpbGUvbG9nb3V0X3BvcHVwX2xheW91dC5qc29uIiwKICAgICJ0IjogIm5ldHdvcmsiLAogICAgImMiOiAicHNwX2wiCiAgfSwKICAidCI6ICJMb2dvdXQiLAogICJwIjogewogICAgInNoZWV0X2hlaWdodCI6ICIwLjM1IiwKICAgICJzaGVldF9jb3JuZXJfcmFkaXVzIjogIjIwIiwKICAgICJzaGVldF9kcmFnZ2FibGUiOiAidHJ1ZSIKICB9Cn0=&mode=bs",
+              "bannerId": "3211387",
+              "subContext": "list-small-ti",
+              "ct_campaign_id": "1774858624_20260330",
+              "j": "496924978",
+              "slotId": "14",
+              "ct_variant_id": "Variant G",
+              "image_url": "https://assetscdn1.paytm.com/images/wap/production/20251201/1764586598569.png",
+              "subtitle": "Logout from your Paytm account on this device",
+              "item_id": 0,
+              "priority": 100,
+              "reason": "OVERRIDE",
+              "cmp_src": "cust-ocl",
+              "custom_properties": {
+                "themeSpecific": "true",
+                "isDarkMode": "false"
+              }
+            },
+            {
+              "id": 3218930,
+              "name": "Logout",
+              "url": "paytmmp://sprint?data=eyJsIjogeyJ1IjogImh0dHBzOi8vd2ViYXBwc3N0YXRpYy5wYXl0bS5jb20vZ3Jvd3RoL3NwcmludC9wcm9maWxlL2xvZ291dF9wb3B1cF9sYXlvdXRfZGFyay5qc29uIiwiYyI6ICJwc3BfbCJ9LCJwIjogeyJzaGVldF9oZWlnaHQiOiAid3JhcF9jb250ZW50Iiwic2hlZXRfbG9hZGluZ19oZWlnaHQiOiAiMC40Iiwic2hlZXRfY29ybmVyX3JhZGl1cyI6ICIyMCIsInNoZWV0X2RyYWdnYWJsZSI6ICJmYWxzZSJ9fQ==&mode=bs",
+              "url_type": "embed",
+              "source": "widgetServe",
+              "tag": "logout",
+              "seourl": "paytmmp://sprint?data=eyJsIjogeyJ1IjogImh0dHBzOi8vd2ViYXBwc3N0YXRpYy5wYXl0bS5jb20vZ3Jvd3RoL3NwcmludC9wcm9maWxlL2xvZ291dF9wb3B1cF9sYXlvdXRfZGFyay5qc29uIiwiYyI6ICJwc3BfbCJ9LCJwIjogeyJzaGVldF9oZWlnaHQiOiAid3JhcF9jb250ZW50Iiwic2hlZXRfbG9hZGluZ19oZWlnaHQiOiAiMC40Iiwic2hlZXRfY29ybmVyX3JhZGl1cyI6ICIyMCIsInNoZWV0X2RyYWdnYWJsZSI6ICJmYWxzZSJ9fQ==&mode=bs",
+              "layout": {},
+              "bannerId": "3218930",
+              "subContext": "list-small-ti",
+              "ct_campaign_id": "1774858624_20260330",
+              "j": "496924978",
+              "slotId": "15",
+              "ct_variant_id": "Variant H",
+              "image_url": "https://assetscdn1.paytm.com/images/wap/production/20251201/1764586598569.png",
+              "subtitle": "Logout from your Paytm account on this device",
+              "item_id": 0,
+              "priority": 100,
+              "reason": "OVERRIDE",
+              "ga_category": "/",
+              "custom_properties": {
+                "themeSpecific": "true",
+                "isDarkMode": "true"
+              },
+              "cmp_src": "cust-ocl"
+            }
+          ],
+          "datasources": [
+            {
+              "manage_by_ct": 1
+            }
+          ],
+          "properties": {
+            "back_image": "https://webappsstatic.paytm.com/growth/sprint/assets/back_dark.png",
+            "placeholder_color": "#171717"
+          },
+          "meta_layout": {
+            "bg_color": "#1b1b1b",
+            "is_peakin": false,
+            "separator_bottom": "#282828",
+            "title_text_color": "#ffffff"
+          },
+          "item_layout": {
+            "name_text_color": "#FFFFFF",
+            "subtitle_text_color": "#FFFFFF"
+          }
+        }
+      ]
+    }
+  ],
+  "footer_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/footer1.png",
+  "placeholder_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/placeholder.png",
+  "ga_key": "/h/profile-settings-clpid-56457",
+  "entity_type": "category",
+  "entity_associated_with": 66704,
+  "ga_category": "Others",
+  "vertical_name": "Others",
+  "layout": {},
+  "metadata": {}
+}

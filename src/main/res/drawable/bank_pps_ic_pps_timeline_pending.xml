@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="@dimen/dimen_17dp"
+    android:width="@dimen/dimen_16dp"
+    android:alpha="0.9"
+    android:viewportWidth="16"
+    android:viewportHeight="17">
+    <path
+        android:fillColor="#fff"
+        android:pathData="M7.817,15.266c3.866,0 7,-3.134 7,-7s-3.134,-7 -7,-7 -7,3.134 -7,7 3.134,7 7,7z"
+        android:strokeColor="#7f8386"
+        android:strokeWidth="1.5"/>
+    <path
+        android:fillColor="@color/bank_pps_color_00000000"
+        android:pathData="M7.003,5.917v3.887l1.905,1.654"
+        android:strokeColor="@color/color_7F8386"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"/>
+</vector>

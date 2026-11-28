@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/acc_ll_parent"
+    android:tag="layout/smart_carousel_card_2xn_root_v1_0"
+    android:background="@android:color/transparent"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/widget_top_padding"
+    android:layout_marginBottom="@dimen/widget_top_padding"
+    android:layout_marginVertical="@dimen/widget_top_padding"
+    android:screenReaderFocusable="true">
+    <androidx.compose.ui.platform.ComposeView
+        android:id="@+id/smart_carousel_card_2xn_compose_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:nestedScrollingEnabled="false"/>
+</LinearLayout>

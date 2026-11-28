@@ -1,0 +1,70 @@
+{
+  "page_id": 60075,
+  "page_name": "New scan and pay storefront",
+  "paytm_logo_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/paytm_logo.png",
+  "page": [
+    {
+      "id": 347305,
+      "views": [
+        {
+          "id": 347305,
+          "type": "shortcut-menu",
+          "title": "Shortcut Menu",
+          "items": [],
+          "views": [
+            {
+              "id": 347322,
+              "type": "action_widget",
+              "title": "Action Widget",
+              "items": [
+                {
+                  "id": 3063856,
+                  "name": "Add shortcut on homescreen",
+                  "url": "paytmmp://addoswidget?type=scan_qr_large",
+                  "url_type": "embed",
+                  "source": "storefront",
+                  "seourl": "paytmmp://addoswidget?type=scan_qr_large",
+                  "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3063856/13219848253496471.png",
+                  "item_id": 0,
+                  "priority": 4,
+                  "ga_category": "/"
+                },
+                {
+                  "id": 3063857,
+                  "name": "Link Rupay Credit Card",
+                  "url": "paytmmp://mini-app?aId=bf0fde1e742c426bbaacadab0e33b09e&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2UsInNob3dCYWNrQnV0dG9uIjpmYWxzZX0sInBhdGgiOiIvIy9tdC9oNS1jYy1sYXAifQ==&auto_linking=true",
+                  "url_type": "embed",
+                  "source": "storefront",
+                  "seourl": "paytmmp://mini-app?aId=bf0fde1e742c426bbaacadab0e33b09e&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2UsInNob3dCYWNrQnV0dG9uIjpmYWxzZX0sInBhdGgiOiIvIy9tdC9oNS1jYy1sYXAifQ==&auto_linking=true",
+                  "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3063857/13219881689064622.png",
+                  "item_id": 0,
+                  "priority": 6,
+                  "ga_category": "/"
+                },
+                {
+                  "id": 3063860,
+                  "name": "Settings",
+                  "url": "paytmmp://mini-app?aId=bf0fde1e742c426bbaacadab0e33b09e&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2UsInNob3dCYWNrQnV0dG9uIjpmYWxzZX0sInBhdGgiOiIvIy9tdC9zZXR0aW5ncy9sYW5kaW5nIn0=",
+                  "url_type": "embed",
+                  "source": "storefront",
+                  "seourl": "paytmmp://mini-app?aId=bf0fde1e742c426bbaacadab0e33b09e&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2UsInNob3dCYWNrQnV0dG9uIjpmYWxzZX0sInBhdGgiOiIvIy9tdC9zZXR0aW5ncy9sYW5kaW5nIn0=",
+                  "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3063860/13219937615803632.png",
+                  "item_id": 0,
+                  "priority": 9,
+                  "ga_category": "/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/footer1.png",
+  "placeholder_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/placeholder.png",
+  "ga_key": "/h/new-scan-and-pay-storefront-clpid-60075",
+  "entity_type": "category",
+  "ga_category": "Central App",
+  "vertical_name": "Central App",
+  "metadata": {}
+}

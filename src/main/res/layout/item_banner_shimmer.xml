@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="?attr/surface1"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <View
+        android:id="@+id/image_placeholder"
+        android:background="@drawable/pass_solid_circle_surface_four"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:backgroundTint="?attr/backgroundOffset2Strong"/>
+    <View
+        android:id="@+id/title_placeholder"
+        android:background="@drawable/pass_curved_corner_button"
+        android:layout_width="100dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="@dimen/dimen_12dp"
+        android:backgroundTint="?attr/backgroundOffset2Strong"/>
+</LinearLayout>

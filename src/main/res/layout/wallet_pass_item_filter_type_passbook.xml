@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="wrap_content"
+    android:layout_height="30dp">
+    <RelativeLayout
+        android:layout_gravity="center_vertical"
+        android:orientation="horizontal"
+        android:background="@drawable/wallet_pass_blue_filter_button_theame"
+        android:padding="@dimen/wallet_pb_5_dp"
+        android:layout_width="match_parent"
+        android:layout_height="30dp">
+        <TextView
+            android:textColor="@android:color/white"
+            android:gravity="center_vertical"
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerVertical="true"/>
+        <ImageView
+            android:gravity="center_vertical"
+            android:id="@+id/remove"
+            android:clickable="true"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:layout_marginLeft="2dp"
+            android:src="0x7f0813bb"
+            android:layout_toRightOf="@+id/title"
+            android:layout_centerVertical="true"/>
+    </RelativeLayout>
+    <View
+        android:layout_width="@dimen/wallet_pb_5_dp"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textColor="?attr/textNeutralStrong"
+        android:id="@+id/availBalTv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/passbook_avail_balance_txt"
+        android:lineSpacingExtra="@dimen/dimen_3sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="?attr/paytmTextAppearanceBodyBold"/>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textColor="?attr/textNeutralStrong"
+        android:ellipsize="end"
+        android:id="@+id/amountTv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="2"
+        android:lineSpacingExtra="@dimen/dimen_3sp"
+        android:layout_marginStart="@dimen/dimen_4dp"
+        app:layout_constrainedWidth="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/availBalTv"
+        app:layout_constraintTop_toTopOf="parent"
+        style="?attr/paytmTextAppearanceBody"/>
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/balGroup"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:constraint_referenced_ids="availBalTv, amountTv"/>
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/progressGroup"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:constraint_referenced_ids="fetchingBalanceTv, progress"/>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textStyle="italic"
+        android:textColor="?attr/textNeutralMedium"
+        android:id="@+id/fetchingBalanceTv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/passbook_fetch_balance_txt"
+        android:lineSpacingExtra="3sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="?attr/paytmTextAppearanceBody"/>
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/progress"
+        android:layout_width="@dimen/dimen_60dp"
+        android:layout_height="@dimen/dimen_14dp"
+        android:layout_marginStart="@dimen/dimen_8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/fetchingBalanceTv"
+        app:layout_constraintTop_toTopOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference
+        android:title="Mock URL Settings"
+        android:key="MockUrlActivity"/>
+    <Preference
+        android:title="Storefront/home debug settings"
+        android:key="SfHomeDebugMainActivity"/>
+    <Preference
+        android:layout_height="match_parent"
+        android:title="Mock Header Activity"
+        android:key="MockHeaderActivity"/>
+    <Preference
+        android:title="Clear Network Cache"
+        android:key="ClearNetworkCache"/>
+    <Preference
+        android:title="Dynamic Apps Flyer link generate"
+        android:key="DynamicAppsFlyerLinkGenerate"/>
+    <Preference
+        android:enabled="true"
+        android:title="H5 Base URL"
+        android:selectable="false"
+        android:key="h5_url"
+        android:summary=""/>
+    <Preference
+        android:title="CLISDK Status:NA"
+        android:key="buildCLISDKStatus"/>
+    <Preference
+        android:title="QaBuildType:NA"
+        android:key="BuildTypeSelected"/>
+    <Preference
+        android:title="IB Version Code:"
+        android:key="ibVersionCode"/>
+    <Preference
+        android:title="MiniApp Settings"
+        android:key="MiniAppSettings"/>
+    <Preference
+        android:title="PG Base Url Settings"
+        android:key="PGBaseUrl"/>
+    <Preference
+        android:title="Permission Request Deeplink Test"
+        android:key="PermissionRequestDeeplinkTest"/>
+    <Preference
+        android:title="Task Pilot Test"
+        android:key="taskPilotTest"/>
+    <Preference
+        android:title="Sms Test"
+        android:key="smsTest"/>
+    <Preference
+        android:title="Chat/Discovery Settings"
+        android:key="discoveryDebug"
+        android:summary="Test suggested payees API"/>
+    <SwitchPreference
+        android:id="@+id/preponeDisable"
+        android:title="Disable prepone"
+        android:key="PreponeDisable"
+        android:summary="Note: This feature works on Performance Flavour only"
+        android:defaultValue="false"/>
+    <SwitchPreference
+        android:key="ScreenshotModeDisableDebug"
+        android:summary="Block screenshots on sensitive \10screens"
+        android:defaultValue="true"/>
+    <Preference
+        android:title="Start HawkEye Uploads"
+        android:key="LaunchHawkEyeUploads"/>
+    <Preference
+        android:title="Check Integrity JARVIS"
+        android:key="jarvisIntegrity"/>
+    <Preference
+        android:title="Check Integrity Bank"
+        android:key="bankIntegrity"/>
+    <Preference
+        android:title="Prod Auth Data"
+        android:key="prodAuthData"/>
+    <SwitchPreference
+        android:key="networkInterception"
+        android:summary="@string/qa_app_network_interception"
+        android:defaultValue="false"/>
+    <Preference
+        android:title="Change Automation Id"
+        android:key="automationId"/>
+    <Preference
+        android:title="Thread Dump"
+        android:key="doAThreadDump"/>
+    <SwitchPreference
+        android:key="hawkeyeFilterEngine"
+        android:summary="Hawkeye Filter Engine For Launch Build"
+        android:defaultValue="false"/>
+</PreferenceScreen>

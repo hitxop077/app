@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:id="@+id/ll_pill"
+    android:background="@drawable/home_search_pill_unselected"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:foreground="@drawable/sf_cta_ripple"
+    android:layout_marginEnd="@dimen/dimen_8dp"
+    android:screenReaderFocusable="true">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="center"
+        android:id="@+id/image_iv"
+        android:focusable="false"
+        android:visibility="gone"
+        android:layout_width="@dimen/dimen_16dp"
+        android:layout_height="@dimen/dimen_16dp"
+        android:scaleType="fitXY"
+        android:layout_marginStart="@dimen/dimen_7dp"
+        android:layout_marginEnd="@dimen/dimen_4dp"/>
+    <TextView
+        android:textSize="@dimen/dimen_14dp"
+        android:textColor="@color/white"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:id="@+id/tvPill"
+        android:paddingLeft="@dimen/dimen_12dp"
+        android:paddingTop="@dimen/dimen_8dp"
+        android:paddingRight="@dimen/dimen_12dp"
+        android:paddingBottom="@dimen/dimen_8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="@dimen/dimen_60dp"
+        android:maxLines="1"
+        android:paddingHorizontal="@dimen/dimen_12dp"
+        android:paddingVertical="@dimen/dimen_8dp"/>
+</LinearLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<level-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:maxLevel="1">
+        <shape android:shape="oval">
+            <solid android:color="?attr/surface1"/>
+            <size
+                android:height="@dimen/dimen_60dp"
+                android:width="@dimen/dimen_60dp"/>
+            <stroke
+                android:width="@dimen/dimen_1dp"
+                android:color="?attr/borderNeutralMedium"/>
+        </shape>
+    </item>
+    <item android:maxLevel="2">
+        <shape android:shape="oval">
+            <solid android:color="?attr/surface1"/>
+            <stroke
+                android:width="@dimen/dimen_2dp"
+                android:color="?attr/borderNeutralWeak"/>
+            <size
+                android:height="@dimen/dimen_60dp"
+                android:width="@dimen/dimen_60dp"/>
+        </shape>
+    </item>
+</level-list>

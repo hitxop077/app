@@ -1,0 +1,213 @@
+{
+    "page_id": 58105,
+    "page_name": "wallet landing page",
+    "context": {
+        "user": {
+            "user_id": 16082855,
+            "user_stage": "ALL_UPSELL"
+        },
+        "request_id": "97b8bfe7-08e0-4e0a-8341-29985ec62094",
+        "served_by": "sf_java"
+    },
+    "paytm_logo_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/paytm_logo.png",
+    "page": [
+        {
+            "id": 327082,
+            "views": [
+                {
+                    "id": 327082,
+                    "type": "custom",
+                    "title": "Total Wallet Balance",
+                    "image_url": "",
+                    "items": [
+                        {
+                            "id": 1816150,
+                            "name": "Your Passbook",
+                            "url": "paytmpb://cash_wallet?featuretype=cash_ledger&tab=prepaid_wallet",
+                            "url_type": "embed",
+                            "source": "widgetServe",
+                            "seourl": "paytmpb://cash_wallet?featuretype=cash_ledger&tab=prepaid_wallet",
+                            "bannerId": "1816150",
+                            "subContext": "custom",
+                            "ct_campaign_id": "1683190002_20231213",
+                            "j": "107874092",
+                            "slotId": "1",
+                            "ct_variant_id": "Variant A",
+                            "image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/1702484619430.png",
+                            "item_id": 0,
+                            "priority": 100,
+                            "reason": "OVERRIDE",
+                            "cmp_src": "cust-ocl"
+                        },
+                        {
+                            "id": 1848060,
+                            "name": "Transfer to Bank",
+                            "url": "paytmpb://cash_wallet?featuretype=wallet_to_ppb",
+                            "url_type": "embed",
+                            "source": "widgetServe",
+                            "seourl": "paytmpb://cash_wallet?featuretype=wallet_to_ppb",
+                            "layout": {
+                                "label": "No Fee",
+                                "label_bgcolor": "#21C179"
+                            },
+                            "bannerId": "1848060",
+                            "subContext": "custom",
+                            "ct_campaign_id": "1683190002_20231213",
+                            "j": "107874092",
+                            "slotId": "2",
+                            "ct_variant_id": "Variant C",
+                            "image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/1702485007158.png",
+                            "item_id": 0,
+                            "priority": 100,
+                            "reason": "OVERRIDE",
+                            "cmp_src": "cust-ocl"
+                        },
+                        {
+                            "id": 1848063,
+                            "name": "Request Statement",
+                            "url": "paytmpb://mini-app?aId=6195710ba5cb4f33827ababc67f1de5c&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXJhbXMiOiI/b3Blbl9zY3JlZW49cmVxX3dhbGxldF9zdGF0ZW1lbnQifQ==&pulse_source=wallet_homepage",
+                            "url_type": "embed",
+                            "source": "widgetServe",
+                            "seourl": "paytmpb://mini-app?aId=6195710ba5cb4f33827ababc67f1de5c&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXJhbXMiOiI/b3Blbl9zY3JlZW49cmVxX3dhbGxldF9zdGF0ZW1lbnQifQ==&pulse_source=wallet_homepage",
+                            "bannerId": "1848063",
+                            "subContext": "custom",
+                            "ct_campaign_id": "1683190002_20231213",
+                            "j": "107874092",
+                            "slotId": "3",
+                            "ct_variant_id": "Variant D",
+                            "image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/1702484620590.png",
+                            "item_id": 0,
+                            "priority": 100,
+                            "reason": "OVERRIDE",
+                            "cmp_src": "cust-ocl"
+                        },
+                        {
+                            "id": 2057857,
+                            "name": "Open Bank A/c",
+                            "url": "paytmpb://payment_bank?featuretype=without_pass&open_screen=isa_onboarding",
+                            "url_type": "embed",
+                            "source": "widgetServe",
+                            "seourl": "paytmpb://payment_bank?featuretype=without_pass&open_screen=isa_onboarding",
+                            "bannerId": "2057857",
+                            "subContext": "custom",
+                            "ct_campaign_id": "1683190002_20231213",
+                            "j": "107874092",
+                            "slotId": "4",
+                            "ct_variant_id": "Variant E",
+                            "image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/1702485472841.png",
+                            "item_id": 0,
+                            "priority": 100,
+                            "reason": "OVERRIDE",
+                            "cmp_src": "cust-ocl"
+                        }
+                    ],
+                    "datasources": [
+                        {
+                            "manage_by_ct": 1
+                        }
+                    ],
+                    "properties": {
+                        "custom_type": "paytm_balance"
+                    },
+                    "auto_scroll": "False",
+                    "is_bg_active": false,
+                    "meta_layout": {
+                        "show_scroll_indicator": false
+                    }
+                }
+            ]
+        },
+        {
+            "id": 330767,
+            "views": [
+                {
+                    "id": 330767,
+                    "type": "custom",
+                    "title": "Transit Card",
+                    "image_url": "",
+                    "items": [],
+                    "properties": {
+                        "custom_type": "transit_card"
+                    },
+                    "auto_scroll": "False",
+                    "is_bg_active": false,
+                    "meta_layout": {
+                        "show_scroll_indicator": false
+                    }
+                }
+            ]
+        },
+        {
+            "id": 326151,
+            "views": [
+                {
+                    "id": 326151,
+                    "title": "For You",
+                    "type": "list-small-ti",
+                    "items": [
+                        {
+                            "id": 1891598,
+                            "name": "Manage Beneficiaries",
+                            "url": "paytmpb://common_bank?featuretype=without_pass&open_screen=manage_beneficiary_list",
+                            "url_type": "embed",
+                            "source": "widgetServe",
+                            "seourl": "paytmpb://common_bank?featuretype=without_pass&open_screen=manage_beneficiary_list",
+                            "bannerId": "1891598",
+                            "subContext": "list-small-ti",
+                            "ct_campaign_id": "1691568591_20231213",
+                            "j": "107874092",
+                            "slotId": "5",
+                            "ct_variant_id": "Variant E",
+                            "image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/1652801356963.png",
+                            "subtitle": "View, add and remove your Beneficiaries",
+                            "item_id": 0,
+                            "priority": 10,
+                            "reason": "OVERRIDE",
+                            "cmp_src": "cust-ocl"
+                        },
+                        {
+                            "id": 1613814,
+                            "name": "Spend Analytics",
+                            "url": "paytmpb://passbook?featuretype=spend_analytics&popToRoot=false",
+                            "url_type": "embed",
+                            "source": "widgetServe",
+                            "seourl": "paytmpb://passbook?featuretype=spend_analytics&popToRoot=false",
+                            "bannerId": "1613814",
+                            "subContext": "list-small-ti",
+                            "ct_campaign_id": "1691568591_20231213",
+                            "j": "107874092",
+                            "slotId": "2",
+                            "ct_variant_id": "Variant B",
+                            "image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/1687268547651.png",
+                            "subtitle": "View all your monthly expenditures",
+                            "item_id": 0,
+                            "priority": 10,
+                            "reason": "OVERRIDE",
+                            "cmp_src": "cust-ocl"
+                        }
+                    ],
+                    "datasources": [
+                        {
+                            "manage_by_ct": 1
+                        }
+                    ],
+                    "auto_scroll": "False",
+                    "is_bg_active": false,
+                    "meta_layout": {
+                        "bg_color": "#ffffff",
+                        "border_color": "#cacaca",
+                        "show_scroll_indicator": false
+                    }
+                }
+            ]
+        }
+    ],
+    "footer_image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/footer1.png",
+    "placeholder_image_url": "https://static.paytmbank.com/wallet/files/paytmbankwalletapp/placeholder.png",
+    "ga_key": "/h/wallet-landing-page-clpid-58105",
+    "entity_type": "category",
+    "ga_category": "Others",
+    "vertical_name": "Wallet",
+    "layout": {},
+    "metadata": {}
+}

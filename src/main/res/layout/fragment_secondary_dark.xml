@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:tag="layout/fragment_secondary_dark_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ViewStub
+        android:id="@+id/fragmentViewStub"
+        android:layout="@layout/fragment_home_dark"
+        android:inflatedId="@+id/fragment_home_v3_viewStub"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</FrameLayout>

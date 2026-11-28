@@ -1,0 +1,320 @@
+{
+  "page_id": 59722,
+  "page_name": "receive-money-qr",
+  "paytm_logo_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/paytm_logo.png",
+  "page": [
+    {
+      "id": 351091,
+      "views": [
+        {
+          "id": 351091,
+          "type": "custom",
+          "title": "user_profile_details",
+          "items": [
+            {
+              "id": 3193343,
+              "name": "Receive money on {{selfPhoneNumber}} from any UPI app",
+              "url": "javascript://",
+              "url_type": "nolink",
+              "source": "storefrontFallback",
+              "seourl": "javascript://",
+              "layout": {
+                "text_color": "#000000",
+                "bg_color": "#fff2cc"
+              },
+              "item_id": 0,
+              "priority": 0,
+              "cta": {
+                "bg_color": "#101010",
+                "label": "Allow",
+                "text_color": "#000000",
+                "label_text_color": "#ffffff",
+                "url": "paytmmp://mini-app?aId=bf0fde1e742c426bbaacadab0e33b09e&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2UsInBob2VuaXhQb3B1cCI6dHJ1ZSwibG9hZGVyX29wYXF1ZW5lc3MiOjAsInJlbmRlcldpdGhpblNhZmVBcmVhIjpmYWxzZX0sInBhcmFtcyI6Ij9pc3RiZz10cnVlIiwicGF0aCI6Ii8jL210L3VwaS1tYXBwZXItbW9kYWwifQ==&utm_source=receive_money"
+              },
+              "reason": "SF|ws-fallback|JOURNEY|probchurn|OCL-NC_BANK-NI_PML-NI",
+              "ga_category": "UPI",
+              "custom_properties": {
+                "custom_type": "mapper"
+              }
+            },
+            {
+              "id": 3193354,
+              "name": "Edit Profile Image CTA",
+              "url": "javascript://",
+              "url_type": "nolink",
+              "source": "storefrontFallback",
+              "seourl": "javascript://",
+              "item_id": 0,
+              "priority": 0,
+              "cta": {
+                "url": "paytmmp://mini-app?aId=940542f833d04ec0a712172bb1ca6ea2&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXRoIjoiL2g1c2V0dGluZ3MvdjEvaW5kZXguaHRtbCMvcHJvZmlsZSJ9",
+                "label": "Edit Icon"
+              },
+              "reason": "SF|ws-fallback|JOURNEY|probchurn|OCL-NC_BANK-NI_PML-NI",
+              "ga_category": "UPI",
+              "custom_properties": {
+                "custom_type": "edit_profile"
+              }
+            }
+          ],
+          "datasources": [
+            {
+              "manage_by_ct": 1
+            }
+          ],
+          "properties": {
+            "custom_type": "user_profile_details",
+            "is_global": "true"
+          }
+        }
+      ]
+    },
+    {
+      "id": 351092,
+      "views": [
+        {
+          "id": 351092,
+          "type": "custom",
+          "title": "user_qr_details",
+          "items": [
+            {
+              "id": 3193367,
+              "name": "QR Details",
+              "url": "javascript://",
+              "url_type": "nolink",
+              "source": "storefrontFallback",
+              "seourl": "javascript://",
+              "layout": {
+                "bg_gradient": [
+                  "#f5f5f5"
+                ]
+              },
+              "item_id": 0,
+              "priority": 0,
+              "reason": "SF|ws-fallback|JOURNEY|probchurn|OCL-NC_BANK-NI_PML-NI",
+              "ga_category": "UPI",
+              "custom_properties": {
+                "tick_animation": "https://paytmfirstchat-animation.paytm.com/chat/prod/animations/2024/12/TickAnimation.json",
+                "custom_type": "qr_widget",
+                "success_animation": "https://paytmfirstchat-animation.paytm.com/chat/prod/animations/2024/12/CoinShower.json",
+                "auto_flip_duration": "6"
+              }
+            },
+            {
+              "id": 3193727,
+              "name": "QR Add Widget",
+              "url": "javascript://",
+              "url_type": "nolink",
+              "source": "storefrontFallback",
+              "seourl": "javascript://",
+              "item_id": 0,
+              "priority": 0,
+              "cta": {
+                "url": "paytmmp://addoswidget?type=profile_qr&skipLevel=1&source=receive_money",
+                "url_type": "embed",
+                "label": "Add QR to Home"
+              },
+              "reason": "SF|ws-fallback|JOURNEY|probchurn|OCL-NC_BANK-NI_PML-NI",
+              "ga_category": "UPI",
+              "custom_properties": {
+                "custom_type": "add_qr_cta"
+              }
+            },
+            {
+              "id": 3193368,
+              "name": "QR Bank Widget",
+              "url": "javascript://",
+              "url_type": "nolink",
+              "source": "storefrontFallback",
+              "seourl": "javascript://",
+              "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3193343/39073896873361483.png",
+              "item_id": 0,
+              "priority": 0,
+              "reason": "SF|ws-fallback|JOURNEY|probchurn|OCL-NC_BANK-NI_PML-NI",
+              "custom_properties": {
+                "custom_type": "qr_bank_widget"
+              }
+            },
+            {
+              "id": 3193372,
+              "name": "QR Share Widget",
+              "url": "javascript://",
+              "url_type": "nolink",
+              "source": "storefrontFallback",
+              "tag": "normal",
+              "seourl": "javascript://",
+              "subtitle": "Send money here 👆\r\n\r\nNew trick, don't miss! Use Paytm to scan this QR code. They are actually giving away Gold Coins 🪙🪙 on every payment right now.\r\n\r\nTry it, offer works only on Paytm app. You will thank me later 🙂",
+              "item_id": 0,
+              "priority": 0,
+              "cta": {
+                "label": "Share"
+              },
+              "reason": "SF|ws-fallback|JOURNEY|probchurn|OCL-NC_BANK-NI_PML-NI",
+              "ga_category": "UPI",
+              "custom_properties": {
+                "custom_type": "share_cta"
+              }
+            }
+          ],
+          "datasources": [
+            {
+              "manage_by_ct": 1
+            }
+          ],
+          "properties": {
+            "custom_type": "user_qr_details",
+            "is_global": "true"
+          }
+        }
+      ]
+    },
+    {
+      "id": 344911,
+      "views": [
+        {
+          "id": 344911,
+          "type": "custom",
+          "title": "Passbook Section",
+          "items": [
+            {
+              "id": 2979173,
+              "name": "View All Received Payments",
+              "url": "paytmmp://cash_wallet?featuretype=passbook&tab=passbook_search_filter&txnCategory=money_received&popToRoot=false",
+              "url_type": "nolink",
+              "source": "storefront",
+              "seourl": "paytmmp://cash_wallet?featuretype=passbook&tab=passbook_search_filter&txnCategory=money_received&popToRoot=false",
+              "item_id": 0,
+              "priority": 2,
+              "ga_category": "Others",
+              "custom_properties": {
+                "custom_type": "recent_txn_item"
+              }
+            }
+          ],
+          "properties": {
+            "custom_type": "recent_txn"
+          }
+        }
+      ]
+    },
+    {
+      "id": 347753,
+      "views": [
+        {
+          "id": 347753,
+          "type": "shortcut-menu",
+          "title": "Shortcut Menu",
+          "items": [],
+          "views": [
+            {
+              "id": 347754,
+              "type": "action_widget",
+              "title": "Action Widget",
+              "items": [
+                {
+                  "id": 3089198,
+                  "name": "Receive money notification sound",
+                  "url": "javascript://",
+                  "url_type": "nolink",
+                  "item_type": "toggle",
+                  "source": "storefront",
+                  "tag": "discovery_actionsheet_toggle_notificationsound",
+                  "seourl": "javascript://",
+                  "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3089198/15986554957934695.png",
+                  "item_id": 0,
+                  "priority": 2,
+                  "ga_category": "/",
+                  "custom_properties": {
+                    "save_in_sf": "true",
+                    "toggleDef": "true"
+                  }
+                },
+                {
+                  "id": 3083990,
+                  "name": "Refer & Win",
+                  "url": "paytmmp://referral?tag=referral_all&flow=new&group=UPI_BC,UPI_USERS,UPI_P4B,UPI_INF,UPI_PSA&sfname=https://storefront.paytm.com/v2/h/refer-and-earn&utm_source=recieve_money_screen",
+                  "url_type": "embed",
+                  "source": "storefront",
+                  "seourl": "paytmmp://referral?tag=referral_all&flow=new&group=UPI_BC,UPI_USERS,UPI_P4B,UPI_INF,UPI_PSA&sfname=https://storefront.paytm.com/v2/h/refer-and-earn&utm_source=recieve_money_screen",
+                  "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3073849/22288921264170842.png",
+                  "item_id": 0,
+                  "priority": 3,
+                  "ga_category": "/"
+                },
+                {
+                  "id": 3095188,
+                  "name": "Hide mobile number from UPI ID",
+                  "url": "paytmmp://mini-app?aId=bf0fde1e742c426bbaacadab0e33b09e&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXJhbXMiOiI/dXRtX3NvdXJjZT1yZWNlaXZlX21vbmV5JnV0bV9jYW1wYWlnbj1jdXN0b21fdnBhJm9wZW5fc3VnZ2VzdF9mbG93PXRydWUiLCJwYXRoIjoiLyMvbXQvbXVsdGlwbGUtdnBhIn0=",
+                  "url_type": "embed",
+                  "source": "storefront",
+                  "seourl": "paytmmp://mini-app?aId=bf0fde1e742c426bbaacadab0e33b09e&data=eyJzcGFyYW1zIjp7InNob3dUaXRsZUJhciI6ZmFsc2V9LCJwYXJhbXMiOiI/dXRtX3NvdXJjZT1yZWNlaXZlX21vbmV5JnV0bV9jYW1wYWlnbj1jdXN0b21fdnBhJm9wZW5fc3VnZ2VzdF9mbG93PXRydWUiLCJwYXRoIjoiLyMvbXQvbXVsdGlwbGUtdnBhIn0=",
+                  "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3095188/23510772640534930.png",
+                  "item_id": 0,
+                  "priority": 3,
+                  "ga_category": "/"
+                },
+                {
+                  "id": 3108933,
+                  "name": "Personal Loans",
+                  "url": "paytmmp://mini-app?aId=8bb6637eb7bd4835b917107a3b0d380e&data=ewogICJwYXRoIjogIi9lMmUtZGlzdHJpYnV0aW9uL2luZGV4Lmh0bWwiLAogICJwYXJhbXMiOiAiP3Byb2R1Y3RUeXBlPWdlbmVyaWMiLAogInNwYXJhbXMiOiB7CiAgICAic2hvd1RpdGxlQmFyIjogZmFsc2UsCiAgICAiY2FuUHVsbERvd24iOiBmYWxzZQogIH0KfQ==&utm_source=app&utm_medium=Paytm_HP&utm_campaign=receive_money",
+                  "url_type": "embed",
+                  "source": "storefront",
+                  "seourl": "paytmmp://mini-app?aId=8bb6637eb7bd4835b917107a3b0d380e&data=ewogICJwYXRoIjogIi9lMmUtZGlzdHJpYnV0aW9uL2luZGV4Lmh0bWwiLAogICJwYXJhbXMiOiAiP3Byb2R1Y3RUeXBlPWdlbmVyaWMiLAogInNwYXJhbXMiOiB7CiAgICAic2hvd1RpdGxlQmFyIjogZmFsc2UsCiAgICAiY2FuUHVsbERvd24iOiBmYWxzZQogIH0KfQ==&utm_source=app&utm_medium=Paytm_HP&utm_campaign=receive_money",
+                  "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3108933/18222813316931743.png",
+                  "item_id": 0,
+                  "priority": 5,
+                  "ga_category": "/"
+                },
+                {
+                  "id": 3108946,
+                  "name": "Split Bill",
+                  "url": "paytmmp://chat?featuretype=split&utm_source=recieve_money&source=receive_money",
+                  "url_type": "embed",
+                  "source": "storefront",
+                  "seourl": "paytmmp://chat?featuretype=split&utm_source=recieve_money&source=receive_money",
+                  "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3108946/25311527231945175.png",
+                  "item_id": 0,
+                  "priority": 6,
+                  "ga_category": "/"
+                },
+                {
+                  "id": 3108950,
+                  "name": "Your Payment SuperPowers",
+                  "url": "paytmmp://homepage?url=https://storefront.paytm.com/v2/h/7-cool-features-old&blackBack=true&utm_source=receive_money",
+                  "url_type": "embed",
+                  "source": "storefront",
+                  "seourl": "paytmmp://homepage?url=https://storefront.paytm.com/v2/h/7-cool-features-old&blackBack=true&utm_source=receive_money",
+                  "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3108950/18223394867150293.png",
+                  "item_id": 0,
+                  "priority": 8,
+                  "ga_category": "/"
+                },
+                {
+                  "id": 3083989,
+                  "name": "Help & Support",
+                  "url": "paytmmp://contactus",
+                  "url_type": "embed",
+                  "source": "storefront",
+                  "seourl": "paytmmp://contactus",
+                  "image_url": "https://assetscdn1.paytm.com/images/catalog/view_item/3073848/14089709292635596.png",
+                  "item_id": 0,
+                  "priority": 9,
+                  "ga_category": "/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/footer1.png",
+  "placeholder_image_url": "https://assetscdn1.paytm.com/images/catalog/category/5165/placeholder.png",
+  "ga_key": "/h/receive-money-qr-clpid-59722",
+  "entity_type": "category",
+  "entity_associated_with": 66704,
+  "ga_category": "Others",
+  "vertical_name": "UPI",
+  "layout": {},
+  "metadata": {}
+}

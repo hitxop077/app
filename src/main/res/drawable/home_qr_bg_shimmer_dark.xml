@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="335dp"
+    android:width="314dp"
+    android:viewportWidth="314"
+    android:viewportHeight="335">
+    <path
+        android:fillColor="@drawable/_home_qr_bg_shimmer_dark__0_res_0x7f080074"
+        android:pathData="M12,0L302,0A12,12 0,0 1,314 12L314,323A12,12 0,0 1,302 335L12,335A12,12 0,0 1,0 323L0,12A12,12 0,0 1,12 0z"/>
+    <path
+        android:fillColor="#1b1b1b"
+        android:pathData="M24,11L290,11A12,12 0,0 1,302 23L302,311A12,12 0,0 1,290 323L24,323A12,12 0,0 1,12 311L12,23A12,12 0,0 1,24 11z"/>
+    <path
+        android:fillColor="@drawable/_home_qr_bg_shimmer_dark__1_res_0x7f080075"
+        android:pathData="M55,35L259,35A12,12 0,0 1,271 47L271,251A12,12 0,0 1,259 263L55,263A12,12 0,0 1,43 251L43,47A12,12 0,0 1,55 35z"/>
+    <path
+        android:fillColor="@drawable/_home_qr_bg_shimmer_dark__2_res_0x7f080076"
+        android:pathData="M72,279L242,279A10,10 0,0 1,252 289L252,289A10,10 0,0 1,242 299L72,299A10,10 0,0 1,62 289L62,289A10,10 0,0 1,72 279z"/>
+</vector>

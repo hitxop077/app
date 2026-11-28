@@ -1,0 +1,186 @@
+package p548rt;
+
+import java.security.spec.AlgorithmParameterSpec;
+import java.util.HashMap;
+import java.util.Map;
+import net.one97.paytm.homepage.helper.LE.lqJkkIVotwJU;
+import wt.AXWzg4r;
+
+/* JADX INFO: loaded from: classes5.dex */
+public class HicDZW implements AlgorithmParameterSpec {
+    public static final HicDZW aunfN;
+    public static final HicDZW bBHqyf;
+    public static final HicDZW c7YX1WU9;
+    public static final HicDZW cOkM2;
+    public static final HicDZW ca3iT;
+    public static final HicDZW dNE3s;
+    public static final HicDZW egwiL;
+    public static final HicDZW fdmP9GD;
+    public static final HicDZW gWHlGdCk;
+    public static final HicDZW gmzPK;
+    public static final HicDZW gzG2nSGx;
+    public static final HicDZW hPPIn;
+    public static final HicDZW i2VlO;
+    public static final HicDZW iAc5tE;
+    public static final HicDZW jac3rpKK;
+    public static final HicDZW jjhZYMmG;
+    public static final HicDZW kEFka3;
+    public static final HicDZW lw3QOa;
+    public static final HicDZW lxTJQA;
+    public static final HicDZW mmRtg;
+    public static final HicDZW nhkrxQ;
+    public static final HicDZW pz7TsV;
+    public static final HicDZW qLTwSRg;
+    public static final HicDZW rNBr2J6;
+    public static final HicDZW sRtu3PUY;
+    public static final HicDZW tEbMphw;
+    public static final HicDZW tsE7SX;
+    public static final HicDZW unpHX;
+    public static final HicDZW vo5p9AUA;
+    public static final HicDZW vskcqLTQ;
+    public static final HicDZW vzUOf;
+    public static Map xDFeab8G;
+    public static final HicDZW xINpNt2d;
+    public static final HicDZW xnFvJEz;
+    public static final HicDZW ytgMq;
+    public static final HicDZW zYD7SXW6;
+    public static final HicDZW zigsCJW;
+    public final String njNibPNp;
+
+    public HicDZW(String str) {
+        this.njNibPNp = str;
+    }
+
+    public static HicDZW eszJ2B0a(String str) {
+        return (HicDZW) xDFeab8G.get(AXWzg4r.oZ7qYn(str));
+    }
+
+    public String aXYSYCVY() {
+        return this.njNibPNp;
+    }
+
+    static {
+        HicDZW hicDZW = new HicDZW("sha2-128f-robust");
+        vo5p9AUA = hicDZW;
+        HicDZW hicDZW2 = new HicDZW("sha2-128s-robust");
+        gmzPK = hicDZW2;
+        HicDZW hicDZW3 = new HicDZW("sha2-192f-robust");
+        zYD7SXW6 = hicDZW3;
+        HicDZW hicDZW4 = new HicDZW("sha2-192s-robust");
+        xINpNt2d = hicDZW4;
+        HicDZW hicDZW5 = new HicDZW("sha2-256f-robust");
+        fdmP9GD = hicDZW5;
+        HicDZW hicDZW6 = new HicDZW("sha2-256s-robust");
+        vskcqLTQ = hicDZW6;
+        HicDZW hicDZW7 = new HicDZW("sha2-128s");
+        pz7TsV = hicDZW7;
+        HicDZW hicDZW8 = new HicDZW("sha2-128f");
+        dNE3s = hicDZW8;
+        HicDZW hicDZW9 = new HicDZW("sha2-192f");
+        i2VlO = hicDZW9;
+        HicDZW hicDZW10 = new HicDZW("sha2-192s");
+        zigsCJW = hicDZW10;
+        HicDZW hicDZW11 = new HicDZW("sha2-256f");
+        ca3iT = hicDZW11;
+        HicDZW hicDZW12 = new HicDZW("sha2-256s");
+        bBHqyf = hicDZW12;
+        HicDZW hicDZW13 = new HicDZW("shake-128f-robust");
+        xnFvJEz = hicDZW13;
+        HicDZW hicDZW14 = new HicDZW(lqJkkIVotwJU.bng);
+        cOkM2 = hicDZW14;
+        HicDZW hicDZW15 = new HicDZW("shake-192f-robust");
+        sRtu3PUY = hicDZW15;
+        HicDZW hicDZW16 = new HicDZW("shake-192s-robust");
+        ytgMq = hicDZW16;
+        HicDZW hicDZW17 = new HicDZW("shake-256f-robust");
+        lw3QOa = hicDZW17;
+        HicDZW hicDZW18 = new HicDZW("shake-256s-robust");
+        qLTwSRg = hicDZW18;
+        HicDZW hicDZW19 = new HicDZW("shake-128f");
+        kEFka3 = hicDZW19;
+        HicDZW hicDZW20 = new HicDZW("shake-128s");
+        nhkrxQ = hicDZW20;
+        HicDZW hicDZW21 = new HicDZW("shake-192f");
+        gzG2nSGx = hicDZW21;
+        HicDZW hicDZW22 = new HicDZW("shake-192s");
+        aunfN = hicDZW22;
+        HicDZW hicDZW23 = new HicDZW("shake-256f");
+        lxTJQA = hicDZW23;
+        HicDZW hicDZW24 = new HicDZW("shake-256s");
+        c7YX1WU9 = hicDZW24;
+        HicDZW hicDZW25 = new HicDZW("haraka-128f-robust");
+        unpHX = hicDZW25;
+        HicDZW hicDZW26 = new HicDZW("haraka-128s-robust");
+        jac3rpKK = hicDZW26;
+        HicDZW hicDZW27 = new HicDZW("haraka-256f-robust");
+        egwiL = hicDZW27;
+        HicDZW hicDZW28 = new HicDZW("haraka-256s-robust");
+        hPPIn = hicDZW28;
+        HicDZW hicDZW29 = new HicDZW("haraka-192f-robust");
+        tEbMphw = hicDZW29;
+        HicDZW hicDZW30 = new HicDZW("haraka-192s-robust");
+        vzUOf = hicDZW30;
+        HicDZW hicDZW31 = new HicDZW("haraka-128f-simple");
+        tsE7SX = hicDZW31;
+        HicDZW hicDZW32 = new HicDZW("haraka-128s-simple");
+        rNBr2J6 = hicDZW32;
+        HicDZW hicDZW33 = new HicDZW("haraka-192f-simple");
+        gWHlGdCk = hicDZW33;
+        HicDZW hicDZW34 = new HicDZW("haraka-192s-simple");
+        mmRtg = hicDZW34;
+        HicDZW hicDZW35 = new HicDZW("haraka-256f-simple");
+        iAc5tE = hicDZW35;
+        HicDZW hicDZW36 = new HicDZW("haraka-256s-simple");
+        jjhZYMmG = hicDZW36;
+        HashMap map = new HashMap();
+        xDFeab8G = map;
+        map.put(hicDZW.aXYSYCVY(), hicDZW);
+        xDFeab8G.put(hicDZW2.aXYSYCVY(), hicDZW2);
+        xDFeab8G.put(hicDZW3.aXYSYCVY(), hicDZW3);
+        xDFeab8G.put(hicDZW4.aXYSYCVY(), hicDZW4);
+        xDFeab8G.put(hicDZW5.aXYSYCVY(), hicDZW5);
+        xDFeab8G.put(hicDZW6.aXYSYCVY(), hicDZW6);
+        xDFeab8G.put(hicDZW7.aXYSYCVY(), hicDZW7);
+        xDFeab8G.put(hicDZW8.aXYSYCVY(), hicDZW8);
+        xDFeab8G.put(hicDZW9.aXYSYCVY(), hicDZW9);
+        xDFeab8G.put(hicDZW10.aXYSYCVY(), hicDZW10);
+        xDFeab8G.put(hicDZW11.aXYSYCVY(), hicDZW11);
+        xDFeab8G.put(hicDZW12.aXYSYCVY(), hicDZW12);
+        xDFeab8G.put("sha2-128f", hicDZW7);
+        xDFeab8G.put("sha2-128s", hicDZW8);
+        xDFeab8G.put("sha2-192f", hicDZW9);
+        xDFeab8G.put("sha2-192s", hicDZW10);
+        xDFeab8G.put("sha2-256f", hicDZW11);
+        xDFeab8G.put("sha2-256s", hicDZW12);
+        xDFeab8G.put(hicDZW13.aXYSYCVY(), hicDZW13);
+        xDFeab8G.put(hicDZW14.aXYSYCVY(), hicDZW14);
+        xDFeab8G.put(hicDZW15.aXYSYCVY(), hicDZW15);
+        xDFeab8G.put(hicDZW16.aXYSYCVY(), hicDZW16);
+        xDFeab8G.put(hicDZW17.aXYSYCVY(), hicDZW17);
+        xDFeab8G.put(hicDZW18.aXYSYCVY(), hicDZW18);
+        xDFeab8G.put(hicDZW19.aXYSYCVY(), hicDZW19);
+        xDFeab8G.put(hicDZW20.aXYSYCVY(), hicDZW20);
+        xDFeab8G.put(hicDZW21.aXYSYCVY(), hicDZW21);
+        xDFeab8G.put(hicDZW22.aXYSYCVY(), hicDZW22);
+        xDFeab8G.put(hicDZW23.aXYSYCVY(), hicDZW23);
+        xDFeab8G.put(hicDZW24.aXYSYCVY(), hicDZW24);
+        xDFeab8G.put("shake-128f", hicDZW19);
+        xDFeab8G.put("shake-128s", hicDZW20);
+        xDFeab8G.put("shake-192f", hicDZW21);
+        xDFeab8G.put("shake-192s", hicDZW22);
+        xDFeab8G.put("shake-256f", hicDZW23);
+        xDFeab8G.put("shake-256s", hicDZW24);
+        xDFeab8G.put(hicDZW25.aXYSYCVY(), hicDZW25);
+        xDFeab8G.put(hicDZW26.aXYSYCVY(), hicDZW26);
+        xDFeab8G.put(hicDZW29.aXYSYCVY(), hicDZW29);
+        xDFeab8G.put(hicDZW30.aXYSYCVY(), hicDZW30);
+        xDFeab8G.put(hicDZW27.aXYSYCVY(), hicDZW27);
+        xDFeab8G.put(hicDZW28.aXYSYCVY(), hicDZW28);
+        xDFeab8G.put(hicDZW31.aXYSYCVY(), hicDZW31);
+        xDFeab8G.put(hicDZW32.aXYSYCVY(), hicDZW32);
+        xDFeab8G.put(hicDZW33.aXYSYCVY(), hicDZW33);
+        xDFeab8G.put(hicDZW34.aXYSYCVY(), hicDZW34);
+        xDFeab8G.put(hicDZW35.aXYSYCVY(), hicDZW35);
+        xDFeab8G.put(hicDZW36.aXYSYCVY(), hicDZW36);
+    }
+}

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/oauth_native_landing_success_overlay_root"
+    android:background="@color/oauth_sprint_background_surface1"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:paddingLeft="24dp"
+        android:paddingRight="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="24dp">
+        <TextView
+            android:id="@+id/oauth_native_landing_success_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxWidth="280dp"
+            android:text="@string/lbl_setting_paytm_experience"
+            style="@style/OauthNativeLandingSettingUpTitle"/>
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/lottie_view_id"
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:layout_marginTop="16dp"
+            style="@style/loader"/>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,22 @@
+package net.one97.storefront.modal.stores;
+
+import java.io.Serializable;
+import java.util.List;
+
+/* JADX INFO: compiled from: Obfuscated */
+/* JADX INFO: loaded from: classes5.dex */
+public class CJRStoreData implements Serializable {
+    private List<CJRStoreList> stores;
+
+    public List<CJRStoreList> getStores() {
+        return this.stores;
+    }
+
+    public void setStores(List<CJRStoreList> list) {
+        this.stores = list;
+    }
+
+    public String toString() {
+        return "ClassPojo [stores = " + this.stores + "]";
+    }
+}

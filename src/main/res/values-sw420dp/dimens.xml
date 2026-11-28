@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="_10sdp">14dp</dimen>
+    <dimen name="_12sdp">16.8dp</dimen>
+    <dimen name="_1sdp">1.4dp</dimen>
+    <dimen name="_20sdp">28dp</dimen>
+    <dimen name="_24sdp">33.6dp</dimen>
+    <dimen name="_32sdp">44.8dp</dimen>
+    <dimen name="_36sdp">50.4dp</dimen>
+    <dimen name="_3sdp">4.2dp</dimen>
+    <dimen name="_4sdp">5.6dp</dimen>
+    <dimen name="_7ssp">9.8sp</dimen>
+    <dimen name="_8sdp">11.2dp</dimen>
+</resources>

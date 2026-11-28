@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include
+        android:id="@+id/lapEmptyContainer"
+        android:visibility="gone"
+        layout="@layout/layout_upi_plugin_lap_empty_result"/>
+    <include
+        android:id="@+id/ifscContainer"
+        android:visibility="gone"
+        layout="@layout/layout_upi_plugin_lap_ifsc"/>
+    <include
+        android:id="@+id/lapLottieLoader"
+        android:visibility="gone"
+        layout="@layout/layout_upi_plugin_lap_progress"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvLap"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</RelativeLayout>
